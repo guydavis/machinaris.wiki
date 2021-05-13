@@ -1,0 +1,1 @@
+The project is still in beta, join the [Discord](https://discord.gg/247FFPSu) for support and to help out.
