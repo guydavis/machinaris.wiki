@@ -3,8 +3,8 @@ Welcome to the machinaris wiki!
 The project is still in beta, join the [Discord](https://discord.gg/247FFPSu) for support and to help out.
 
 Here are some placeholders for install guides:
-* [Windows]
-* [MacOS]
-* [Linux]
-* [Unraid]
-* [Generic]
+* [[Windows]]
+* [[MacOS]]
+* [[Linux]]
+* [[Unraid]]
+* [[Generic]]
