@@ -3,7 +3,6 @@ Key management can be accomplished using the CLI tools within the container.  Fo
 ```
 docker exec -it machinaris bash
 $ chia wallet show
-$ chia wallet generate
 ```
 
 The Docker container places your private key mnemonic in a text file named: 
