@@ -21,17 +21,18 @@ cp -r /mnt/user/appdata/chia /mnt/user/appdata/machinaris
 Go to Unraid | Docker tab | Add Container and switch on Advanced View
 
 ```
-*Name*: machinaris
-*Overview*:  Building upon the official Chia docker image, this adds the Plotman CLI tool for concurrent plotting management and a WebUI for Unraid users.
-*Repository*: ghcr.io/guydavis/machinaris
-*Docker Hub URL*: https://hub.docker.com/repository/docker/guydavis/machinaris
-*WebUI*: http://[IP]:[PORT:5000]/
-*Extra Parameters*: -t
-*Network Type*: Host
- ```
-
-Then create a *Path* named: appdata
+Name: machinaris
+Overview:  Building upon the official Chia docker image, this adds the Plotman CLI tool for concurrent plotting management and a WebUI for Unraid users.
+Repository: ghcr.io/guydavis/machinaris
+Docker Hub URL: https://hub.docker.com/repository/docker/guydavis/machinaris
+Icon URL: https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/machinaris.png
+WebUI: http://[IP]:[PORT:5000]/
+Extra Parameters: -t
+Network Type: Host
 ```
+
+```
+Then create a Path named: appdata
 Container Path: /root/.chia
 Host Path: /mnt/user/appdata/machinaris
 
@@ -52,32 +53,27 @@ Host Port: 8555
 Connection Type: TCP  
 
 Create a Port named: web_ui
-Host Port: 5000
+Host Port: 8926
 Connection Type: TCP
 
-Create a Variable namd: keys
+Create a Variable named: keys
 Key: keys
 Value: /root/.chia/mnemonic.txt
+```
 
-# Unraid Configuration
+# Post-Install Configuration
 
-Once you have Machinaris installed on your Unraid, here are some additional configuration choices.
+Once you have Machinaris installed on your Unraid, you should follow these generic post-install setup steps.
 
-## Disk Considerations
+## Tips and Tricks
 
 Please learn from my mistakes, regarding disks, shares, and hardware:
 
 DO's:
-*
+* Use SSDs for your temporary plotting space.
+* Use Unraid HDD array or unassigned HDD devices to store your completed plots. 
 
 DON'T's:
-
-
-
-## Backup and Restarts
-
-
-
-
+* Don't use the Unraid HDD array for temporary plotting space.  This is super slow!
 
 The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.
