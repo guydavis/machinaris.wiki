@@ -22,8 +22,3 @@ The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) 
 
 Here are some useful guides for advanced usage and configuration:
 * [[Nginx]]: Proxying and authenticating access to Machinaris behind a [Nginx web server](https://www.nginx.com/), such as [SWAG](https://blog.linuxserver.io/2020/08/21/introducing-swag/).
-
-# Trademark Notice
-CHIA NETWORK INC, CHIA™, the CHIA BLOCKCHAIN™, the CHIA PROTOCOL™, CHIALISP™ and the “leaf Logo” (including the leaf logo alone when it refers to or indicates Chia), are trademarks or registered trademarks of Chia Network, Inc., a Delaware corporation.
-
-*There is no affliation between the Machinaris project and the main Chia Network project.*
