@@ -1,4 +1,4 @@
-Machinaris runs well inside Docker on Windows systems.  First, install and configure Docker Desktop for Windows.
+Machinaris runs well inside Docker on Windows systems.  First, install and configure [Docker Desktop](https://www.docker.com/products/docker-desktop) for Windows.
 
 ## Launching Machinaris
 
