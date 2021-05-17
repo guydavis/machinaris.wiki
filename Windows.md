@@ -1,7 +1,21 @@
 Machinaris runs well inside Docker on Windows systems.  First, install and configure Docker Desktop for Windows.
 
-## TODO
+## Launching Machinaris
 
+In Powershell, enter the following command:
 
+```
+docker run --name machinaris -t -p 8926:8926 -e TZ=MY_TIMEZONE -e plotter=true -e keys=/root/.chia/mnemonic.txt -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE\PATH:/plots:rw -d ghcr.io/guydavis/machinaris
+```
+
+Replacements above to make are:
+* MY_TIMEZONE: Change to your local timezone such as `America\Edmonton`.  Use `TZ database name` from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List).
+* MY_USERNAME: Your username in Windows.  Gives path like ->  C:\Users\jimbo\.machinaris
+* MY_PLOTTING_DRIVE: Probably the drive letter, and optionally path, to your fast temporary plotting space.
+* MY_PLOTS_DRIVE: Probably the drive letter, and optionally path, to your finished plots storage.
+
+When you run this command, you will be launching a fullnode of Chia along with Plotman CLI and Machinaris WebUI on top.  Check the Docker log output and browse to http://localhost:8926.
+
+NOTE: If you don't want to run a full-node, but just want to plot for example, then add `-e plotter=true` to above command for a simplified setup.
 
 The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.
