@@ -26,7 +26,7 @@ Overview:  Building upon the official Chia docker image, this adds the Plotman C
 Repository: ghcr.io/guydavis/machinaris
 Docker Hub URL: https://hub.docker.com/repository/docker/guydavis/machinaris
 Icon URL: https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/machinaris.png
-WebUI: http://[IP]:[PORT:5000]/
+WebUI: http://[IP]:[PORT:8926]/
 Extra Parameters: -t
 Network Type: Host
 ```
