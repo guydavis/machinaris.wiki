@@ -56,6 +56,10 @@ Change the following host paths in above:
 
 Once you have launched Machinaris, be sure to do the following, regardless of which platform you are using.
 
+## Import Key Mnemonic
+
+If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` (or similar) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
+
 ## Port-Forward TCP/8444
 
 For your full-node, you must port-forward your router back to your Docker container on port tcp/8444.  This is required to stay synced and thus participating in farming challenges.
