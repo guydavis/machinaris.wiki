@@ -19,7 +19,9 @@ Change the following host paths in above:
 
 ## Plotter-only
 
+```
 docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="plotter" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+```
 
 Change the following host paths in above:
 * /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
@@ -28,7 +30,9 @@ Change the following host paths in above:
 
 ## Farmer-only
 
+```
 docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="farmer" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+```
 
 Change the following host paths in above:
 * /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
@@ -37,7 +41,9 @@ Change the following host paths in above:
 
 ## Harvester-only
 
+```
 docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+```
 
 Change the following host paths in above:
 * /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
