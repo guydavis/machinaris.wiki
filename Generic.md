@@ -58,7 +58,7 @@ Once you have launched Machinaris, be sure to do the following, regardless of wh
 
 ## Import Key Mnemonic
 
-If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` (or similar) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
+If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
 ## OR Generate New Key
 
