@@ -1,5 +1,10 @@
 # Frequently Asked Questions
 
+##### Table of Contents  
+[General](#general)  
+[Farming](#farming) 
+[Plotting](#plotting)  
+
 ## General
 
 ### Can I use two (or more) final destination directories to hold my plots?
