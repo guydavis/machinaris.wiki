@@ -16,6 +16,8 @@ On the install screen, you must change the following paths to suit your system:
 
 If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnenomic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
 
+NOTE: By default, Machinaris is configured to run as a full-node with all services.  However, you may optionally specify a [`mode` environment variable](https://github.com/guydavis/machinaris/wiki/Generic#full-node) to launch as only a farmer, harvester, or just plotter.
+
 # Post-Install Configuration
 
 Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
