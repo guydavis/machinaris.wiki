@@ -4,6 +4,7 @@
 * [General](#general)  
 * [Farming](#farming) 
 * [Plotting](#plotting)  
+* [Security](#security)  
 
 ## General
 
