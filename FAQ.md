@@ -22,6 +22,7 @@ Finally, you need to configure both in-container paths in plotman.yaml similar t
 
 Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes and then set the plotman.yaml directories:tmp section to have two entries as shown:
 
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/plotman_double_tmp_dir.png) 
 
 ## Plotting
 
