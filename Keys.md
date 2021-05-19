@@ -1,14 +1,13 @@
-Key management can be accomplished using the CLI tools within the container.  For example, if your Machinaris container was named 'machinaris': 
+## Import Key Mnemonic
 
-```
-docker exec -it machinaris bash
-$ chia wallet show
-```
+If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
-The Docker container places your private key mnemonic in a text file named: 
+## OR Generate New Key
 
-`/root/.chia/mnemonic.txt`
+If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
 
-The container will create a new one if not found.  You can replace that with your existing key mnemonic if you chose.
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/machinaris_setup.png)
 
-NOTE: **For security, Machinaris will NEVER read from this file or display it in any way through the WebUI.**  You must view/edit it via your filesystem mounts or through a `docker exec -it` into the container.
+## View Public Key
+
+Click the link 'Settings | Keys' in Machinaris to view public key details.  To view private key details securely, you need to access the file described above on your host filesystem.  Or `chia wallet show --show-mnemonic-seed` from in-container.
