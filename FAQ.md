@@ -1,9 +1,9 @@
 # Frequently Asked Questions
 
 ##### Table of Contents  
-[General](#general)  
-[Farming](#farming) 
-[Plotting](#plotting)  
+* [General](#general)  
+* [Farming](#farming) 
+* [Plotting](#plotting)  
 
 ## General
 
