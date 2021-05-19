@@ -1,5 +1,28 @@
 # Frequently Asked Questions
 
+## General
+
+### Can I use two (or more) final destination directories to hold my plots?
+
+Yes, Machinaris supports this. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
+* `/mnt/disks/disk1/plots` mapped to `/plots/disk1` in container.
+* `/mnt/disks/disk2/plots` mapped to `/plots/disk2` in container.
+
+On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'
+
+Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would like:
+
+![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unraid_double_plots_dir.png) 
+
+Finally, you need to configure both in-container paths in plotman.yaml similar to shown:
+
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/plotman_double_plots_dir.png) 
+
+### Can I use two (or more) temporary plotting directories?
+
+Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes and then set the plotman.yaml directories:tmp section to have two entries as shown:
+
+
 ## Plotting
 
 ## Farming
