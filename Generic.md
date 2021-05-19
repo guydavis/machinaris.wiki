@@ -64,7 +64,7 @@ If you have an existing key mnemonic to use, you can place the single into a tex
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
 
-![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/machinaris-setup.png)
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/machinaris_setup.png)
 
 ## Port-Forward TCP/8444
 
