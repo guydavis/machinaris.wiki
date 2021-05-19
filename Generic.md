@@ -60,6 +60,12 @@ Once you have launched Machinaris, be sure to do the following, regardless of wh
 
 If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` (or similar) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
+## OR Generate New Key
+
+If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
+
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/machinaris-setup.png)
+
 ## Port-Forward TCP/8444
 
 For your full-node, you must port-forward your router back to your Docker container on port tcp/8444.  This is required to stay synced and thus participating in farming challenges.
