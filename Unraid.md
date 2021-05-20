@@ -35,7 +35,7 @@ DON'T's:
 
 ## Frequently Asked Questions
 
-### I already have the official Chia
+### Can I migrate from the official Chia Docker image?
 
 You can definitely perform a fresh-install of Machinaris as above, but *if you're already running* the [official Docker](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/), there is a quick way to copy the configuration over to Machinaris:
 `cp -r /mnt/user/appdata/chia /mnt/user/appdata/machinaris` This has the benefit of copying both your existing `mnemonic.txt` and also all the GBs of blockchain you have probably already downloaded.
