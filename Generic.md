@@ -9,7 +9,7 @@ As Machinaris is a pure-Docker solution for running the Chia™ either as full-n
 Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -31,7 +31,7 @@ Change the following host paths in above:
 ## Farmer-only
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="farmer" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="farmer" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -42,7 +42,7 @@ Change the following host paths in above:
 ## Harvester-only
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -59,6 +59,12 @@ Once you have launched Machinaris, be sure to do the following, regardless of wh
 ## Import Key Mnemonic
 
 If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
+
+If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
+
+```
+-e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
+```
 
 ## OR Generate New Key
 
