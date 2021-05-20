@@ -1,6 +1,6 @@
 Welcome to the Machinaris wiki!  Building upon the [official Chia™ docker image](https://github.com/orgs/Chia-Network/packages/container/package/chia), [Machinaris](https://github.com/guydavis/machinaris) bundles the [Plotman](https://github.com/ericaltendorf/plotman) plotting manager along with a simple WebUI:
 
-![](https://github.com/guydavis/machinaris/raw/main/docs/img/machinaris_home.png)
+![](https://github.com/guydavis/machinaris-unraid/raw/main/docs/img/machinaris_home.png)
 
 # Getting Started
 
