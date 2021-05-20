@@ -70,7 +70,7 @@ If you want to use more than one mnemonic key file, you can pass them as a colon
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
 
-![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/machinaris_setup.png)
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
 
 ## Port-Forward TCP/8444
 
@@ -78,4 +78,4 @@ For your full-node, you must port-forward your router back to your Docker contai
 
 Here's an example port-forward config from my Unifi-router:
 
-![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unifi_port_forward.png)
+![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unifi_port_forward.png)
