@@ -21,3 +21,13 @@ When you run this command, you will be launching a fullnode of Chia along with P
 NOTE: 
 * If you have an existing private key mnemonic, you can [import it](https://github.com/guydavis/machinaris/wiki/Keys#import-key-mnemonic).  Otherwise, Machinaris will prompt you to [generate a new one](https://github.com/guydavis/machinaris/wiki/Keys#or-generate-new-key) on first launch.
 * If you don't want to run a full-node, but [just want to plot](https://github.com/guydavis/machinaris/wiki/Generic#plotter-only) for example, then add `-e mode=plotter` to above run command. Other modes include `farmer` and `harvester`.
+
+# Post-Install Configuration
+
+Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
+
+## Tips and Tricks
+
+### Can I send my completed plots to another system when they're done?
+
+Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.
