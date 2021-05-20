@@ -2,6 +2,12 @@
 
 If you have an existing key mnemonic to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
+If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
+
+```
+-e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
+```
+
 ## OR Generate New Key
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
