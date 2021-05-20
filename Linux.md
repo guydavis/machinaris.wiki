@@ -1,6 +1,6 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.* 
 
-Machinaris runs well inside Docker on Linux systems. 
+Machinaris runs well inside Docker on Linux systems such as Ubuntu and others.
 
 First, install and configure Docker for Linux. This includes performing a [`docker login`](https://docs.docker.com/engine/reference/commandline/login/).
 
