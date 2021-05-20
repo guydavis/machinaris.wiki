@@ -69,3 +69,7 @@ If you don't have an existing private key to import, just launch Machinaris and 
 ## Port-Forward TCP/8444
 
 For your full-node, you must port-forward your router back to your Docker container on port tcp/8444.  This is required to stay synced and thus participating in farming challenges.
+
+Here's an example port-forward config from my Unifi-router:
+
+![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unifi_port_forward.png)
