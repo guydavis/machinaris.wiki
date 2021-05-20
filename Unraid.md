@@ -6,13 +6,13 @@
 
 The application is listed in the Unraid Community Applications (aka 'Apps' tab) on Unraid.  Just search for Machinaris (or Chia™):
 
-![AppsTab](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unraid-apps-tab.png)
+![AppsTab](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-apps-tab.png)
 
 On the install screen, you must change the following paths to suit your system:
 * /mnt/user/data/path/to/plots: Will hold the finished plot files after plotting and when farming. Can be on your array or unassigned disks.
 * /mnt/path/to/temp: Should be your fast temporary plotting space, likely [SSDs](https://github.com/Chia-Network/chia-blockchain/wiki/SSD-Endurance). Can be unassigned disks or an extra Raid-0 cache pool. Don't use your Unraid array!
 
-![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unraid-docker-settings.png)
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-docker-settings.png)
 
 If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnenomic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
 
