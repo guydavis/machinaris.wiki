@@ -4,6 +4,10 @@
 
 As Machinaris is a pure-Docker solution for running the Chia™ either as full-node, farmer-only, harvester-only, or plotter-only, the following general guidelines for Docker's `run` command are generally applicable.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[Macintosh]], [[Unraid]], [[Portainer]], and others.
 
+### Pre-requisites
+
+You'll need a recent Docker installed and you'll need to have logged into Docker Hub in order to pull the image.
+
 ## Full-Node
 
 Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
@@ -16,6 +20,8 @@ Change the following host paths in above:
 * /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
 * /path/to/plots: Will hold the finished plot files after plotting and when farming.
 * /path/to/temp: Should be your fast temporary plotting space.
+
+This pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
 
 ## Plotter-only
 
