@@ -1,4 +1,4 @@
-*The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+*The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.* Also, check the [Unraid Support](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui) forum.
 
 # Unraid Installation
 
