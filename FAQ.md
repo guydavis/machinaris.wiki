@@ -18,17 +18,17 @@ On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'
 
 Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would like:
 
-![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/unraid_double_plots_dir.png) 
+![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
 Finally, you need to configure both in-container paths in plotman.yaml similar to shown:
 
-![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/plotman_double_plots_dir.png) 
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_plots_dir.png) 
 
 ### Can I use two (or more) temporary plotting directories?
 
 Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes and then set the plotman.yaml directories:tmp section to have two entries as shown:
 
-![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/wiki/images/plotman_double_tmp_dir.png) 
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
 
 ## Plotting
 
