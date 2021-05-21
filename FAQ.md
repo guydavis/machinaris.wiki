@@ -14,7 +14,7 @@ Yes, Machinaris supports this. First, you need to mount them as separate volumes
 * `/mnt/disks/disk1/plots` mapped to `/plots/disk1` in container.
 * `/mnt/disks/disk2/plots` mapped to `/plots/disk2` in container.
 
-On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'` and `-v '/mnt/disks/disk2/plots':'/plots/disk2':'rw'
+On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'` and `-v '/mnt/disks/disk2/plots':'/plots/disk2':'rw'`
 
 Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would be like:
 
@@ -30,9 +30,9 @@ Yes, see answer above, but it's simpler for plotting.  Just mount both temp plot
 * `/mnt/disks/ssd1` mapped to `/plotting1` in container.
 * `/mnt/disks/ssd2` mapped to `/plotting2` in container.
 
-On Docker run, this looks like `-v '/mnt/disks/ssd1':'/plotting1':'rw'` and `-v '/mnt/disks/ssd2':'/plotting2':'rw'
+On Docker run, this looks like `-v '/mnt/disks/ssd1':'/plotting1':'rw'` and `-v '/mnt/disks/ssd2':'/plotting2':'rw'`
 
- Then set the plotman.yaml `directories:tmp` section to have two entries similar to this:
+Then set the plotman.yaml `directories:tmp` section to have two entries similar to this:
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
 
