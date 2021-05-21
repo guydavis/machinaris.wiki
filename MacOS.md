@@ -1,8 +1,6 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-Machinaris runs well inside Docker on MacOS (Intel) systems, though unfortunately not yet MacOS (Apple) systems. 
-
-First, install and configure [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac) for MacOS.
+Machinaris runs well inside Docker on MacOS (Intel) systems, though unfortunately not yet MacOS (Apple) systems. First, install and configure [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac) for MacOS.
 
 ## Launching Machinaris
 
