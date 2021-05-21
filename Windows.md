@@ -7,7 +7,7 @@ Machinaris runs well inside Docker on Windows systems.  First, install and confi
 In Powershell, enter the following command:
 
 ```
-docker run --name machinaris -t -p 8926:8926 -e TZ=MY_TIMEZONE -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE\PATH:/plots:rw -d ghcr.io/guydavis/machinaris
+docker run --name machinaris -t -p 8926:8926 -e TZ=MY_TIMEZONE -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw -d ghcr.io/guydavis/machinaris
 ```
 
 Replacements above to make are:
