@@ -16,7 +16,7 @@ Yes, Machinaris supports this. First, you need to mount them as separate volumes
 
 On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'
 
-Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would like:
+Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would be like:
 
 ![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
