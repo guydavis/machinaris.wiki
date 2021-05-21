@@ -13,13 +13,14 @@ You'll need a recent Docker installed and you'll need to have logged into Docker
 Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Denver" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
 * /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
 * /path/to/plots: Will hold the finished plot files after plotting and when farming.
 * /path/to/temp: Should be your fast temporary plotting space.
+* America/Edmonton: Change to your local timezone.
 
 This pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
 
