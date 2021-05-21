@@ -26,7 +26,13 @@ Finally, you need to configure both in-container paths in plotman.yaml similar t
 
 ### Can I use two (or more) temporary plotting directories?
 
-Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes and then set the plotman.yaml directories:tmp section to have two entries as shown:
+Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes in-container.  For example, let's say you have:
+* `/mnt/disks/ssd1` mapped to `/plotting1` in container.
+* `/mnt/disks/ssd2` mapped to `/plotting2` in container.
+
+On Docker run, this looks like `-v '/mnt/disks/ssd1':'/plotting1':'rw' and `-v '/mnt/disks/ssd2':'/plotting2':'rw'
+
+ Then set the plotman.yaml `directories:tmp` section to have two entries similar to this:
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
 
