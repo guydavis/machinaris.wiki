@@ -38,6 +38,8 @@ Change the following host paths in above:
 
 ## Farmer-only
 
+It's possible to run [only as a farmer](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
+
 ```
 docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="farmer" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
@@ -49,6 +51,8 @@ Change the following host paths in above:
 * America/Edmonton: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
 ## Harvester-only
+
+It's possible to run [only as a harvester](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
 
 ```
 docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
