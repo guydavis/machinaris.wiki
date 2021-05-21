@@ -32,6 +32,10 @@ Yes, see answer above, but it's simpler for plotting.  Just mount both temp plot
 
 ## Plotting
 
+### Can I send my completed plots to another system when they're done?
+
+Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.
+
 ## Farming
 
 ### How come Machinaris shows zero plots farming right after restart?
