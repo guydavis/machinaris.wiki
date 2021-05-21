@@ -25,9 +25,3 @@ NOTE:
 # Post-Install Configuration
 
 Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
-
-## Tips and Tricks
-
-### Can I send my completed plots to another system when they're done?
-
-Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.
