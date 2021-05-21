@@ -16,4 +16,8 @@ If you don't have an existing private key to import, just launch Machinaris and 
 
 ## View Public Key
 
-Click the link 'Settings | Keys' in Machinaris to view public key details.  To view private key details securely, you need to access the file described above on your host filesystem.  Or `chia wallet show --show-mnemonic-seed` from in-container.
+Click the link 'Settings | Keys' in Machinaris to view public key details.  Alternatively, you can execute the `chia show wallet` command from in-container (`docker exec -it machinaris bash`)
+
+## View Private Key
+
+However, the Machinaris WebUI won't show your existing private key for security.  To view private key details securely, you need to access the file described above on your host filesystem.  Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
