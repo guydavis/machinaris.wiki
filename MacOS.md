@@ -18,6 +18,8 @@ Replacements above to make are:
 
 When you run this command, you will be launching a fullnode of Chia along with Plotman CLI and Machinaris WebUI on top.  Check the Docker log output and browse to http://localhost:8926.
 
+![MacOS](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_macos.png)
+
 NOTE: 
 * If you have an existing private key mnemonic, you can [import it](https://github.com/guydavis/machinaris/wiki/Keys#import-key-mnemonic).  Otherwise, Machinaris will prompt you to [generate a new one](https://github.com/guydavis/machinaris/wiki/Keys#or-generate-new-key) on first launch.
 * If you don't want to run a full-node, but [just want to plot](https://github.com/guydavis/machinaris/wiki/Generic#plotter-only) for example, then add `-e mode=plotter` to above run command. Other modes include `farmer` and `harvester`.
