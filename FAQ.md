@@ -42,6 +42,10 @@ Then set the plotman.yaml `directories:tmp` section to have two entries similar 
 
 Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.
 
+### Can I restart/update the container without killing my plotting jobs?
+
+Unfortunately, no.  A Docker container is a lot like a small virtual machine, so restarting the container is like rebooting the VM.  However, if you are plotting, first stop Plotman on the Plotting page.  This will prevent new plotting jobs from launching, but will allow existing jobs to complete. Then later, when your plotting jobs are done, you can restart the Machinaris container and/or update the Docker image without impacting plotting.
+
 ## Farming
 
 ### How come Machinaris shows zero plots farming right after restart?
