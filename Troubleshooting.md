@@ -1,1 +1,17 @@
-## Placeholder for Inevitable Troubles
+Here are some common issues encountered by Machinaris users.  Solutions provided.
+
+## My Plots/Plotting/Key Files and Folders aren't found!
+
+Machinaris runs as a Docker container.  Think of this as a tiny virtual machine (VM) running on your host computer (Windows/Linux/Mac/etc).  The Machinaris "VM" only knows about itself and it's filesystem. Using Docker volume mounts at container runtime, the Machinaris container has access to a handful of directories/folders on the host computer.  However, the paths to a file within the Machinaris container and on the host filesystem ARE NOT THE SAME.
+
+For example, when launching Machinaris on the Unraid host OS, the following host:container volume mapping is included:
+```
+-v '/home/USER/.machinaris':'/root/.chia':'rw'
+```
+Let's break this down:
+1. On the HOST filesystem, there is a folder named `/home/USER/.machinaris`
+2. Inside the CONTAINER (aka VM), that same folder is mounted (read/write) at location: `/root/.chia`
+
+If you create a file on the HOST filesystems named `mnemonic.txt` and put it in `/home/USER/.machinaris`, then programs running inside the CONTAINER will access this new file at `/root/.chia/mnemonic.txt`.  It is the same file, but accessed at two different paths depending on whether you are at the HOST or CONTAINER level.
+
+The same holds true for other paths such as [completed plots](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots) and [temporary plotting](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-temporary-plotting-directories) directories.  Please understand the difference between a path on the HOST OS and in the Docker CONTAINER.
