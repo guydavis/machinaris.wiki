@@ -13,16 +13,16 @@ You'll need a recent Docker installed and you'll need to have logged into Docker
 Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
-Change the following host paths in above:
-* /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* /path/to/plots: Will hold the finished plot files after plotting and when farming.
-* /path/to/temp: Should be your fast temporary plotting space.
-* America/Edmonton: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+Change the following host paths and variables highlighted in bold, before running the command above:
+* /home/*USER*/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
+* */path/to/plots*: Will hold the finished plot files after plotting and when farming.
+* */path/to/temp*: Should be your fast temporary plotting space.
+* *America/Edmonton*: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-This pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
+This will pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
 
 ## Plotter-only
 
