@@ -15,3 +15,6 @@ Let's break this down:
 If you create a file on the HOST filesystems named `mnemonic.txt` and put it in `/home/USER/.machinaris`, then programs running inside the CONTAINER will access this new file at `/root/.chia/mnemonic.txt`.  It is the same file, but accessed at two different paths depending on whether you are at the HOST or CONTAINER level.
 
 The same holds true for other paths such as [completed plots](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots) and [temporary plotting](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-temporary-plotting-directories) directories.  Please understand the difference between a path on the HOST OS and in the Docker CONTAINER.
+
+## How can I use the commandline (CLI) inside the Machinaris container?
+
