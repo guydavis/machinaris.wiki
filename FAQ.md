@@ -10,7 +10,7 @@
 
 ### Can I use two (or more) final destination directories to hold my plots?
 
-Yes, Machinaris supports this. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
+Yes, Machinaris supports this for both farming and as a plotting destination. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
 * `/mnt/disks/disk1/plots` mapped to `/plots/disk1` in container.
 * `/mnt/disks/disk2/plots` mapped to `/plots/disk2` in container.
 
