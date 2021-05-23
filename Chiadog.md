@@ -4,6 +4,8 @@
 
 Machinaris uses ChiaDog as the primary backbone for Alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs.
 
+![Example](https://media.discordapp.net/attachments/846019270155829308/846019648028803152/unknown.png)
+
 ## Pushover
 
 TODO
