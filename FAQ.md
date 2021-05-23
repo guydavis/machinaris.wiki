@@ -52,6 +52,14 @@ Unfortunately, no.  A Docker container is a lot like a small virtual machine, so
 
 Some users, particularly those with lots of plots, have reported that the main Machinaris status (and `chia farm summary` behind the scenes) report zero plots on initial start up, even when plots exist in the `/plots` directory.  This generally resolves itself as Chia catches up on syncing/startup so just wait a while and check later.  One user reported 30 minutes for them once.
 
+### Warning! Chia is farming X plots, but Machinaris found Y *.plot files on disk.
+
+This is only a warning as there are many possible causes.  Some are transient and will resolve themselves within a day or so:
+* For example, you're in the middle of copying a plot over to your plots drive. The whole file is not there yet.
+
+However, if you are seeing this warning permanently, then you may have a bigger problem.
+* For example, some of your plots were made with a key which is not currently configured in the Chia farmer.  You should run a `chia plots check` CLI command and check the output carefully.
+
 ## Security
 
 ### Why doesn't Machinaris offer an authentication mechanism to allow logins?
