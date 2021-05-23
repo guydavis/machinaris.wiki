@@ -1,4 +1,3 @@
-# ChiaDog
 ChiaDog's Source Code can be found [here.](https://github.com/martomi/chiadog)
 ### Note; ChiaDog integration with Machinaris is still in development.
 
