@@ -1,0 +1,147 @@
+# ChiaDog
+ChiaDog's Source Code can be found [here.](https://github.com/martomi/chiadog)
+### Note; ChiaDog integration with Machinaris is still in development.
+
+Machinaris uses ChiaDog as the primary backbone for Alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs.
+
+![Example](https://github.com/guydavis/machinaris-unraid/blob/master/docs/img/ChiaDog-1-Example.png?raw=true)
+
+# Configuration
+
+To configure ChiaDog within Machinaris, please select the "Alerts" tab under the "Settings" button on the left side panel.
+
+![Alert Config](https://github.com/guydavis/machinaris-unraid/blob/master/docs/img/ChiaDog-2-Config.png?raw=true)
+
+## Pushover
+
+Pushover is a service that allows you to have Push Notifications sent directly to your phone, to learn more, see their website 
+[here.](https://pushover.net)
+
+**Please Note, Pushover is a Paid Subscription**
+
+To get Pushover to work with ChiaDog, simply get your API Token & Key, and add them to the config, and set Enable to True;
+
+```
+  pushover:
+    enable: true
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      api_token: 'Your_API_Token'
+      user_key: 'Your_API_Key'
+```
+_Don't delete the ' marks_
+
+## Telegram
+
+To use Telegram notifications, you will need to create a Telegram Bot, please see Telegram's documentation on this 
+[here.](https://core.telegram.org/bots)
+
+You will also need the Chat ID of the chat in which you would like your Telegram Bot to post Alerts, get the Chat ID by following instructions 
+[here.](https://sean-bradley.medium.com/get-telegram-chat-id-80b575520659)
+
+Finally, set Enable to True, and insert your Bot's API Token and the Chat ID;
+
+```
+  telegram:
+    enable: true
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      bot_token: 'Your_API_Token'
+      chat_id: 'Your_Chat_ID'
+```
+_Don't delete the ' marks_
+
+## E-mail (SMTP)
+
+ChiaDog is able to send Email Alerts, but this will require an Email Account and information about your Email's SMTP Server.
+
+Below is a table of the most commonly used email services, their documentation on their SMTP Servers, and their general info.
+
+| Service Documentation | SMTP Server | Supported Ports | Encryption |
+| :---: | ------------- | ------------- | ------------- |
+| [Google Gmail](https://support.google.com/a/answer/176600?hl=en) | `smtp-relay.gmail.com` | 25, 465, or 587 | SSL/TLS |
+| [Outlook Mail](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040) | `smtp-mail.outlook.com` | 993 | STARTTLS |
+| [iCloud Mail](https://support.apple.com/en-us/HT202304) | `imap.mail.me.com` | 587 | SSL/TLS |
+
+1. Set Enable to True
+2. Set Sender Address and Name.  
+_This can be anything._
+3. Set Recipient Address.  
+_This can be any valid address you wish to use._
+4. Enter your account's username and password  
+_If you have **Two Factor Authentication** On, please see your service's documentation before proceeding._
+5. Set **Host** to your service's SMTP Server
+6. Set **Port** to your service's SMTP Port
+
+```
+  smtp:
+    enable: true
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      sender: 'chia@example.com'
+      sender_name: 'chiadog'
+      recipient: 'you@example.com'
+      username_smtp: 'username'
+      password_smtp: 'password'
+      host: 'smtp.example.com'
+      port: 587
+```
+_Don't delete the ' marks_
+
+## Discord
+
+Integrating ChiaDog to your Discord Server is extremely easy, all you need is a Webhook URL. See instructions [here.](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+
+Set Enable to True, and enter your Webhook URL.
+
+```
+  discord:
+    enable: true
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      webhook_url: 'https://discord.com/api/webhooks/...'
+```
+_Don't delete the ' marks_
+
+## Slack
+
+Similarly to Discord, Slack only requires a Webhook URL to function, however it's a few more steps to get this setup. See Slack's documentation [here.](https://api.slack.com/messaging/webhooks)
+
+Set Enable to True, and enter your Webhook URL.
+
+```
+  slack:
+    enable: true
+    daily_stats: true
+    wallet_events: true
+    credentials:
+     webhook_url: 'https://hooks.slack.com/services/...'
+```
+_Don't delete the ' marks_
+
+## MQTT
+
+ChiaDog is able to communicate with MQTT / Internet of Things Integrations, it specifically uses Paho-Mqtt, with documentation found [here.](https://pypi.org/project/paho-mqtt/)
+
+Please note, that this integration isn't included with Machinaris, so tinkering is required. Please see ChiaDog's documentation [here.](https://github.com/martomi/chiadog/blob/main/INTEGRATIONS.md#mqtt)
+
+```
+  mqtt:
+    enable: false
+    daily_stats: true
+    wallet_events: true
+    topic: chia/chiadog/alert
+    qos: 1
+    retain: false
+    credentials:
+      host: '192.168.0.10'
+      port: 8883
+      username: ''
+      password: ''
+```
+_Don't delete the ' marks_
+
