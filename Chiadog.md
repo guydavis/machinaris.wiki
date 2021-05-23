@@ -1,6 +1,8 @@
 # Chiadog
+[Source Code](https://github.com/martomi/chiadog)
+### Note; ChiaDog integration with Machinaris is still in development.
 
-TODO: Add general overview of Chiadog's config options with link to main project
+Machinaris uses ChiaDog as the primary backbone for Alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs.
 
 ## Pushover
 
