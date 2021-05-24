@@ -36,6 +36,16 @@ Then set the plotman.yaml `directories:tmp` section to have two entries similar 
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
 
+### Why are there no challenges shown on the main Machinaris page?
+
+If you are farming successfully, every 10 secs or so, you should see a new challenge such as this:
+ 
+![Challenges](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/main_screen_challenges.png) 
+
+If you don't see any challenges, it could be fine. Perhaps you don't have plots, perhaps you still syncing, perhaps you started up...
+
+However, if the problem persists, then you are NOT farming and you are not eligible to win XCH rewards.  If that's the case, take a close look at the Alerts page for notifications of errors from Chiadog.  Also, it's worth looking into the Chia log yourself.  Depending on your volume mounts, you'll find `mainnet/logs/debug.log`.
+
 ## Plotting
 
 ### Can I send my completed plots to another system when they're done?
