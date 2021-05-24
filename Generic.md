@@ -27,7 +27,7 @@ This will pull the Machinaris image from Docker Hub and launch it on your system
 ## Plotter-only
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="plotter" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'keys'='/root/.chia/mnemonic.txt' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="plotter" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'farmer_pk'='YOUR_FARMER_PK' -e 'farmer_pk'='YOUR_POOL_PK' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -35,6 +35,7 @@ Change the following host paths in above:
 * /path/to/plots: Will hold the finished plot files after plotting and when farming.
 * /path/to/temp: Should be your fast temporary plotting space.
 * America/Edmonton: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+* YOUR_FARMER_PK and YOUR_POOL_PK: Provide your wallet's public farmer and pool keys, else provide mnemonic.txt as usual.
 
 ## Farmer-only
 
