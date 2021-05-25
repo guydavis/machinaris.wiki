@@ -1,6 +1,8 @@
 The Grafana dashboard platform can be used to build beautiful reporting of your Chia farming and plotting.  Here are some great pre-built dashboards to try:
 
+
 ## ChiaMon
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chiamon_machinaris_01.png)
 ### Unraid
 **Prerequirements**
 * in a normal Unraid Setup the appdata is located in `/mnt/user/appdata`  
@@ -80,5 +82,3 @@ then compile the containers with
 `docker-compose up -d`  
   
 if everything is working you can go to `http://IP_OF_YOUR_SERVER:3000` to visit Grafana
-
-TODO --> add some screenshots
