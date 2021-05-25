@@ -1,4 +1,4 @@
-Welcome to the Machinaris wiki!  Building upon the [official Chia™ binaries](https://github.com/orgs/Chia-Network), [Machinaris](https://github.com/guydavis/machinaris) bundles the [Plotman](https://github.com/ericaltendorf/plotman) plotting manager, [Chiadog](https://github.com/martomi/chiadog) along with a simple WebUI:
+Welcome to the Machinaris wiki!  Building upon the [official Chia™ binaries](https://github.com/orgs/Chia-Network), [Machinaris](https://github.com/guydavis/machinaris) bundles the [Plotman](https://github.com/ericaltendorf/plotman) plotting manager and [Chiadog](https://github.com/martomi/chiadog) log monitor along with a simple WebUI:
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_home.png)
 
@@ -10,6 +10,7 @@ Installation instructions are available for many platforms
 * [[MacOS]]
 * [[Linux]]
 * [[Unraid]]
+* [[NAS]]
 * [[Generic]]
 
 The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.
