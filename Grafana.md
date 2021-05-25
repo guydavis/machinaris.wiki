@@ -15,6 +15,7 @@ then clone the repository from chiamon
 then go into the chiamon directory  
 `cd chiamon`  
 then edit the docker-compose.yml to fit your settings  
+`vi docker-compose.yml` / `nano docker-compose-yml`
 **example:**  
 ```version: '2'
 services:
