@@ -7,6 +7,14 @@ The Grafana dashboard platform can be used to build beautiful reporting of your 
 * Setup Machinaris from the 'Community Applications' Page
 * check that `git` is installed (verify with `git --version`)
 
+in your unraid terminal (not in the machinaris container) cd into appdata
+`cd /mnt/user/appdata`
+then clone the repository from chiamon
+`git clone https://github.com/retzkek/chiamon`
+then go into the chiamon directory
+`cd chiamon`
+
+
 
 
 
