@@ -70,7 +70,8 @@ services:
 volumes:
   prom_data:
 ```
---> just edit line 20 from the node_exporter section to `- '/:/host:ro'` here with the original docker-compose.yaml (`- '/:/host:ro,rslave'`) it will throw a error  
+--> just edit line 20 from the node_exporter section to `- '/:/host:ro'`  
+here with the original docker-compose.yaml (`- '/:/host:ro,rslave'`) it will throw a error  
 
 then compile the containers with  
 `docker-compose up -d`  
