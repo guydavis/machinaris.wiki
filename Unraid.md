@@ -46,7 +46,7 @@ type in your Unraid-Terminal
 `curl -L "https://github.com/docker/compose/releases/download/1.25.5/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 `sudo chmod +x /usr/local/bin/docker-compose`  
 
-### To get `docker-compose` persinst (after reboot) in Unraid  
+**To get `docker-compose` persist (after reboot) in Unraid**
 create a file here  
 `/boot/config/bash_axtra.cfg`  
 with this content
