@@ -39,3 +39,30 @@ DON'T's:
 
 You can definitely perform a fresh-install of Machinaris as above, but *if you're already running* the [official Docker](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/), there is a quick way to copy the configuration over to Machinaris:
 `mkdir -p /mnt/user/appdata/machinaris && cp -r /mnt/user/appdata/chia/* /mnt/user/appdata/machinaris/` This has the benefit of copying both your existing `mnemonic.txt` and also all the GBs of blockchain you have probably already downloaded.
+
+### Get ``docker-compose`` in Unraid  
+  
+type in your Unraid-Terminal    
+`curl -L "https://github.com/docker/compose/releases/download/1.25.5/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+`sudo chmod +x /usr/local/bin/docker-compose`  
+
+### To get `docker-compose` persinst (after reboot) in Unraid  
+create a file here  
+`/boot/config/bash_axtra.cfg`  
+with this content
+```
+#docker-compose as container
+alias docker-compose='docker run --rm \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v "$PWD:$PWD" \
+    -w="$PWD" \
+    docker/compose:latest'
+```  
+  
+then add to your `/boot/config/go`
+```
+# Customise bash
+cat /boot/config/bash_extra.cfg >> /root/.bash_profile
+```  
+  
+this will make an alias when you are booting up and if you need `docker-compose` it will download it...
