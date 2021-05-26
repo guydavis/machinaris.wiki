@@ -75,4 +75,31 @@ However, if you are seeing this warning permanently, then you **may have a bigge
 
 ### Why doesn't Machinaris offer an authentication mechanism to allow logins?
 
-Machinaris is a simple web app for access to your blockchain and plotting.  It is intended for use on your local area network only, but you may choose to [proxy access](https://github.com/guydavis/machinaris/wiki/Nginx) to it via other web servers.  If you do this, then your web server should have many means of securing/authenticating access to proxy targets such as Machinaris.  The onus is on you to configure this correctly for you particular setting. 
+Machinaris is a simple web app for access to your blockchain and plotting.  It is intended for use on your local area network only, but you may choose to [proxy access](https://github.com/guydavis/machinaris/wiki/Nginx) to it via other web servers.  If you do this, then your web server should have many means of securing/authenticating access to proxy targets such as Machinaris.  The onus is on you to configure this correctly for you particular setting.  
+  
+## Get ``docker-compose`` in Unraid  
+  
+type in your Unraid-Terminal    
+`curl -L "https://github.com/docker/compose/releases/download/1.25.5/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+`sudo chmod +x /usr/local/bin/docker-compose`  
+
+### To get `docker-compose` persinst (after reboot) in Unraid  
+create a file here  
+`/boot/config/bash_axtra.cfg`  
+with this content
+```
+#docker-compose as container
+alias docker-compose='docker run --rm \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v "$PWD:$PWD" \
+    -w="$PWD" \
+    docker/compose:latest'
+```  
+  
+then add to your `/boot/config/go`
+```
+# Customise bash
+cat /boot/config/bash_extra.cfg >> /root/.bash_profile
+```  
+  
+this will make an alias when you are booting up and if you need `docker-compose` it will download it...
