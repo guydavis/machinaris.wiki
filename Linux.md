@@ -2,6 +2,6 @@
 
 Machinaris runs well inside Docker on Linux systems such as Ubuntu and others.
 
-First, install and configure Docker for Linux. This includes performing a [`docker login`](https://docs.docker.com/engine/reference/commandline/login/).
+First, install and configure Docker for Linux. As you're going to pull a public image, you should not need to [`docker login`](https://docs.docker.com/engine/reference/commandline/login/).
 
 Then follow the [Docker Run guide](https://github.com/guydavis/machinaris/wiki/Generic).
