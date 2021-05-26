@@ -8,7 +8,7 @@ The Grafana dashboard platform can be used to build beautiful reporting of your 
 * in a normal Unraid Setup the appdata is located in `/mnt/user/appdata`  
 * Setup Machinaris from the 'Community Applications' Page
 * check that `git` is installed (verify with `git --version`)
-* `docker-compose` installed (`TODO:little guide here to help`)
+* `docker-compose` installed ([Get `docker-compose` on Unraid](https://github.com/guydavis/machinaris/wiki/FAQ#get-docker-compose-in-unraid))
 
 in your unraid terminal (not in the machinaris container) cd into appdata  
 `cd /mnt/user/appdata`  
