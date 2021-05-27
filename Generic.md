@@ -47,7 +47,7 @@ Here's an example docker-compose:
 ## Plotter-only
 
 ```
-docker run -d --name='machinaris' -p 8926:8926 -e TZ="America/Edmonton" -e mode=plotter -e farmer_pk=YOUR_FARMER_PK -e farmer_pk=YOUR_POOL_PK -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' -p 8926:8926 -e TZ="America/Edmonton" -e mode=plotter -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
