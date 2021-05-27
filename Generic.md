@@ -13,7 +13,7 @@ You'll need a recent Docker installed and you'll need to have logged into Docker
 Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
@@ -27,7 +27,7 @@ This will pull the Machinaris image from Docker Hub and launch it on your system
 ## Plotter-only
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="plotter" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -e 'farmer_pk'='YOUR_FARMER_PK' -e 'farmer_pk'='YOUR_POOL_PK' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="plotter" -e 'farmer_pk'='YOUR_FARMER_PK' -e 'farmer_pk'='YOUR_POOL_PK' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -42,7 +42,7 @@ Change the following host paths in above:
 It's possible to run [only as a farmer](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="farmer" -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="farmer" -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -56,7 +56,7 @@ Change the following host paths in above:
 It's possible to run [only as a harvester](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
 
 ```
-docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -e 'TCP_PORT_8555'='8555' -e 'TCP_PORT_8444'='8444' -e 'TCP_PORT_8926'='8926' -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' --net='host' -e TZ="America/Edmonton" -e mode="harvester" -e farmer_address=myfarmer -e farmer_port=myfarmerport -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
