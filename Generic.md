@@ -6,7 +6,7 @@ As Machinaris is a pure-Docker solution for running the Chia™ either as full-n
 
 ### Pre-requisites
 
-You'll need a recent Docker installed and you'll need to have logged into Docker Hub in order to pull the image.
+You'll need a recent Docker installed.
 
 ## Full-Node
 
