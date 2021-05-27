@@ -24,6 +24,26 @@ Change the following host paths and variables highlighted in bold, before runnin
 
 This will pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
 
+### Docker Compose
+
+Here's an example docker-compose:
+```
+  machinaris:
+    container_name: machinaris
+    image: ghcr.io/guydavis/machinaris
+    restart: always
+    tty: true
+    ports:
+      - "8444:8444"
+      - "8926:8926"
+    volumes:
+      - "/home/USER/.machinaris:/root/.chia:rw"
+      - "/path/to/plotting:/plotting:rw"
+      - "/path/to/plots:/plots:rw"
+    environment:
+      - TZ=$TZ
+```
+
 ## Plotter-only
 
 ```
