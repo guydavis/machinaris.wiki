@@ -27,4 +27,4 @@ NOTE:
 
 # Post-Install Configuration
 
-Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
+Once you have Machinaris installed on your Macintosh, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
