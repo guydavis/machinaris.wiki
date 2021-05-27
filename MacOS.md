@@ -23,6 +23,7 @@ When you run this command, you will be launching a fullnode of Chia along with P
 NOTE: 
 * If you have an existing private key mnemonic, you can [import it](https://github.com/guydavis/machinaris/wiki/Keys#import-key-mnemonic).  Otherwise, Machinaris will prompt you to [generate a new one](https://github.com/guydavis/machinaris/wiki/Keys#or-generate-new-key) on first launch.
 * If you don't want to run a full-node, but [just want to plot](https://github.com/guydavis/machinaris/wiki/Generic#plotter-only) for example, then add `-e mode=plotter` to above run command. Other modes include `farmer` and `harvester`.
+* Docker on MacOS seems to not expose a port unless you explicitly include `-p 8926:8926` such as in above example.  If you can't reach the WebUI, please double check this is present in your `docker run` command.
 
 # Post-Install Configuration
 
