@@ -65,4 +65,8 @@ location ^~ /machinaris {
 }
 ```
 
+## Example: Nginx + Organizr
+
+![Proxy](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/nginx_organizr.png)
+
 Big thanks to @Allram on Discord for suggesting that Machinaris build in proxy support from day one!
