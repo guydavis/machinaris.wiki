@@ -11,4 +11,4 @@ Change the following host paths in above:
 * /path/to/plots: Will hold the finished plot files after plotting and when farming.
 * /path/to/temp: Should be your fast temporary plotting space.
 
-More details on [other launch modes](https://github.com/guydavis/machinaris/wiki/Generic#plotter-only) are available too.
+More details on [other launch modes](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) are available too.
