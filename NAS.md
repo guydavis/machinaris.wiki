@@ -6,8 +6,8 @@ TODO
 
 ## Qnap
 
-Users have reported being able to create a Docker container following the QNap wizard-process, mapping the environment variables and volume mounts described in the [generic Docker guide](https://github.com/guydavis/machinaris/wiki/Generic), to QNap container settings.  Thanks for the testing feedback to user Brancliff.
+Users have reported being able to create a Docker container following the QNap wizard-process, mapping the environment variables and volume mounts described in the general [Docker guide](https://github.com/guydavis/machinaris/wiki/Docker), to QNap container settings.  Thanks for the testing feedback to user Brancliff.
 
 ## Synology
 
-Please see the [generic Docker guide](https://github.com/guydavis/machinaris/wiki/Generic) for the environment variables and volume mounts needed to run Machinaris on Synology.  Please let the team know the tips you have when successful!
+Please see the [generic Docker guide](https://github.com/guydavis/machinaris/wiki/Docker) for the environment variables and volume mounts needed to run Machinaris on Synology.  Please let the team know the tips you have when successful!
