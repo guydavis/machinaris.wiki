@@ -18,3 +18,14 @@ The same holds true for other paths such as [completed plots](https://github.com
 
 ## How can I use the commandline (CLI) inside the Machinaris container?
 
+First you need to get a shell inside the container, for general Docker users, this is likely:
+
+```
+docker exec -it machinaris bash
+```
+
+Some systems, such as Unraid, may offer a window which enters directly to the in-container shell.
+
+![ContainerCLI](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_container_cli.png)
+
+Once there you can run commands against the `chia`, `plotman`, etc binaries.
