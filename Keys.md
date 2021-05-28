@@ -1,4 +1,8 @@
-For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one.  If running a stripped down Machinaris in [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) or [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) modes only, then see the setup for each.
+For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one as described below. 
+
+However, if running a stripped down Machinaris, see the special setup linked:
+* [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) - only farmer's CA certificates
+* [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) - only pool and farmer public keys
 
 ## Import Key Mnemonic
 
