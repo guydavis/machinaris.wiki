@@ -15,7 +15,9 @@ The following image tags will be available:
 
 ## Chiapos
 
-As of May 2021, the [Chiapos multithreading improvements](https://github.com/xrobau/chiapos) are available in a separate Machinaris image, for potentially improving plotting speed, particularly on faster/newer CPUs.  While it doesn't speed plotting up on all systems, you may want to give it a try **at your own risk**.  This image is exactly the Machinaris mainine plus the [patch](https://gist.github.com/SippieCup/8420c831ffcd74f4c4c3c756d1bda912).  To use it, pull image:
+As of May 2021, the [Chiapos multithreading improvements](https://github.com/xrobau/chiapos) are available in a separate Machinaris image, for potentially improving plotting speed, particularly on faster/newer CPUs.  While it doesn't speed plotting up on all systems, you may want to give it a try **at your own risk**.  This image is exactly the Machinaris mainine plus the [patch](https://gist.github.com/SippieCup/8420c831ffcd74f4c4c3c756d1bda912).  
+
+To use it, pull image:
 * ghcr.io/guydavis/machinaris:chiapos
 
 
