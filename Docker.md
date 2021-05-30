@@ -95,7 +95,7 @@ Before running the container, create the `.machinaris` directory and place a exp
 
 # Post-Install Configuration
 
-Once you have launched Machinaris, be sure to do the following, regardless of which platform you are using.
+Once you have launched Machinaris, be sure to do the following, regardless of which platform you are using. For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one as described below.  Plotter and harvester modes DO NOT require key import or generation (see steps above).
 
 ## Import Key Mnemonic
 
