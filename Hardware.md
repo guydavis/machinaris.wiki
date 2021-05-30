@@ -23,6 +23,8 @@ Given a pair of high-endurance SSDs, you can use Windows Storage Spaces to creat
 
 ![Cache](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_storage_spaces_temp.png)
 
+I've got this combined volume mounted as my T: drive, which is then mapped into the Machinaris container at the in-container path of '/plotting'.
+
 ## RAID-O for Linux
 
 Haven't tried this, but sounds like `mdadm` is the way-to-go here.
