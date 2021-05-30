@@ -51,10 +51,12 @@ docker run -d --name='machinaris' -p 8926:8926 -e TZ="America/Edmonton" -e mode=
 ```
 
 Change the following host paths in above:
-* /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* /path/to/plots: Will hold the finished plot files after plotting and when farming.
-* /path/to/temp: Should be your fast temporary plotting space.
-* America/Edmonton: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+Change the following host paths and variables highlighted in bold, before running the command above:
+* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
+* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
+* **/path/to/temp**: Should be your fast temporary plotting space.
+* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+
 * YOUR_FARMER_PK and YOUR_POOL_PK: Provide your wallet's public farmer and pool keys, else provide mnemonic.txt as usual.
 
 ## Farmer-only
@@ -62,7 +64,7 @@ Change the following host paths in above:
 It's possible to run [only as a farmer](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
 
 ```
-docker run -d --name='machinaris' -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -e mode=farmer -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -e mode=farmer -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
@@ -76,16 +78,17 @@ Change the following host paths in above:
 It's possible to run [only as a harvester](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines).
 
 ```
-docker run -d --name='machinaris' -p 8926:8926 -e TZ="America/Edmonton" -e mode=harvester -e farmer_address=myfarmer -e farmer_port=myfarmerport -v '/home/user/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
+docker run -d --name='machinaris' -p 8926:8926 -e TZ="America/Edmonton" -e mode=harvester -e farmer_address=myfarmer -e farmer_port=myfarmerport -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris'
 ```
 
 Change the following host paths in above:
-* /home/user/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* /path/to/plots: Will hold the finished plot files after plotting and when farming.
-* /path/to/temp: Should be your fast temporary plotting space.
-* myfarmer: Hostname or IP of your local farmer node.
-* myfarmerport: Port number harvester will connect to your farmer on.
-* America/Edmonton: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+Change the following host paths and variables highlighted in bold, before running the command above:
+* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
+* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
+* **/path/to/temp**: Should be your fast temporary plotting space.
+* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+* **myfarmer**: Hostname or IP of your local farmer node.
+* **myfarmerport**: Port number harvester will connect to your farmer on.
 
 Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
 * chia_ca.crt
