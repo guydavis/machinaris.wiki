@@ -15,15 +15,15 @@ Once converted, you should see the cache pool showing the full combined size of 
 
 ![Cache](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_temp_cache_pool.png)
 
-Note, the top pool is my smaller pair of consumer SSDs handling regular appdata etc for Unraid. The second pool named 'Temp' is my pair of high-endurance SSDs in RAID-0.
+Note, the top pool is my smaller pair of consumer SSDs handling regular appdata etc for Unraid. The second pool named 'Temp' is my pair of high-endurance SSDs in RAID-0. This appears as '/mnt/temp' on my Unraid system, which I mount in Machinaris at the in-container '/plotting' mountpoint.
 
 ## RAID-0 for Windows
+
+
 
 ## RAID-O for Linux
 
 Haven't tried this, but sounds like `mdadm` is the way-to-go here.
-
-TODO Add details about various hardware configurations such as Raid-0 
 
 # Final Farming Drives
 
