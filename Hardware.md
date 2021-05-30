@@ -19,7 +19,9 @@ Note, the top pool is my smaller pair of consumer SSDs handling regular appdata 
 
 ## RAID-0 for Windows
 
+Given a pair of high-endurance SSDs, you can use Windows Storage Spaces to create combined volume in a RAID-0 (striped) format to use for temporary plotting space.  Once the drives are in your system, open the Storage Spaces control panel and chose 'Create a new pool and storage space'. Chose 'Simple' (aka No Resiliency) to get RAID-0, which means full space of all drives is available. 
 
+![Cache](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_storage_spaces_temp.png)
 
 ## RAID-O for Linux
 
