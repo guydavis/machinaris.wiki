@@ -2,9 +2,26 @@
 
 ## RAID-0 for Unraid
 
+Unraid offers a Cache Pool to speed up writes to the Arrays.  I would not recommend using your primary Cache Pool for temporary plotting space as it will contend will your other's Applications (Plex, ...).  Instead, you can add dedicated SSDs into another Cache Pool, specifically for Temp plotting.  This Cache Pool can be a RAID-0 brtfs mount, using striping for faster writes.
+
+First off, install your temporary plotting SSDs into your Unraid server and start it up.  You should see 2 or more SSDs appear under the Unassigned Devices section.  With your array stopped, use the Unraid UI to create a new Cache Pool, call it 'temp' or similar.  Assign both your new SSD drives to this new cache pool.  
+
+Initially, Unraid will place the SSDs into RAID-1 for redundancy so the new temp volume will look half the size of the combined drives.  To change to a RAID-0 drive, go to the Unraid Console and issue the following, assuming the pool is mounted at '/mnt/temp':
+
+```
+btrfs balance start -dconvert=raid0 -mconvert=raid1 /mnt/temp
+```
+Once converted, you should see the cache pool showing the full combined size of your SSDs.  Here's an example from my system:
+
+https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_temp_cache_pool.png
+
+Note, the top pool is my smaller pair of consumer SSDs handling regular appdata etc for Unraid. The second pool named 'Temp' is my pair of high-endurance SSDs in RAID-0.
+
 ## RAID-0 for Windows
 
 ## RAID-O for Linux
+
+Haven't tried this, but sounds like `mdadm` is the way-to-go here.
 
 TODO Add details about various hardware configurations such as Raid-0 
 
