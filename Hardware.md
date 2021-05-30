@@ -13,7 +13,7 @@ btrfs balance start -dconvert=raid0 -mconvert=raid1 /mnt/temp
 ```
 Once converted, you should see the cache pool showing the full combined size of your SSDs.  Here's an example from my system:
 
-https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_temp_cache_pool.png
+![Cache](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_temp_cache_pool.png)
 
 Note, the top pool is my smaller pair of consumer SSDs handling regular appdata etc for Unraid. The second pool named 'Temp' is my pair of high-endurance SSDs in RAID-0.
 
