@@ -18,7 +18,7 @@ The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) 
 # Basic Configuration
 
 * [[Keys]] - How create or import your Chia™ keys into Machinaris on container startup.
-* [[Generic]] - How to run Machinaris in different modes: fullnode, farmer, harvester, and plotter.
+* [[Docker]] - How to run Machinaris in different modes: fullnode, farmer, harvester, and plotter.
 
 # Advanced Configuration
 
