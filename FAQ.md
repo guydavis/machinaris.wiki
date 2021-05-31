@@ -67,8 +67,9 @@ Some users, particularly those with lots of plots, have reported that the main M
 This is only a warning as there are many possible causes.  Some are transient and may resolve themselves within a day or so:
 * For example, you've just installed Machinaris and the Chia blockchain is still syncing. Should resolve in hours.
 * For example, you've just restarted Machinaris and Chia farming is not yet fully initialized. Should resolve in minutes.
+* For example, you're copying a plot and it's still transferring. Should resolve when copy completed.
 
-However, if you are seeing this warning permanently, then you **may have a bigger problem**.
+However, if you *are seeing this warning permanently*, then you **may have a bigger problem**.
 * For example, some of your plots were made with a key which is not currently configured in the Chia farmer.  You should run a `chia plots check` CLI command and check the output carefully.
 
 ## Security
