@@ -2,6 +2,8 @@ Machinaris uses [ChiaDog](https://github.com/martomi/chiadog) as the primary bac
 
 ![Example](https://github.com/guydavis/machinaris-unraid/blob/master/docs/img/ChiaDog-1-Example.png?raw=true)
 
+As shown above, notifications are also shown in the Machinaris WebUI, on the Alerts page.
+
 # Configuration
 
 To configure ChiaDog within Machinaris, please select the "Alerts" tab under the "Settings" button on the left side panel.
