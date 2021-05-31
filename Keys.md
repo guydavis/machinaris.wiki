@@ -14,6 +14,8 @@ If you want to use more than one mnemonic key file, you can pass them as a colon
 -e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
 ```
 
+You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
+
 ## OR Generate New Key
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
