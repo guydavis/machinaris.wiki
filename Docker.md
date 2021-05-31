@@ -26,7 +26,7 @@ This will pull the Machinaris image from Docker Hub and launch it on your system
 
 ### Docker Compose
 
-Here's an example docker-compose:
+Here's an example config for use with [Docker Compose](https://docs.docker.com/compose/), if you prefer that to `docker run`:
 ```
   machinaris:
     container_name: machinaris
