@@ -127,8 +127,6 @@ _Don't delete the ' marks_
 
 ChiaDog is able to communicate with MQTT / Internet of Things Integrations, it specifically uses Paho-Mqtt, with documentation found [here.](https://pypi.org/project/paho-mqtt/)
 
-Please note, that this integration isn't included with Machinaris, so tinkering is required. Please see ChiaDog's documentation [here.](https://github.com/martomi/chiadog/blob/main/INTEGRATIONS.md#mqtt)
-
 ```
   mqtt:
     enable: false
