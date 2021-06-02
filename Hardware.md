@@ -27,11 +27,13 @@ I've got this combined volume mounted as my T: drive, which is then mapped into 
 
 ## RAID-O for Linux
 
-Haven't tried this, but sounds like `mdadm` is the way-to-go here.  Looks like command would be:
+Haven't tried this, but sounds like [mdadm](https://raid.wiki.kernel.org/index.php/RAID_setup#RAID-0) is the way-to-go here.  Looks like command would be:
 
 ```
-mdadm --create /dev/md0 --level=0 devices=2 /dev/nvme0n1p1 /dev/nvme1n1p1
+mdadm --create /dev/md0 --verbose --level=stripe devices=2 /dev/nvme0n1p1 /dev/nvme1n1p1
 ```
+
+Format and mount the [RAID disk](https://raid.wiki.kernel.org/index.php/RAID_setup#ext2.2C_ext3.2C_and_ext4_.282011.29) and connect the single combined (full-size) drive into Machinaris docker container like this: `-v '/mnt/md0':'/plotting':'rw'
 
 # Final Farming Drives
 
