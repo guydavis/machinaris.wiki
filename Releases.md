@@ -15,6 +15,8 @@ The following image tags will be available:
 
 ## Chiapos
 
+**UPDATE 2021-06-02**: *After testing showed between a 15% to 30% speed-up in plotting, with good stability and valid checked plots, we've adopted this patch in the main Machinaris v0.3.1+ release.  No need to pull the now-defunct `:chiapos` testing image below.*
+
 As of May 2021, the [Chiapos multithreading improvements](https://github.com/xrobau/chiapos) are available in a separate Machinaris image, for potentially improving plotting speed, particularly on faster/newer CPUs.  While it doesn't speed plotting up on all systems, you may want to give it a try **at your own risk**.  This image is exactly the Machinaris mainline plus the [patch](https://gist.github.com/SippieCup/8420c831ffcd74f4c4c3c756d1bda912).  
 
 To use it, pull image:
