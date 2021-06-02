@@ -27,7 +27,11 @@ I've got this combined volume mounted as my T: drive, which is then mapped into 
 
 ## RAID-O for Linux
 
-Haven't tried this, but sounds like `mdadm` is the way-to-go here.
+Haven't tried this, but sounds like `mdadm` is the way-to-go here.  Looks like command would be:
+
+```
+mdadm --create /dev/md0 --level=0 devices=2 /dev/nvme0n1p1 /dev/nvme1n1p1
+```
 
 # Final Farming Drives
 
