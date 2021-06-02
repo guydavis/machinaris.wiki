@@ -33,7 +33,7 @@ Haven't tried this, but sounds like [mdadm](https://raid.wiki.kernel.org/index.p
 mdadm --create /dev/md0 --verbose --level=stripe devices=2 /dev/nvme0n1p1 /dev/nvme1n1p1
 ```
 
-Format and mount the [RAID disk](https://raid.wiki.kernel.org/index.php/RAID_setup#ext2.2C_ext3.2C_and_ext4_.282011.29) and connect the single combined (full-size) drive into Machinaris docker container like this: `-v '/mnt/md0':'/plotting':'rw'
+Format and mount the [RAID disk](https://raid.wiki.kernel.org/index.php/RAID_setup#ext2.2C_ext3.2C_and_ext4_.282011.29) and connect the single combined (full-size) drive into Machinaris docker container like this: `-v '/mnt/md0':'/plotting':'rw'`
 
 # Final Farming Drives
 
