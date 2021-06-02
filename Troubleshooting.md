@@ -2,7 +2,7 @@ Here are some common issues encountered by Machinaris users.  Solutions provided
 
 ## Nothing works!  Where are the logs!?!
 
-If you have launched Machinaris and you've mounted an appdata folder like `/home/USER/.machinaris` or `C:\Users\USER\.machinaris`, then look in that folder for logs.  In particular, look in the `machinaris/logs` folder for a file named `webui.log`.  It can have useful info.  There are also logs at `plotman/logs`, `mainnet/log`, and `chiadog/logs`.
+If you have launched Machinaris and you've mounted an appdata folder like `/home/USER/.machinaris`, `C:\Users\USER\.machinaris`, '/mnt/user/appdata/machinaris', etc, then look in that folder for logs.  In particular, look in the `machinaris/logs` folder for a file named `webui.log`.  It can have useful info.  There are also logs at `plotman/logs`, `mainnet/log`, and `chiadog/logs`.
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
