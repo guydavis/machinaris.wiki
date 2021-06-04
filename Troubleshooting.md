@@ -6,6 +6,8 @@ If you have launched Machinaris and you've mounted an appdata folder like `/home
 
 ## WebUI shows Server Error
 
+Please take a look in the webui.log for an error and cause.  Details above.  
+
 In v0.3.1+, it's possible to restart the web server without restarting the entire Machinaris container.  Try:
 
 ```
