@@ -1,7 +1,19 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.* 
 
+# Install
+
 Machinaris runs well inside Docker on Linux systems such as Ubuntu and others.
 
 First, install and configure Docker for Linux. As you're going to pull a public image, you should not need to [`docker login`](https://docs.docker.com/engine/reference/commandline/login/).
 
 Then follow the [Docker Run guide](https://github.com/guydavis/machinaris/wiki/Docker).
+
+# Upgrade
+
+First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
+```
+docker rm machinaris
+docker rmi machinaris
+docker run ...
+```
+This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
