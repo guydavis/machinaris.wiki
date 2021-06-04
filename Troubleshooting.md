@@ -4,6 +4,16 @@ Here are some common issues encountered by Machinaris users.  Solutions provided
 
 If you have launched Machinaris and you've mounted an appdata folder like `/home/USER/.machinaris`, `C:\Users\USER\.machinaris`, '/mnt/user/appdata/machinaris', etc, then look in that folder for logs.  In particular, look in the `machinaris/logs` folder for a file named `webui.log`.  It can have useful info.  There are also logs at `plotman/logs`, `mainnet/log`, and `chiadog/logs`.
 
+## WebUI shows Server Error
+
+In v0.3.1+, it's possible to restart the web server without restarting the entire Machinaris container.  Try:
+
+```
+docker exec -it machinaris bash
+cd /machinaris
+./scripts/start-machinaris.sh
+```
+
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
 Machinaris runs as a Docker container.  Think of this as a tiny virtual machine (VM) running on your host computer (Windows/Linux/Mac/etc).  The Machinaris "VM" only knows about itself and it's filesystem. Using Docker volume mounts at container runtime, the Machinaris container has access to a handful of directories/folders on the host computer.  However, the paths to a file within the Machinaris container and on the host filesystem ARE NOT THE SAME.
