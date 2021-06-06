@@ -42,6 +42,12 @@ Here's an example config for use with [Docker Compose](https://docs.docker.com/c
       - TZ=$TZ
 ```
 
+As above, change the following host paths and variables highlighted in bold, before running the command above:
+* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
+* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
+* **/path/to/temp**: Should be your fast temporary plotting space.
+* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+
 ## Plotter-only
 
 ```
