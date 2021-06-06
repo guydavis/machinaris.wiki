@@ -29,3 +29,21 @@ Click the link 'Settings | Keys' in Machinaris to view public key details.  Alte
 ## View Private Key
 
 However, the Machinaris WebUI won't show your existing private key for security.  To view private key details securely, you need to access the file described above on your host filesystem.  Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
+
+## Import SSH Private Key
+
+Plotman supports an [Archive feature](https://github.com/ericaltendorf/plotman/wiki/Archiving) that will copy completed plots to an archive disk via rsync.  It relies upon the `plotman` process in-container to be able to ssh as the configured archive user into your rsync server.  To add the required SSH private at start-up of the machinaris container, add the following to your `docker run`:
+
+On Windows:
+```
+C:\Users\USER\.ssh\id_rsa:/id_rsa:ro
+```
+
+On Linux:
+```
+/Users/USER/.ssh\id_rsa:/id_rsa:ro
+```
+
+Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server.
+
+Then you'll need to run `plotman archive` from the in-container CLI which will send plots when completed.  For details on configuring the destination rsync server, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving).
