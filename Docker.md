@@ -83,7 +83,7 @@ Change the following host paths and variables highlighted in bold, before runnin
 * **/path/to/temp**: Should be your fast temporary plotting space.
 * **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 * **myfarmer**: Hostname or IP of your local farmer node.
-* **myfarmerport**: Port number harvester will connect to your farmer on.
+* **myfarmerport**: Port number harvester will connect to your farmer on, default is 8447.
 
 Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
 * chia_ca.crt
