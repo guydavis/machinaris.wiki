@@ -13,7 +13,7 @@ Then follow the [Docker Run guide](https://github.com/guydavis/machinaris/wiki/D
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
 ```
 docker rm machinaris
-docker rmi machinaris
+docker rmi ghcr.io/guydavis/machinaris
 docker run ...
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
