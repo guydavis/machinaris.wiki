@@ -1,6 +1,6 @@
 # Plotman Config
 
-Visit the Plotting | Settings page to view and edit the Plotman configuration file via the Machinaris WebUI as shown here:
+Visit the Settings | Plotting page to view and edit the Plotman configuration file via the Machinaris WebUI as shown here:
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_settings.png)
 
