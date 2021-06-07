@@ -1,10 +1,38 @@
 # Plotman Config
 
+Visit the Plotting | Settings page to view and edit the Plotman configuration file via the Machinaris WebUI as shown here:
+
+![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_settings.png)
+
 ## Temporary Storage
 
-### Tmp2
+This tells Plotman the directory to use for fast temporary plotting storage. Assuming that you took the default in-container path of `/plotting`, then the Plotman settings already point there.  
+
+```
+...
+directories:
+    ...
+    tmp:
+       - /plotting
+ ...
+```
+
+For more than one temporary plotting folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-temporary-plotting-directories).  As well, it is possible to configure a path to a second-stage (optional) `tmp2` plotting space, however most don't need this.
 
 ## Destination Storage
+
+This tells Plotman the directory to use for completed plot storage. Assuming that you took the default in-container path of `/plots`, then the Plotman settings already point there.  
+
+```
+...
+directories:
+    ...
+    dst:
+       - /plots
+ ...
+```
+
+For more than one completed plots folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots).
 
 ## Archiving 
 
@@ -63,3 +91,7 @@ Running Plotman interactively, shows the first archive target found with adequat
 
 Here's an example showing the transfer of a plot automatically:
 ![Plotman Archive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_archive.png)
+
+## More Details
+
+Additional details on Plotman configuration are available at that [project's wiki](https://github.com/ericaltendorf/plotman/wiki/Configuration).
