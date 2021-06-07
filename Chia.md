@@ -1,5 +1,3 @@
-## Chia
-
 Visit the Settings | Farming page to view and edit the Chia configuration file via the Machinaris WebUI as shown here:
 
 There are many settings in this file.  Here are some of the more important ones:
