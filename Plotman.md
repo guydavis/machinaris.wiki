@@ -57,3 +57,9 @@ directories:
 docker exec -it machinaris bash
 plotman archive
 ```
+
+Running Plotman interactively, shows the first archive target found with adequate space is used:
+![Plotman Interactive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_interactive.png)
+
+Here's an example showing the transfer of a plot automatically:
+![Plotman Archive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_archive.png)
