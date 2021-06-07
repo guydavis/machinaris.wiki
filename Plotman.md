@@ -34,6 +34,18 @@ directories:
 
 For more than one completed plots folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots).
 
+## Scheduling
+
+Scheduling settings tell Plotman when to start additional concurrent plotting jobs.  Here are the defaults that are well-suited for a 1 TB temp drive space each:
+
+* tmpdir_stagger_phase_major: 2  -> Major phase # to wait before starting next set of plots.  Example: phase 2:1
+* tmpdir_stagger_phase_minor: 1  -> Minor phase # to wait before starting next set of plots.  Example: phase 2:1
+* tmpdir_stagger_phase_limit: 2  -> Max # of plots per temp dir in the stagger phase (above) allowed.
+* tmpdir_max_jobs: 4  -> Don't run more than this many jobs at a time on a single temp dir.
+* global_max_jobs: 4  -> Don't run more than this many jobs at a time in total.
+
+For example, if you had 2 temp drives of 1 TB each, you would increase `global_max_jobs` to 8 and leave `tmpdir_max_jobs` at 4.
+
 ## Archiving 
 
 Plotman supports optional archiving of completed plots to a plot storage machine running rsync. 
