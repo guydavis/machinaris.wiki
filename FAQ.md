@@ -50,7 +50,7 @@ However, if the problem persists, then you are NOT farming and you are not eligi
 
 ### Can I send my completed plots to another system when they're done?
 
-Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.
+Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.  For detailed configuration in Machinaris, see [this wiki page](https://github.com/guydavis/machinaris/wiki/Plotman#archiving).
 
 ### Can I restart/update the container without killing my plotting jobs?
 
