@@ -41,7 +41,7 @@ C:\Users\USER\.ssh\id_rsa:/id_rsa:ro
 
 On Linux:
 ```
-/Users/USER/.ssh\id_rsa:/id_rsa:ro
+/Users/USER/.ssh/id_rsa:/id_rsa:ro
 ```
 
 Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server.
