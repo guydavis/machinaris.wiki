@@ -16,7 +16,11 @@ On the install screen, you must change the following paths to suit your system:
 
 If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnenomic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
 
-NOTE: By default, Machinaris is configured to run as a full-node with all services.  However, you may optionally specify a [`mode` environment variable](https://github.com/guydavis/machinaris/wiki/Generic#full-node) to launch as only a farmer, harvester, or just plotter.
+## Available Modes
+
+NOTE: By default, Machinaris is configured to run as a full-node with all services.  However, you may optionally specify a [`mode` environment variable](https://github.com/guydavis/machinaris/wiki/Generic#full-node) to launch as only a farmer, harvester, or just plotter.  To do this, Edit the Machinaris docker config, adding a Variable like this:
+
+![AppsTab](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_mode_variable.png)
 
 # Post-Install Configuration
 
