@@ -79,3 +79,11 @@ However, if you *are seeing this warning permanently*, then you **may have a big
 ### Why doesn't Machinaris offer an authentication mechanism to allow logins?
 
 Machinaris is a simple web app for access to your blockchain and plotting.  It is intended for use on your local area network only, but you may choose to [proxy access](https://github.com/guydavis/machinaris/wiki/Nginx) to it via other web servers.  If you do this, then your web server should have many means of securing/authenticating access to proxy targets such as Machinaris.  The onus is on you to configure this correctly for you particular setting.  
+
+### Who wrote this? Can they be trusted?
+
+That's a good question. Nice to meet you! My name is [Guy Davis](https://guydavis.github.io/). I'm a middle-aged Canadian, with a regular day job, a lovely wife, and two great kids.  Back in April 2021, I tried the ["official" docker image](https://github.com/Chia-Network/chia-docker) on my [Unraid server](https://guydavis.github.io/2021/01/30/unraid-server-setup/). Unlike many other [good apps for Unraid](https://unraid.net/community/apps), it was commandline-only, required manual plotting, and manual log monitoring.  Too much babysitting!  I wanted a WebUI with staggered plotting plus monitoring and alerting.  
+
+This led me to create [Machinaris project](https://github.com/guydavis/machinaris), whose code-base is completely [open-source](https://github.com/guydavis/machinaris/blob/main/LICENSE) and which is built via fully-reviewable [Github Actions](https://github.com/guydavis/machinaris/actions).  I take [private key security](https://github.com/guydavis/machinaris/wiki/Keys) seriously and am [actively looking to improve](https://github.com/guydavis/machinaris/issues/53) security with each release.
+
+If you have any concerns, please feel to raise them in our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
