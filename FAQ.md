@@ -8,6 +8,10 @@
 
 ## General
 
+### Where can I get support?
+
+Machinaris is a community-supported project with helpful users, willing to lend a hand, particularly on initial setup.  Check out our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
+
 ### Can I use two (or more) final destination directories to hold my plots?
 
 Yes, Machinaris supports this for both farming and as a plotting destination. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
