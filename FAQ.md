@@ -16,7 +16,9 @@ Yes, Machinaris supports this for both farming and as a plotting destination. Fi
 
 On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'` and `-v '/mnt/disks/disk2/plots':'/plots/disk2':'rw'`
 
-Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  With Unraid, this would be like:
+Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  
+
+With Unraid, you would create a **Variable** named `plots_dir` to hold the colon-separated list of your container paths.  NOTE: This is not a **Path** configuration in Unraid, but rather a **Variable**:
 
 ![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
