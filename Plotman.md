@@ -107,3 +107,23 @@ Here's an example showing the transfer of a plot automatically:
 ## More Details
 
 Additional details on Plotman configuration are available at that [project's wiki](https://github.com/ericaltendorf/plotman/wiki/Configuration).
+
+# Plotting View
+
+![Plotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_plotting.png)
+
+The Plotting page shows the `plotman status` output including the following columns:
+
+* plot_id: The 8-character unique prefix identifying the plot being created.
+* k: The [k-size](https://www.chia.net/2021/02/22/plotting-basics.html) determines the end size of the completed plot. Default is 32.
+* tmp: The in-container path to the temporary plotting space being used.
+* dst: The in-container path to the final destination of the completed plot.
+* wall: The time (HH:MM) on the wall spent so far by the plotting process, as recorded by the container OS.
+* phase: The major:minor [plotting phase](https://www.chia.net/2021/02/22/plotting-basics.html) of the job. Ranges from 1:1 to 4:0.  Spends most time in phases #1 and #3.
+* size: Current size of the temporary plotting files for a single plotting job.  Varies by phase, but can hit 267 GB or so for a k=32 plot.
+* pid: Process identifier which uniquely identifies the plotting job process in the container OS.
+* stat: [Status of job](https://github.com/ericaltendorf/plotman/blob/main/src/plotman/job.py#L361): RUN (running), STP (stopped), DSK (disk wait), SLP (sleeping), or the status of OS process. 
+* mem: Memory currently used by the plotting job process.
+* user: [Time spent](https://stackoverflow.com/a/556411/3072265) by process executing its own code.
+* sys: [Time spent](https://stackoverflow.com/a/556411/3072265) by the process executing OS kernel code.
+* io: Time spent by the process waiting on disk input/output.
