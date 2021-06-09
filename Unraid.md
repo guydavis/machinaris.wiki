@@ -54,7 +54,7 @@ type in your Unraid-Terminal
 
 **To get `docker-compose` persist (after reboot) in Unraid**
 create a file here  
-`/boot/config/bash_axtra.cfg`  
+`/boot/config/bash_extra.cfg`  
 with this content
 ```
 #docker-compose as container
