@@ -10,7 +10,7 @@ Machinaris also supports monitoring and controlling [multiple worker installs](h
 
 ### Pre-requisites
 
-You'll need a recent Docker installed.
+You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) installed.
 
 ## Full-Node
 
