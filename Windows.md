@@ -1,6 +1,6 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-Machinaris runs well inside Docker on Windows systems.  The following guide covers a standalone install on a single machine.  First, install and configure [Docker Desktop](https://www.docker.com/products/docker-desktop).
+Machinaris runs well inside [Docker](https://www.docker.com/products/docker-desktop) on Windows systems.  The following guide covers a standalone install on a single machine. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
