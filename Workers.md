@@ -20,6 +20,11 @@ Example launch on Linux:
 docker run -d --name='machinaris' -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
 ```
 
+Example launch on MacOS:
+```
+docker run --name machinaris -h $(hostname -s)  -t -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
+```
+
 ## Plotter
 
 There may be multiple plotters running on the LAN.  Just add the hostname of the controller system above by adding: `-e controller_host=CONTROLLER_HOST` 
@@ -34,6 +39,11 @@ Example launch on Linux:
 docker run -d --name='machinaris' -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
 ```
 
+Example launch on MacOS:
+```
+docker run --name machinaris -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
+```
+
 ## Harvester
 
 There may be multiple harvesters running on the LAN.  Just add the `-e controller_host=HOSTNAME` of the controller system above.
@@ -45,7 +55,12 @@ docker run --name machinaris -e mode=harvester -t -h (hostname) -e controller_ho
 
 Example launch on Linux:
 ```
-docker run -d --name='machinaris' -e mode=harvester -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -e mode=harvester -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+```
+
+Example launch on MacOS:
+```
+docker run --name machinaris -e mode=harvester -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
 ```
 
 ## Monitoring
