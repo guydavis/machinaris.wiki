@@ -2,6 +2,12 @@
 
 As Machinaris is a pure-Docker solution for running the Chia™ either as full-node, farmer-only, harvester-only, or plotter-only, the following general guidelines for Docker's `run` command are generally applicable.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
+The following covers a standalone install on a single machine.  
+
+![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/Machinaris-Standalone.png)
+
+Machinaris also supports monitoring and controlling a set of [multiple worker installs](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
+
 ### Pre-requisites
 
 You'll need a recent Docker installed.
