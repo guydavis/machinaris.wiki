@@ -1,6 +1,6 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-As Machinaris is a pure-Docker solution for running the Chia™ either as full-node, farmer-only, harvester-only, or plotter-only, the following general guidelines for Docker's `run` command are generally applicable.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
+As Machinaris is a pure-Docker solution for running the Chia™ either as [full-node](https://github.com/guydavis/machinaris/wiki/Docker#full-node), [farmer-only](https://github.com/guydavis/machinaris/wiki/Docker#farmer-only), [harvester-only](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only), or [plotter-only](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only), the following general guidelines for Docker's `run` command are generally applicable.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
 The following covers a standalone install on a single machine.  
 
