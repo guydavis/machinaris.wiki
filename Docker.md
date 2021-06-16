@@ -4,7 +4,7 @@ As Machinaris is a pure-Docker solution for running the Chia™ either as full-n
 
 The following covers a standalone install on a single machine.  
 
-![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/Machinaris-Standalone.png)
+![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
 Machinaris also supports monitoring and controlling a set of [multiple worker installs](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
 
