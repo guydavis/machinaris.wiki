@@ -1,5 +1,64 @@
 *The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-While the default installation of Machinaris is [standalone](https://github.com/guydavis/machinaris/wiki/Docker), since v0.4.0 management of multiple Machinaris workers on your local-area network (LAN) is possible.  Machinaris offers a single WebUI to control all the workers (plotters, harvesters, farmers).  Here's an example network layout:
+While the default installation of Machinaris is [standalone](https://github.com/guydavis/machinaris/wiki/Docker), management of multiple Machinaris workers on your local-area network (LAN) is also supported.  Machinaris offers a single WebUI to control all the workers (plotters, harvesters, farmers) on your LAN.  Here's an example network layout:
 
 ![Workers](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
+
+NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8926 or 8927 at your router.  **Ports 8926 and 8927 should NOT be available to the public Internet!**
+
+## Controller
+
+As with standalone, one full-node instance of Machinaris should be running as controller for your network.  
+
+Example launch on Windows:
+```
+docker run --name machinaris -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw -d ghcr.io/guydavis/machinaris:test
+```
+
+Example launch on Linux:
+```
+docker run -d --name='machinaris' -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+```
+
+## Plotter
+
+There may be multiple plotters running on the LAN.  Just add the hostname of the controller system above by adding: `-e controller_host=CONTROLLER_HOST` 
+
+Example launch on Windows:
+```
+docker run --name machinaris -e mode=plotter -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw -d ghcr.io/guydavis/machinaris:test
+```
+
+Example launch on Linux:
+```
+docker run -d --name='machinaris' -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+```
+
+## Harvester
+
+There may be multiple harvesters running on the LAN.  Just add the `-e controller_host=HOSTNAME` of the controller system above.
+
+Example launch on Windows:
+```
+docker run --name machinaris -e mode=harvester -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw -d ghcr.io/guydavis/machinaris:test
+```
+
+Example launch on Linux:
+```
+docker run -d --name='machinaris' -e mode=harvester -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+```
+
+## Monitoring
+
+When running, browsing to Machinaris on your Controller instance will show status for all connected workers:
+
+![Status](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_view.png)
+
+The communication between controller and worker is bi-directional via REST API on port 8927.  Please ensure you have opened the required ports (8926 & 8927) in the firewalls on each computer running Machinaris.
+
+## Control
+
+With multiple Machinaris plotters on your LAN, you can configure and control them from the Plotting page on your Controller instance:
+
+![Plotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_plotting.png)
+
