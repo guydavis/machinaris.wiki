@@ -4,7 +4,7 @@ Machinaris runs well inside Docker on MacOS (Intel) systems, though unfortunatel
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
-Machinaris also supports monitoring and controlling [multiple worker installs](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
+Machinaris also supports monitoring and controlling [multiple worker installs](https://github.com/guydavis/machinaris/wiki/Workers) on your local area network.
 
 First, install and configure [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac) for MacOS.
 
