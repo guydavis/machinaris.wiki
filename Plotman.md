@@ -19,7 +19,7 @@ directories:
 
 For more than one temporary plotting folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-temporary-plotting-directories).  As well, it is possible to configure a path to a second-stage (optional) `tmp2` plotting space, however most don't need this.
 
-**Warning**: By default, if starting up Plotman on the Plotting page, and no plotting jobs are present within Machinaris, then any `*.tmp` files in your temporary folder paths WILL BE DELETED.  Therefore, do not point other tools/plotters at the same temporary storage path.  Machinaris and Plotman expect exclusive use of your temporary storage.
+**Warning**: By default, if starting up Plotman on the Plotting page, and no plotting jobs are present within Machinaris, then any `*.tmp` files in your temporary folder paths WILL BE DELETED.  Therefore, do not point other tools/plotters at the same temporary storage path.  Machinaris and Plotman expect exclusive use of your temporary storage path.  If you must share your temporary storage, create two separate folders on it, allowing Machinaris exlusive use of one folder.
 
 ## Destination Storage
 
