@@ -1,8 +1,9 @@
 ##### Table of Contents  
-* [General](#general)  
+* [Plotman Config](#plotman-config)  
 * [Farming](#farming) 
 * [Plotting](#plotting)  
-* [Security](#security) 
+* [Security](#security)
+* [Plotting View](#plotting-view)  
 
 # Plotman Config
 
