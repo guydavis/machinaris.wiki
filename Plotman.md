@@ -97,7 +97,7 @@ plotting:
         n_buckets: 256        # Default is 256
 ```
 
-WARNING: *Do not* try to run `madmax` with as many concurrent plots as the official plotter.  Your computer will explode!
+WARNING: *Do not* try to run `madmax` with as many concurrent plots (tmpdir_max_jobs and global_max_jobs) as the official plotter.  Your computer will explode!
 
 ## Archiving 
 
