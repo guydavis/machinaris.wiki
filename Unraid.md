@@ -1,4 +1,4 @@
-*The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.* Also, check out the [Unraid Support](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui) forum.
+*The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.* Also, check out the [Unraid Support](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui) forum. NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  If you only want the official Chia binaries in a Docker container, checkout the [great template by PartitionPixel](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/) instead.
 
 # Unraid Installation
 
