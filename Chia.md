@@ -1,4 +1,4 @@
-Machinaris includes the latest official Chia™ binaries in the Docker image, installed on Ubuntu HirsuteHippo, following their [install guide](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian). 
+Machinaris bundles the latest official Chia™ binaries in the Docker image, installed on Ubuntu HirsuteHippo, following their [install guide](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian).  So, once Machinaris is running you can farm and plot straight away! 
 
 ## Farming
 
