@@ -47,7 +47,7 @@ For more than one completed plots folder, see [these config directions](https://
 
 ## Scheduling
 
-Scheduling settings tell Plotman when to start additional concurrent plotting jobs.  Here are the defaults that are well-suited for a 1 TB temp drive space each:
+Scheduling settings tell Plotman when to start additional concurrent plotting jobs.  Here are the defaults, for the stock `chia` plotter that are well-suited for a 1 TB temp drive space each:
 
 * tmpdir_stagger_phase_major: 2  -> Major phase # to wait before starting next set of plots.  Example: phase 2:1
 * tmpdir_stagger_phase_minor: 1  -> Minor phase # to wait before starting next set of plots.  Example: phase 2:1
@@ -57,56 +57,16 @@ Scheduling settings tell Plotman when to start additional concurrent plotting jo
 
 For example, if you had 2 temp drives of 1 TB each, you would increase `global_max_jobs` to 8 and leave `tmpdir_max_jobs` at 4.
 
+
 ## Plotting
 
 Machinaris supports two plotting backends:
-1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).
-2. The pipelined multi-threaded [madmax plotter](https://github.com/madMAx43v3r/chia-plotter).
+1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).  More [details on setttings...](https://github.com/guydavis/machinaris/wiki/Chia#plotting)
+2. The pipelined multi-threaded [madmax plotter](https://github.com/madMAx43v3r/chia-plotter). More [details on settings...](https://github.com/guydavis/machinaris/wiki/MadMax)
 
 Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`.
 
-For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for sequential plotting using as many cores as possible.  As such, here is a good starting point for Plotman config when using `madmax`:
-
-```
-# Plotting scheduling parameters
-scheduling:
-        # Run a job on a particular temp dir only if the number of existing jobs
-        # before tmpdir_stagger_phase_major tmpdir_stagger_phase_minor
-        # is less than tmpdir_stagger_phase_limit.
-        # Phase major corresponds to the plot phase, phase minor corresponds to
-        # the table or table pair in sequence, phase limit corresponds to
-        # the number of plots allowed before [phase major, phase minor]
-        tmpdir_stagger_phase_major: 2
-        tmpdir_stagger_phase_minor: 1
-        # Optional: default is 1
-        tmpdir_stagger_phase_limit: 1
-
-        # Don't run more than this many jobs at a time on a single temp dir.
-        tmpdir_max_jobs: 1
-
-        # Don't run more than this many jobs at a time in total.
-        global_max_jobs: 1
-
-        # Don't run any jobs (across all temp dirs) more often than this, in minutes.
-        global_stagger_m: 30
-
-        # How often the daemon wakes to consider starting a new plot job, in seconds.
-        polling_time_s: 20
-
-
-# Plotting parameters.  These are pass-through parameters to chia plots create.
-# See documentation at
-# https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference#create
-plotting:
-        farmer_pk: YOUR_FARMER_PUBLIC_KEY_HERE
-        pool_pk: YOUR_POOL_PUBLIC_KEY_HERE
-
-        type: madmax          # Either stock 'chia' plotter or 'madmax' plotter 
-        n_threads: 4          # Default is 4, crank up if you have many cores
-        n_buckets: 256        # Default is 256
-```
-
-WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter.  Your computer will explode!
+For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for [sequential plotting using as many cores as possible](https://github.com/guydavis/machinaris/wiki/MadMax).  
 
 ## Archiving 
 
