@@ -1,8 +1,9 @@
 ##### Table of Contents  
 * [Plotman Config](#plotman-config)  
-* [Farming](#farming) 
-* [Plotting](#plotting)  
-* [Security](#security)
+* [Temporary Storage](#temporary-storage) 
+* [Destination Storage](#destination-storage)  
+* [Scheduling](#scheduling)
+* [Archiving](#archiving) 
 * [Plotting View](#plotting-view)  
 
 # Plotman Config
