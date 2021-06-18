@@ -48,6 +48,16 @@ Scheduling settings tell Plotman when to start additional concurrent plotting jo
 
 For example, if you had 2 temp drives of 1 TB each, you would increase `global_max_jobs` to 8 and leave `tmpdir_max_jobs` at 4.
 
+## Plotting
+
+Machinaris supports two plotting backends:
+1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).
+2. The pipelined multi-threaded [madmax plotter](https://github.com/madMAx43v3r/chia-plotter).
+
+Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`.
+
+For the `chia` plotter, you are aiming for parallel plotting as outlined above.
+
 ## Archiving 
 
 Plotman supports optional archiving of completed plots to a plot storage machine running rsync. 
