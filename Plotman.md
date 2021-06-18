@@ -1,3 +1,9 @@
+##### Table of Contents  
+* [General](#general)  
+* [Farming](#farming) 
+* [Plotting](#plotting)  
+* [Security](#security) 
+
 # Plotman Config
 
 Visit the Settings | Plotting page to view and edit the Plotman configuration file via the Machinaris WebUI as shown here:
