@@ -61,12 +61,10 @@ For example, if you had 2 temp drives of 1 TB each, you would increase `global_m
 ## Plotting
 
 Machinaris supports two plotting backends:
-1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).  More [details on setttings...](https://github.com/guydavis/machinaris/wiki/Chia#plotting)
+1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).  More [details on settings...](https://github.com/guydavis/machinaris/wiki/Chia#plotting)
 2. The pipelined multi-threaded [madmax plotter](https://github.com/madMAx43v3r/chia-plotter). More [details on settings...](https://github.com/guydavis/machinaris/wiki/MadMax)
 
-Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`.
-
-For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for [sequential plotting using as many cores as possible](https://github.com/guydavis/machinaris/wiki/MadMax).  
+Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`. For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for [sequential plotting using as many cores as possible](https://github.com/guydavis/machinaris/wiki/MadMax).  
 
 ## Archiving 
 
