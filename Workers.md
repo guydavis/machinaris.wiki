@@ -1,4 +1,4 @@
-*The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+*The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 **2021-06-19**: Use test image `ghcr.io/guydavis/machinaris:test` for [[MadMax]] and [[Workers]], full release version coming soon...
 
