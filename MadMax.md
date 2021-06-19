@@ -14,8 +14,8 @@ scheduling:
         # Phase major corresponds to the plot phase, phase minor corresponds to
         # the table or table pair in sequence, phase limit corresponds to
         # the number of plots allowed before [phase major, phase minor]
-        tmpdir_stagger_phase_major: 2
-        tmpdir_stagger_phase_minor: 1
+        tmpdir_stagger_phase_major: 4
+        tmpdir_stagger_phase_minor: 0
         # Optional: default is 1
         tmpdir_stagger_phase_limit: 1
 
