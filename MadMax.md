@@ -6,6 +6,45 @@ Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydav
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
 
 ```
+# Where to plot and log.
+directories:
+
+        # One or more directories to use as tmp dirs for plotting.  The
+        # scheduler will use all of them and distribute jobs among them.
+        # It assumes that IO is independent for each one (i.e., that each
+        # one is on a different physical device).
+        #
+        # If multiple directories share a common prefix, reports will
+        # abbreviate and show just the uniquely identifying suffix.
+        # REMEMBER ALL PATHS ARE IN-CONTAINER, THEY MAP TO HOST PATHS
+        tmp:
+                - /plotting
+
+        # Optional: Allows overriding some characteristics of certain tmp
+        # directories. This contains a map of tmp directory names to
+        # attributes. If a tmp directory and attribute is not listed here,
+        # it uses the default attribute setting from the main configuration.
+        #
+        # Currently support override parameters:
+        #     - tmpdir_max_jobs
+        #tmp_overrides:
+                # In this example, /mnt/tmp/00 is larger than the other tmp
+                # dirs and it can hold more plots than the default.
+                #/mnt/tmp/00:
+                #        tmpdir_max_jobs: 5
+
+        # Optional: tmp2 directory.  If specified, will be passed to
+        # madmax chia_plot as -2.  Only one tmp2 directory is supported.
+        # tmp2: /mnt/tmp2
+
+        # One or more directories; the scheduler will use all of them.
+        # These again are presumed to be on independent physical devices,
+        # so writes (plot jobs) and reads (archivals) can be scheduled
+        # to minimize IO contention.
+        # REMEMBER ALL PATHS ARE IN-CONTAINER, THEY MAP TO HOST PATHS
+        dst:
+                - /plots
+
 # Plotting scheduling parameters
 scheduling:
         # Run a job on a particular temp dir only if the number of existing jobs
