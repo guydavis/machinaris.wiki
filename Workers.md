@@ -52,7 +52,11 @@ docker run --name machinaris -e mode=plotter -h $(hostname -s) -e controller_hos
 
 ## Harvester
 
-There may be multiple harvesters running on the LAN.  Just add the `-e controller_host=HOSTNAME` of the controller system above.
+There may be multiple harvesters running on the LAN.  Just add the `-e controller_host=HOSTNAME` of the controller system above.  Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
+* chia_ca.crt
+* chia_ca.key
+* private_ca.crt
+* private_ca.key
 
 Example launch on Windows:
 ```
