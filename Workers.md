@@ -8,6 +8,10 @@ While the default installation of Machinaris is [standalone](https://github.com/
 
 NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8926 or 8927 at your router.  **Ports 8926 and 8927 should NOT be available to the public Internet!**
 
+# Launching
+
+First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.
+
 ## Controller
 
 As with standalone, one full-node instance of Machinaris should be running as controller for your network.  
@@ -65,7 +69,7 @@ Example launch on MacOS:
 docker run --name machinaris -e mode=harvester -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
 ```
 
-## Monitoring
+# Monitoring
 
 When running, browsing to Machinaris on your Controller instance will show status for all connected workers:
 
