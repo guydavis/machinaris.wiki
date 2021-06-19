@@ -19,7 +19,7 @@ docker run --name machinaris -t -h (hostname) --dns (Get-DnsClientServerAddress 
 
 Example launch on Linux:
 ```
-docker run -d --name='machinaris' -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
 ```
 
 Example launch on MacOS:
@@ -38,12 +38,12 @@ docker run --name machinaris -e mode=plotter -t -h (hostname) -e controller_host
 
 Example launch on Linux:
 ```
-docker run -d --name='machinaris' -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' -t 'ghcr.io/guydavis/machinaris:test'
 ```
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -e mode=plotter -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
 ```
 
 ## Harvester
@@ -62,7 +62,7 @@ docker run -d --name='machinaris' -e mode=harvester -t -h $(hostname -s) -e cont
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -e mode=harvester -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 89267:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -e mode=harvester -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw -d ghcr.io/guydavis/machinaris:test
 ```
 
 ## Monitoring
