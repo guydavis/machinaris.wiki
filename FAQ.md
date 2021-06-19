@@ -1,3 +1,5 @@
+*The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+
 # Frequently Asked Questions
 
 ##### Table of Contents  
