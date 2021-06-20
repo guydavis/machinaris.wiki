@@ -31,6 +31,8 @@ Example launch on MacOS:
 docker run --name machinaris -d -t -h $(hostname -s) -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
+To run as only a farmer, not a full-node, add `-e mode=farmer` above.
+
 ## Plotter
 
 There may be multiple plotters running on the LAN.  Just add the hostname of the controller system above by adding: `-e controller_host=CONTROLLER_HOST` 
@@ -70,8 +72,27 @@ docker run -d --name='machinaris' -e mode=harvester -d -t -h $(hostname -s) -e c
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris:test
 ```
+
+## Harvester+Plotter
+
+It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch.  Some examples:
+
+Example launch on Windows:
+```
+docker run --name machinaris -e mode="harvester+plotter" -d -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
+
+```
+
+Example launch on Linux:
+```
+docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' 'ghcr.io/guydavis/machinaris:test'
+```
+
+Example launch on MacOS:
+```
+docker run --name machinaris -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris:test
 
 # Monitoring
 
