@@ -10,7 +10,7 @@ NOTE: This is NOT intended for management of multiple instances at different geo
 
 # Launching
 
-First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.
+First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.  All of the `docker run` commands below, can be substituted for a properly configured [docker-compose.yml](https://github.com/guydavis/machinaris/blob/integration/docker-compose.yml)
 
 ## Controller
 
