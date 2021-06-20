@@ -6,6 +6,22 @@ Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydav
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
 
 ```
+# Learn more about Plotman at https://github.com/ericaltendorf/plotman
+# https://github.com/ericaltendorf/plotman/wiki/Configuration#versions
+version: [1]
+
+logging:
+        # DO NOT CHANGE THIS IN-CONTAINER PATH USED BY MACHINARIS!
+        plots: /root/.chia/plotman/logs
+
+user_interface:
+        use_stty_size: False
+
+commands:
+        interactive:
+                autostart_plotting: False
+                autostart_archiving: False
+  
 # Where to plot and log.
 directories:
 
@@ -28,14 +44,14 @@ directories:
         # Currently support override parameters:
         #     - tmpdir_max_jobs
         #tmp_overrides:
-                # In this example, /mnt/tmp/00 is larger than the other tmp
+                # In this example, /plotting3 is larger than the other tmp
                 # dirs and it can hold more plots than the default.
-                #/mnt/tmp/00:
+                #/plotting3:
                 #        tmpdir_max_jobs: 5
 
         # Optional: tmp2 directory.  If specified, will be passed to
-        # madmax chia_plot as -2.  Only one tmp2 directory is supported.
-        # tmp2: /mnt/tmp2
+        # the chia and madmax plotters as the '-2' param.
+        tmp2: /plotting2
 
         # One or more directories; the scheduler will use all of them.
         # These again are presumed to be on independent physical devices,
@@ -44,6 +60,16 @@ directories:
         # REMEMBER ALL PATHS ARE IN-CONTAINER, THEY MAP TO HOST PATHS
         dst:
                 - /plots
+
+# See: https://github.com/guydavis/machinaris/wiki/Plotman#archiving
+#archiving:
+        #target: rsyncd
+        #env:
+                #site_root: /mnt/disks
+                #user: root
+                #host: aragorn
+                #rsync_port: 12000
+                #site: disks
 
 # Plotting scheduling parameters
 scheduling:
@@ -59,10 +85,12 @@ scheduling:
         tmpdir_stagger_phase_limit: 1
 
         # Don't run more than this many jobs at a time on a single temp dir.
+        # Increase for staggered plotting by chia, leave at 1 for madmax sequential plotting
         tmpdir_max_jobs: 1
 
         # Don't run more than this many jobs at a time in total.
-        global_max_jobs: 1
+        # Increase for staggered plotting by chia, leave at 1 for madmax sequential plotting
+        global_max_jobs: 1 
 
         # Don't run any jobs (across all temp dirs) more often than this, in minutes.
         global_stagger_m: 30
@@ -72,15 +100,23 @@ scheduling:
 
 
 # Plotting parameters.  These are pass-through parameters to chia plots create.
-# See documentation at
 # https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference#create
 plotting:
-        farmer_pk: YOUR_FARMER_PUBLIC_KEY_HERE
-        pool_pk: YOUR_POOL_PUBLIC_KEY_HERE
+        # See Keys page on left for public keys. These are both required for madmax.
+        # They are optional for chia if using mnemonic.txt, else required
+        farmer_pk: YOUR_FARMER_PUBLIC_KEY
+        pool_pk: YOUR_FARMER_PUBLIC_KEY
 
         type: madmax          # Either stock 'chia' plotter or 'madmax' plotter 
         n_threads: 4          # Default is 4, crank up if you have many cores
         n_buckets: 256        # Default is 256
+
+        #type: chia            # The stock Chia plotter
+        #k: 32                 # The k-size of final plot to create
+        #e: False              # Use -e plotting option
+        #n_threads: 4          # Threads per job
+        #n_buckets: 128        # Number of buckets to split data into
+        #job_buffer: 3389      # Per job memory
 ```
 
 WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter.  Your computer will explode!
