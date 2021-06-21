@@ -108,3 +108,8 @@ With multiple Machinaris plotters on your LAN, you can configure and control the
 
 ![Plotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_plotting.png)
 
+## FAQ
+
+# My network has no DNS, can I just use IPs to connect workers?
+
+While Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, it is possible to override this behavior when launching Machainaris.  If you pass `-e worker_address=IP_ADDRESS` where IP_ADDRESS is a routable address within your LAN (or VLAN if using VPN), then a common DNS shouldn't be needed as Machinaris systems will reach each other by IP, not hostname.
