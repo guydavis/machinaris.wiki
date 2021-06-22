@@ -115,7 +115,7 @@ With multiple Machinaris plotters on your LAN, you can configure and control the
 
 While Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, it is possible to override this behavior when launching Machainaris.  If you pass `-e worker_address=IP_ADDRESS` where IP_ADDRESS is a routable address within your LAN (or VLAN if using VPN), then a common DNS shouldn't be needed as Machinaris systems will reach that worker by the IP, not an un-routable hostname.
 
-For example to launch a "harvester+plotter" at 192.168.1.120 connecting to the controller at 192.168.1.103:
+For example, on Linux, to launch a "harvester+plotter" at 192.168.1.120 connecting to the controller at 192.168.1.103:
 ```
 docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=192.168.1.103 -e worker_address=192.168.1.120 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' 'ghcr.io/guydavis/machinaris:test'
 ```
