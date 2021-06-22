@@ -107,7 +107,7 @@ plotting:
         # See Keys page on left for public keys. These are both required for madmax.
         # They are optional for chia if using mnemonic.txt, else required
         farmer_pk: YOUR_FARMER_PUBLIC_KEY
-        pool_pk: YOUR_FARMER_PUBLIC_KEY
+        pool_pk: YOUR_POOL_PUBLIC_KEY
 
         type: madmax          # Either stock 'chia' plotter or 'madmax' plotter 
         n_threads: 4          # Default is 4, crank up if you have many cores
