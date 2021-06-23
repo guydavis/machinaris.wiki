@@ -30,7 +30,7 @@ docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
