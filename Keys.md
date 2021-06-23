@@ -7,7 +7,7 @@ On first run of Machinaris as fullnode or farmer, you'll need to either import a
 
 ## Import Key Mnemonic
 
-On first run o
+If browsing to your localhost running Machinaris, you may simply enter your 24-word single-space single-line mnemonic seed phrase into the form shown.  Machinaris will write it to `/root/.chia/mnemonic.txt` in the container, add to the Chia 
 
 If you have an existing mnemonic-seed (24 words, space-separated, single-line) to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
