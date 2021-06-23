@@ -23,7 +23,7 @@ docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddre
 
 Example launch on Linux:
 ```
-docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' 'ghcr.io/guydavis/machinaris:test'
+docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on MacOS:
@@ -44,7 +44,7 @@ docker run --name machinaris -e mode=plotter -d -t -h (hostname) -e controller_h
 
 Example launch on Linux:
 ```
-docker run --name='machinaris' -e mode=plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' 'ghcr.io/guydavis/machinaris:test'
+docker run --name='machinaris' -e mode=plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on MacOS:
@@ -67,7 +67,7 @@ docker run --name machinaris -e mode=harvester -d -t -h (hostname) -e controller
 
 Example launch on Linux:
 ```
-docker run -d --name='machinaris' -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on MacOS:
@@ -87,7 +87,7 @@ docker run --name machinaris -e mode="harvester+plotter" -d -t -h (hostname) -e 
 
 Example launch on Linux:
 ```
-docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on MacOS:
@@ -117,7 +117,7 @@ While Workers design was primarily for a home LAN with a shared local DNS resolv
 
 For example, on Linux, to launch a "harvester+plotter" at 192.168.1.120 connecting to the controller at 192.168.1.103:
 ```
-docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=192.168.1.103 -e worker_address=192.168.1.120 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' 'ghcr.io/guydavis/machinaris:test'
+docker run -d --name='machinaris' -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=192.168.1.103 -e worker_address=192.168.1.120 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' ghcr.io/guydavis/machinaris:test
 ```
 API requests sent between the controller and worker should then all use these IP addresses, bypassing the need for a DNS lookup.  Don't forget to [copy your `farmer_ca` SSL certs into place](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) before launching though!
 
