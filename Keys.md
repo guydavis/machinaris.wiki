@@ -7,17 +7,9 @@ On first run of Machinaris as fullnode or farmer, you'll need to either import a
 
 ## Import Key Mnemonic
 
-If browsing to your localhost running Machinaris, you may simply enter your 24-word single-space single-line mnemonic seed phrase into the form shown.  Machinaris will write it to `/root/.chia/mnemonic.txt` in the container, add to the Chia 
+If browsing to your localhost running Machinaris, you may simply enter your 24-word single-space single-line mnemonic seed phrase into the form shown.  Machinaris will write it to `/root/.chia/mnemonic.txt` in the container, add to the Chia keys, and start services. 
 
-If you have an existing mnemonic-seed (24 words, space-separated, single-line) to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
-
-If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
-
-```
--e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
-```
-
-You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
+If NOT browsing localhost, you may prefer to enter the mnemonic directly into a file yourself, then restart the Machinaris container. Details below.
 
 ## OR Generate New Key
 
@@ -48,3 +40,5 @@ On Linux:
 Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server.
 
 Then you'll need to run `plotman archive` from the in-container CLI which will send plots when completed.  For details on configuring the destination rsync server, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving).
+
+## File Mnemonic Import
