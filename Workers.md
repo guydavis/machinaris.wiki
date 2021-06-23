@@ -18,7 +18,7 @@ As with standalone, one full-node instance of Machinaris should be running as co
 
 Example launch on Windows:
 ```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on Linux:
@@ -28,7 +28,7 @@ docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
 To run as only a farmer, not a full-node, add `-e mode=farmer` above.
