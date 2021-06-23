@@ -42,3 +42,13 @@ Be sure to change the `USER` name. This will mount your `id_rsa` private key fil
 Then you'll need to run `plotman archive` from the in-container CLI which will send plots when completed.  For details on configuring the destination rsync server, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving).
 
 ## File Mnemonic Import
+
+To manually add your file, with an existing mnemonic-seed (24 words, space-separated, single-line) to use, place the single line into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
+
+If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
+
+```
+-e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
+```
+
+You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
