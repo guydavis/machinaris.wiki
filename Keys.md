@@ -1,10 +1,13 @@
-For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one as described below. 
+# Setup
 
-However, if running a stripped down Machinaris, see the special setup linked:
-* [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) - only farmer's CA certificates
-* [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) - only pool and farmer public keys
+On first run of Machinaris as fullnode or farmer, you'll need to either import a key or generate a new one.  Note, if running a stripped down Machinaris worker such as a [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) 
+ or [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) the private key is not necessary.
+
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
 
 ## Import Key Mnemonic
+
+On first run o
 
 If you have an existing mnemonic-seed (24 words, space-separated, single-line) to use, you can place the single into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
@@ -18,9 +21,7 @@ You can even use a separate read-only volume to mount just your mnemonic.txt at 
 
 ## OR Generate New Key
 
-If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with this screen where you can choose to have one generated for you:
-
-![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
+If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with a screen where you can choose to have one generated for you.  Just click 'Generate New Key' to proceed.  Your new key can be found 
 
 ## View Public Key
 
