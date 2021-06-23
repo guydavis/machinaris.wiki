@@ -1,7 +1,7 @@
 # Setup
 
-On first run of Machinaris as fullnode or farmer, you'll need to either import a key or generate a new one.  Note, if running a stripped down Machinaris worker such as a [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) 
- or [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) the private key is not necessary.
+On first run of Machinaris as fullnode or farmer, you'll need to either import a key or generate a new one.  (Note, if running a stripped down Machinaris worker such as a [harvester](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) 
+ or [plotter](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only) the private key is not necessary.)
 
 ![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
 
