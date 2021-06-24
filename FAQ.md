@@ -19,7 +19,7 @@ Machinaris is a community-supported project with helpful users, willing to lend 
 
 ### Can I use two (or more) temporary plotting directories?
 
-Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes in-container.  For example, let's say you have:
+Yes, just mount both temp plotting volumes in-container.  For example, let's say you have:
 * `/mnt/disks/ssd1` mapped to `/plotting1` in container.
 * `/mnt/disks/ssd2` mapped to `/plotting2` in container.
 
