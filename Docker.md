@@ -39,7 +39,7 @@ Change the following host paths and variables highlighted in bold, before runnin
 * **/path/to/temp**: Should be your fast temporary plotting space.
 * **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
+Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker stop machinaris` or similar.
 
 ### Docker Compose
 
@@ -50,6 +50,7 @@ Here's an example config for use with [Docker Compose](https://docs.docker.com/c
     image: ghcr.io/guydavis/machinaris
     restart: always
     tty: true
+    hostname: HOSTNAME_OF_COMPUTER
     ports:
       - "8444:8444"
       - "8926:8926"
@@ -66,6 +67,7 @@ As above, change the following host paths and variables highlighted in bold, bef
 * **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
 * **/path/to/temp**: Should be your fast temporary plotting space.
 * **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+* **HOSTNAME_OF_COMPUTER**: Change to the same hostname as the real computer running Docker.
 
 ## Other Modes
 
