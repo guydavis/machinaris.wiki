@@ -18,7 +18,13 @@ Most users will want to run a full-node with all services started and full-funct
 
 Example launch:
 ```
-docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v '~/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris:test
+docker run --name='machinaris' -d -t -h $(hostname -s) \
+    -p 8444:8444 -p 8926:8926 \
+    -e TZ="America/Edmonton" \
+    -v '~/.machinaris':'/root/.chia':'rw' \
+    -v '/path/to/plots':'/plots':'rw' \
+    -v '/path/to/temp':'/plotting':'rw' \ 
+    ghcr.io/guydavis/machinaris:test
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
