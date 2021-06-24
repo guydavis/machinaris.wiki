@@ -16,7 +16,7 @@ You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) in
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available. 
+Most users will want to run a full-node with all services started and full-functionality available. These launch commands will pull the most recent Docker image released.
 
 Example launch on Windows:
 ```
