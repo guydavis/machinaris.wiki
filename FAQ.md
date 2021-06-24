@@ -14,6 +14,31 @@
 
 Machinaris is a community-supported project with helpful users, willing to lend a hand, particularly on initial setup.  Check out our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
 
+
+## Plotting
+
+### Can I use two (or more) temporary plotting directories?
+
+Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes in-container.  For example, let's say you have:
+* `/mnt/disks/ssd1` mapped to `/plotting1` in container.
+* `/mnt/disks/ssd2` mapped to `/plotting2` in container.
+
+On Docker run, this looks like `-v '/mnt/disks/ssd1':'/plotting1':'rw'` and `-v '/mnt/disks/ssd2':'/plotting2':'rw'`
+
+Then set the plotman.yaml `directories:tmp` section to have two entries similar to this:
+
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
+
+### Can I send my completed plots to another system when they're done?
+
+Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.  For detailed configuration in Machinaris, see [this wiki page](https://github.com/guydavis/machinaris/wiki/Plotman#archiving).
+
+### Can I restart/update the container without killing my plotting jobs?
+
+Unfortunately, no.  A Docker container is a lot like a small virtual machine, so restarting the container is like rebooting the VM.  However, if you are plotting, first stop Plotman on the Plotting page.  This will prevent new plotting jobs from launching, but will allow existing jobs to complete. Then later, when your plotting jobs are done, you can restart the Machinaris container and/or update the Docker image without impacting plotting.
+
+## Farming
+
 ### Can I use two (or more) final destination directories to hold my plots?
 
 Yes, Machinaris supports this for both farming and as a plotting destination. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
@@ -32,18 +57,6 @@ Finally, you need to configure both in-container paths in plotman.yaml similar t
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_plots_dir.png) 
 
-### Can I use two (or more) temporary plotting directories?
-
-Yes, see answer above, but it's simpler for plotting.  Just mount both temp plotting volumes in-container.  For example, let's say you have:
-* `/mnt/disks/ssd1` mapped to `/plotting1` in container.
-* `/mnt/disks/ssd2` mapped to `/plotting2` in container.
-
-On Docker run, this looks like `-v '/mnt/disks/ssd1':'/plotting1':'rw'` and `-v '/mnt/disks/ssd2':'/plotting2':'rw'`
-
-Then set the plotman.yaml `directories:tmp` section to have two entries similar to this:
-
-![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_tmp_dir.png) 
-
 ### Why are there no challenges shown on the main Machinaris page?
 
 If you are farming successfully, every 10 secs or so, you should see a new challenge such as this:
@@ -54,17 +67,6 @@ If you don't see any challenges, it could be fine. Perhaps you don't have plots,
 
 However, if the problem persists, then you are NOT farming and you are not eligible to win XCH rewards.  If that's the case, take a close look at the Alerts page for notifications of errors from Chiadog.  Also, it's worth looking into the Chia log yourself.  Depending on your volume mounts, you'll find `mainnet/logs/debug.log`.
 
-## Plotting
-
-### Can I send my completed plots to another system when they're done?
-
-Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](https://github.com/ericaltendorf/plotman/wiki/Archiving) via `rsync` in the plotman.yaml file transfer completed plots to a destination server, without tying up resources for your plotting.  For detailed configuration in Machinaris, see [this wiki page](https://github.com/guydavis/machinaris/wiki/Plotman#archiving).
-
-### Can I restart/update the container without killing my plotting jobs?
-
-Unfortunately, no.  A Docker container is a lot like a small virtual machine, so restarting the container is like rebooting the VM.  However, if you are plotting, first stop Plotman on the Plotting page.  This will prevent new plotting jobs from launching, but will allow existing jobs to complete. Then later, when your plotting jobs are done, you can restart the Machinaris container and/or update the Docker image without impacting plotting.
-
-## Farming
 
 ### How come Machinaris shows zero plots farming right after restart?
 
