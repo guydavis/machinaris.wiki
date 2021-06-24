@@ -1,36 +1,83 @@
 *The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-Machinaris runs well inside Docker on MacOS (Intel) systems, though unfortunately not yet MacOS (Apple) systems. The following guide covers a standalone install on a single machine. 
+Machinaris runs well inside Docker on MacOS (Intel) systems, though unfortunately not yet MacOS (Apple) systems. The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
-Machinaris also supports monitoring and controlling [multiple worker installs](https://github.com/guydavis/machinaris/wiki/Workers) on your local area network.
+Machinaris also supports monitoring and controlling [multiple workers](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
 
-First, install and configure [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac) for MacOS.
+### Pre-requisites
 
-## Launching Machinaris
+You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) installed.
 
-In Terminal, enter the following command:
+## Install and Launching
 
+Most users will want to run a full-node with all services started and full-functionality available. This launch commands will pull the most recent Docker image released.
+
+Example launch on MacOS:
 ```
-docker run --name machinaris -t -p 8444:8444 -p 8926:8926 -e TZ=MY_TIMEZONE -v /Users/MY_USERNAME/.machinaris:/root/.chia:rw -v /Volumes/MY_PLOTTING_DRIVE:/plotting:rw -v /Volumes/MY_PLOTS_DRIVE:/plots:rw -d ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h $(hostname -s) \
+    -p 8444:8444 -p 8926:8926 \
+    -e TZ=America/Edmonton \
+    -v "~/.machinaris:/root/.chia:rw" \
+    -v /Volumes/MyVolume1/plotting:/plotting:rw \
+    -v /Volumes/MyVolume2/plots:/plots:rw \
+    ghcr.io/guydavis/machinaris:test
 ```
 
-Replacements above to make are:
-* MY_TIMEZONE: Change to your local timezone such as `America\Edmonton`.  Use `TZ database name` from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List).
-* MY_USERNAME: Your username in MacOS.  Gives path like ->  /Users/jimbo/.machinaris
-* MY_PLOTTING_DRIVE: Probably the volume, and optionally path, to your fast temporary plotting space.
-* MY_PLOTS_DRIVE: Probably the volume, and optionally path, to your finished plots storage.
+Change the following host paths and variables highlighted in bold, before running the command above:
+* **/Volumes/MyVolume2/plots**: Will hold the finished plot files after plotting and when farming.
+* **/Volumes/MyVolume1/plotting**: Should be your fast temporary plotting space.
+* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-When you run this command, you will be launching a fullnode of Chia along with Plotman CLI and Machinaris WebUI on top.  Check the Docker log output and browse to http://localhost:8926.
+Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker stop machinaris` or similar.
 
-![MacOS](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_macos.png)
+### Docker Compose
 
-NOTE: 
-* If you have an existing private key mnemonic, you can [import it](https://github.com/guydavis/machinaris/wiki/Keys#import-key-mnemonic).  Otherwise, Machinaris will prompt you to [generate a new one](https://github.com/guydavis/machinaris/wiki/Keys#or-generate-new-key) on first launch.
-* If you don't want to run a full-node, but [just want to plot](https://github.com/guydavis/machinaris/wiki/Generic#plotter-only) for example, then add `-e mode=plotter` to above run command. Other modes include `farmer` and `harvester`.
-* Docker requires ports exposed via `-p 8926:8926` such as in above example.  If you can't reach the WebUI, please double check this is present in your `docker run` command.
+Here's an example config for use with [Docker Compose](https://docs.docker.com/compose/), if you prefer that to `docker run`:
+```
+  machinaris:
+    container_name: machinaris
+    image: ghcr.io/guydavis/machinaris
+    restart: always
+    tty: true
+    hostname: HOSTNAME_OF_COMPUTER
+    ports:
+      - "8444:8444"
+      - "8926:8926"
+    volumes:
+      - "/home/USER/.machinaris:/root/.chia:rw"
+      - "/path/to/plotting:/plotting:rw"
+      - "/path/to/plots:/plots:rw"
+    environment:
+      - TZ=$TZ
+```
+
+As above, change the following host paths and variables highlighted in bold, before running the command above:
+* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
+* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
+* **/path/to/temp**: Should be your fast temporary plotting space.
+* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+* **HOSTNAME_OF_COMPUTER**: Change to the same hostname as the real computer running Docker.
+
+## Other Modes
+
+A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvesterplotter) instead.
 
 # Post-Install Configuration
 
-Once you have Machinaris installed on your Macintosh, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Docker#post-install-configuration) steps.
+Once you have launched Machinaris, be sure to do the following, regardless of which platform you are using. For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one as described below.  Plotter and harvester modes DO NOT require key import or generation (see steps above).
+
+## Import Key Mnemonic
+
+Just browse to http://localhost:8926 where you can either import an existing key or generate a new one:
+
+![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
+
+## Port-Forward TCP/8444
+
+For your full-node, you should port-forward your router back to your Docker container on port tcp/8444.  This is required to stay synced and thus participating in farming challenges.
+
+Here's an example port-forward config from my Unifi-router:
+
+![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unifi_port_forward.png)
