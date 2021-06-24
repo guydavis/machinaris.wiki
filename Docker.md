@@ -16,7 +16,7 @@ You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) in
 
 ## Full-Node
 
-Most users will want to run a full-node with all components started.  If you are running a distributed setup, see the other modes below.  Details on differences can be found in this [architecture](https://github.com/Chia-Network/chia-blockchain/wiki/Network-Architecture) overview.
+Most users will want to run a full-node with all services started and full-functionality available. 
 
 Example launch on Windows:
 ```
