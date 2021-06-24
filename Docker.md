@@ -79,7 +79,7 @@ Once you have launched Machinaris, be sure to do the following, regardless of wh
 
 ## Import Key Mnemonic
 
-Just browse 
+Just browse to http://localhost:8926 where you can either import an existing key or generate a new one:
 
 ![GenerateKey](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_setup.png)
 
