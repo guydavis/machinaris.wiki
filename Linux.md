@@ -16,6 +16,7 @@ Then follow the [Docker Run guide](https://github.com/guydavis/machinaris/wiki/D
 
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
 ```
+docker stop machinaris
 docker rm machinaris
 docker rmi ghcr.io/guydavis/machinaris
 docker run ...
