@@ -20,7 +20,7 @@ Most users will want to run a full-node with all services started and full-funct
 
 Example launch on Windows:
 ```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v T:\MY_PLOTTING_DRIVE:/plotting:rw -v P:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
 Example launch on Linux:
@@ -30,7 +30,7 @@ docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v "~/.machinaris:/root/.chia:rw" -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
