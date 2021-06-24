@@ -4,7 +4,7 @@
 
 As Machinaris is a pure-Docker solution for running the Chia™ the following general guidelines for Docker's `run` command are generally applicable across OSes.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
-The following guide covers a standalone install on a single machine. Once launched, just browse to http://localhost:8926. 
+The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
@@ -39,7 +39,7 @@ Change the following host paths and variables highlighted in bold, before runnin
 * **/path/to/temp**: Should be your fast temporary plotting space.
 * **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-This will pull the Machinaris image from Docker Hub and launch it on your system in the background.  Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
+Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker rm machinaris` or similar.
 
 ### Docker Compose
 
