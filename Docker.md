@@ -14,7 +14,7 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) installed.
 
-## Full-Node
+## Install and Launching
 
 Most users will want to run a full-node with all services started and full-functionality available. 
 
