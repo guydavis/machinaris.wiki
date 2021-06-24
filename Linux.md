@@ -14,7 +14,7 @@ You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) in
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available. These launch commands will pull the most recent Docker image released.
+Most users will want to run a full-node with all services started and full-functionality available. This launch commands will pull the most recent Docker image released.
 
 Example launch:
 ```
