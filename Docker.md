@@ -2,9 +2,9 @@
 
 **2021-06-19**: Use test image `ghcr.io/guydavis/machinaris:test` for [[MadMax]] and [[Workers]], full release version coming soon...
 
-As Machinaris is a pure-Docker solution for running the Chia™ either as [full-node](https://github.com/guydavis/machinaris/wiki/Docker#full-node), [farmer-only](https://github.com/guydavis/machinaris/wiki/Docker#farmer-only), [harvester-only](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only), or [plotter-only](https://github.com/guydavis/machinaris/wiki/Docker#plotter-only), the following general guidelines for Docker's `run` command are generally applicable.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
+As Machinaris is a pure-Docker solution for running the Chia™ the following general guidelines for Docker's `run` command are generally applicable across OSes.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
-The following guide covers a standalone install on a single machine. Once launched, just browse to http://localhost:8926 (or hostname/ip_addr). 
+The following guide covers a standalone install on a single machine. Once launched, just browse to http://localhost:8926. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
@@ -67,17 +67,9 @@ As above, change the following host paths and variables highlighted in bold, bef
 * **/path/to/temp**: Should be your fast temporary plotting space.
 * **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-## Plotter-only
+## Other Modes
 
-A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers#plotter) for details on launching.
-
-## Farmer-only
-
-A Machinaris farmer is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers#farmer) for details on launching.
-
-## Harvester-only
-
-A Machinaris harvester is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers#harvester) for details on launching.
+A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvester+plotter) instead.
 
 # Post-Install Configuration
 
