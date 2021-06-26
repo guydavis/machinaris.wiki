@@ -100,14 +100,14 @@ For example, you could run Machinaris pointing to your id_rsa private key as fol
 
 ```
 ...
-directories:
-    ...
-    archive:
-       rsyncd_module: disks
-       rsyncd_path: /mnt/disks
-       rsyncd_bwlimit: 80000  # Bandwidth limit in KB/s
-       rsyncd_host: aragorn
-       rsyncd_user: root
+archiving:
+        target: rsyncd
+        env:
+                site_root: /mnt/disks
+                user: root
+                host: SERVERNAME
+                rsync_port: 12000
+                site: disks
  ...
 ```
 
