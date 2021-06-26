@@ -95,6 +95,8 @@ Example launch on MacOS:
 docker run --name machinaris -e mode="harvester+plotter" -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris:test
 ```
 
+Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
+
 # Monitoring
 
 When running, browsing to Machinaris on your Controller instance will show status for all connected workers:
