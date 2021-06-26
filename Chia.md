@@ -16,7 +16,7 @@ By default, Machinaris will use the official Chia™ binaries for plotting.  The
 ```
 # Learn more about Plotman at https://github.com/ericaltendorf/plotman
 # https://github.com/ericaltendorf/plotman/wiki/Configuration#versions
-version: [1]
+version: [2]
 
 logging:
         # DO NOT CHANGE THIS IN-CONTAINER PATH USED BY MACHINARIS!
