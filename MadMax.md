@@ -10,7 +10,7 @@ Here is a good starting point for Plotman config when using `madmax`.  Start wit
 ```
 # Learn more about Plotman at https://github.com/ericaltendorf/plotman
 # https://github.com/ericaltendorf/plotman/wiki/Configuration#versions
-version: [1]
+version: [2]
 
 logging:
         # DO NOT CHANGE THIS IN-CONTAINER PATH USED BY MACHINARIS!
