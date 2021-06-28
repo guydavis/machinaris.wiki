@@ -1,7 +1,5 @@
 *The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-**2021-06-19**: Use test image `ghcr.io/guydavis/machinaris:test` for [[MadMax]] and [[Workers]], full release version coming soon...
-
 As Machinaris is a pure-Docker solution for running the Chia™ the following general guidelines for Docker's `run` command are generally applicable across OSes.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
 The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
@@ -20,17 +18,17 @@ Most users will want to run a full-node with all services started and full-funct
 
 Example launch on Windows:
 ```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v T:\MY_PLOTTING_DRIVE:/plotting:rw -v P:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v T:\MY_PLOTTING_DRIVE:/plotting:rw -v P:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
 ```
 
 Example launch on Linux:
 ```
-docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris:test
+docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris
 ```
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v "~/.machinaris:/root/.chia:rw" -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris:test
+docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v "~/.machinaris:/root/.chia:rw" -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
