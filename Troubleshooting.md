@@ -15,7 +15,7 @@ In v0.3.1+, it's possible to restart the web server without restarting the entir
 ```
 docker exec -it machinaris bash
 cd /machinaris
-./scripts/start-machinaris.sh
+./scripts/start_machinaris.sh
 ```
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
