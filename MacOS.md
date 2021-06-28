@@ -22,7 +22,7 @@ docker run --name machinaris -d -t -h $(hostname -s) \
     -v "~/.machinaris:/root/.chia:rw" \
     -v /Volumes/MyVolume1/plotting:/plotting:rw \
     -v /Volumes/MyVolume2/plots:/plots:rw \
-    ghcr.io/guydavis/machinaris:test
+    ghcr.io/guydavis/machinaris
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
