@@ -18,7 +18,7 @@ If you have an existing private key mnemonic, place in a text file here `/mnt/us
 
 ## Available Modes
 
-NOTE: By default, Machinaris is configured to run as a full-node with all services.  However, you may optionally specify a [`mode` environment variable](https://github.com/guydavis/machinaris/wiki/Generic#full-node) to launch as only a farmer, harvester, or just plotter.  To do this, Edit the Machinaris docker config, adding a Variable like this:
+NOTE: By default, Machinaris is configured to run as a full-node with all services.  However, you may optionally specify a [`mode` environment variable](https://github.com/guydavis/machinaris/wiki/Generic#full-node) to launch as only a farmer, harvester, or just plotter.  To do this, toggle 'Advanced View' when editing the Machinaris docker config to reveal advanced settings:
 
 ![AppsTab](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_mode_variable.png)
 
