@@ -1,7 +1,5 @@
 *The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-**2021-06-19**: Use test image `ghcr.io/guydavis/machinaris:test` for [[MadMax]] and [[Workers]], full release version coming soon...
-
 Machinaris runs well inside [Docker](https://www.docker.com/products/docker-desktop) on Windows systems.  The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
@@ -25,7 +23,7 @@ docker run --name machinaris -d -t -h (hostname) `
     -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw `
     -v T:\MY_PLOTTING_FOLDER:/plotting:rw `
     -v P:\MY_PLOTS_FOLDER:/plots:rw `
-    ghcr.io/guydavis/machinaris:test
+    ghcr.io/guydavis/machinaris
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
