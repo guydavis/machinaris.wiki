@@ -24,7 +24,7 @@ docker run --name='machinaris' -d -t -h $(hostname -s) \
     -v '~/.machinaris':'/root/.chia':'rw' \
     -v '/path/to/plots':'/plots':'rw' \
     -v '/path/to/temp':'/plotting':'rw' \ 
-    ghcr.io/guydavis/machinaris:test
+    ghcr.io/guydavis/machinaris
 ```
 
 Change the following host paths and variables highlighted in bold, before running the command above:
@@ -89,7 +89,7 @@ First, be sure you are done plotting as updating/restarting the container will k
 ```
 docker stop machinaris
 docker rm machinaris
-docker rmi ghcr.io/guydavis/machinaris:test
+docker rmi ghcr.io/guydavis/machinaris
 docker run ...
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
