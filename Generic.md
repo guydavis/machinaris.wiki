@@ -1,1 +1,0 @@
-Page has moved [here](https://github.com/guydavis/machinaris/wiki/Docker).
