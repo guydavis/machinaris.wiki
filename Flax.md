@@ -22,9 +22,11 @@ Blockchain challenges from both networks are shown as well.
 
 ## Farming Page
 
-Plots are farmed to both blockchains, with 'Expected Time to Win' displayed for both Chia and Flax.  It's also possible to view the debug.log from both farmers.
+Plots are farmed to both blockchains, with 'Expected Time to Win' displayed for both Chia and Flax.  
 
 ![Farming](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_farming.png)
+
+It's also possible to view the debug.log from both farmers.
 
 ## Alerts Page
 
