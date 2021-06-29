@@ -18,9 +18,11 @@ When Flax farming is enabled, the Summary will include a display of Flax Total F
 
 ![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_summary.png)
 
+Blockchain challenges from both networks are shown as well.
+
 ## Farming Page
 
-Plots are farmed to both blockchains, with 'Expected Time to Win' displayed for both Chia and Flax.
+Plots are farmed to both blockchains, with 'Expected Time to Win' displayed for both Chia and Flax.  It's also possible to view the debug.log from both farmers.
 
 ![Farming](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_farming.png)
 
