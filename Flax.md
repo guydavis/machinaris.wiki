@@ -4,14 +4,6 @@
 
 The [Flax Network](https://flaxnetwork.org/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Flax farmer.  
 
-## Optional to Enable
-
-As the Machinaris Docker image contains both installations, it is straight-forward to enable Flax farming by adding an environment variable named `blockchains` to the Docker launch.  For example:
-
-```
--e blockchains=chia,flax
-```
-
 ## Summary Page
 
 When Flax farming is enabled, the Summary will include a display of Flax Total Farmed, Flax Netspace Size, and Flax Estimated Time to Win.
@@ -33,3 +25,11 @@ It's also possible to view the debug.log from both farmers.
 When enabled, Machinaris tracks farming alerts from both [Chiadog](https://github.com/martomi/chiadog)  and [Flaxdog](https://github.com/langhorst/flaxdog).
 
 ![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_alerts.png)
+
+## Optional to Disable
+
+If you wish to farm only Chia, you may disable Flax farming by overriding the environment variable named `blockchains` on the Docker launch.  For example:
+
+```
+-e blockchains=chia
+```
