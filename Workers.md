@@ -4,7 +4,7 @@ While the default installation of Machinaris is [standalone](https://github.com/
 
 ![Workers](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
-NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 8926 or 8927 at your router.  **Ports 8447, 8926 and 8927 should NOT be available to the public Internet!**
+NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 6885 (Flax), 8926 or 8927 at your router.  **Ports 8447, 6885, 8926 and 8927 should NOT be available to the public Internet!**
 
 # Launching
 
@@ -16,17 +16,17 @@ As with standalone, one full-node instance of Machinaris should be running as co
 
 Example launch on Windows:
 ```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8447:8447 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
+docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
 ```
 
 Example launch on Linux:
 ```
-docker run --name=machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v ~/.machinaris:/root/.chia:rw -v /path/to/plots:/plots:rw -v /path/to/temp:/plotting:rw ghcr.io/guydavis/machinaris
+docker run --name=machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v ~/.machinaris:/root/.chia:rw -v /path/to/plots:/plots:rw -v /path/to/temp:/plotting:rw ghcr.io/guydavis/machinaris
 ```
 
 Example launch on MacOS:
 ```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v ~/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris
+docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v ~/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris
 ```
 
 To run as only a farmer, not a full-node, add `-e mode=farmer` above.
