@@ -2,7 +2,7 @@ The [Flax Network](https://flaxnetwork.org/) is a forked clone of the original [
 
 # Optional to Enable
 
-As the Machinaris Docker image contains both deploys, it is straight-forward to enable Flax farming by adding an environment variable named `blockchains` to the Docker launch.  For example:
+As the Machinaris Docker image contains both installations, it is straight-forward to enable Flax farming by adding an environment variable named `blockchains` to the Docker launch.  For example:
 
 ```
 -e blockchains=chia,flax
