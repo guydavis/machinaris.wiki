@@ -73,6 +73,8 @@ Example launch on MacOS:
 docker run --name machinaris -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -v ~/.machinaris:/root/.chia:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris
 ```
 
+Note, if also harvesting [Flax](https://github.com/guydavis/machinaris/wiki/Flax), be sure to copy the `ca` folder (example on Unraid is /mnt/user/appdata/machinaris/flax/config/ssl/ca) over to to `~/.machinaris/flax/farmer_ca`.  This will import the Flax certificates as well.
+
 ## Harvester+Plotter
 
 It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch.  Some examples:
