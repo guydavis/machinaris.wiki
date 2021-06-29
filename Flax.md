@@ -1,10 +1,10 @@
 *The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-**NOTE**: Flax support is currently available in the test version of Machinaris: `ghcr.io/guydavis/machinaris:test`
+**NOTE**: Flax support is currently available in the test version of Machinaris: `ghcr.io/guydavis/machinaris:test`.
 
 # Flax Network
 
-The [Flax Network](https://flaxnetwork.org/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Flax farmer.  
+The [Flax Network](https://flaxnetwork.org/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Flax farmer.  Flax operates on a different network port though, so if farming Flax, be sure to port-forward tcp/6888 at your router.
 
 ## Summary Page
 
