@@ -6,10 +6,15 @@ Releases of Machinaris can be found on:
 
 The most recent [ChangeLog](https://github.com/guydavi/machinaris/blob/main/CHANGELOG.md) is found on Github.
 
-## Branches
+## Release Streams
 
 The following image tags will be available:
-* `ghcr.io/guydavis/machinaris`  (aka: `docker pull ghcr.io/guydavis/machinaris:latest`) <-- This is the one you want.  Stable release!
-* `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff.
-* `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break!
+* *LATEST*: `ghcr.io/guydavis/machinaris`  (aka: `docker pull ghcr.io/guydavis/machinaris:latest`) <-- This is the one you want.  Stable release!
+* *TEST*: `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff.
+* *DEVELOP*: `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break!
+
+## Code Branches:
+* *LATEST*: Built from the `main` branch. <-- Receives only final commits - stable and fully tested.
+* *TEST*: Built from the `integration` branch.  <-- Devs, fork and pull request off this branch for fixes and enhancements.
+* *DEVELOP*: Built from the `main` branch.  <-- Active development branch, often broken!
 
