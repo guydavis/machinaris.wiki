@@ -11,7 +11,14 @@ There are many settings in this file.  Here are some of the more important ones:
 
 ## Plotting
 
-By default, Machinaris will use the official Chia™ binaries for plotting.  The official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  Here's an example Settings | Plotting page (plotman.yaml):
+By default, Machinaris will use the official Chia™ binaries for plotting.  The official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  
+
+When configuring the plotter, please note these important plotting settings:
+* farmer_pk: YOUR_FARMER_PUBLIC_KEY
+* pool_pk: YOUR_POOL_PUBLIC_KEY
+* pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (optional if plotting solo)
+
+Here's an example Settings | Plotting page (plotman.yaml):
 
 ```
 # Learn more about Plotman at https://github.com/ericaltendorf/plotman
