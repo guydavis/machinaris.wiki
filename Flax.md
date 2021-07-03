@@ -26,7 +26,7 @@ It's also possible to view the debug.log from both farmers.
 
 When enabled, Machinaris tracks farming alerts from both [Chiadog](https://github.com/martomi/chiadog)  and [Flaxdog](https://github.com/langhorst/flaxdog).
 
-![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_alerts.png)
+![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flaxdogs.png)
 
 ## Optional to Disable
 
