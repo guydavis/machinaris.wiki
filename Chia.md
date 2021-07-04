@@ -25,7 +25,7 @@ docker exec -it machinaris bash
 chia plotnft create -u https://my.fave.pool.org -s pool
 ```
 
-Replace https://my.fave.pool.org with the address of your preferred pool, following their instructins.
+Replace https://my.fave.pool.org with the address of your preferred pool, following their instructions.
 
 Here's an example Settings | Plotting page (plotman.yaml):
 
