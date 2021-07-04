@@ -18,6 +18,15 @@ When configuring the plotter, please note these important plotting settings:
 * pool_pk: YOUR_POOL_PUBLIC_KEY
 * pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (optional if plotting solo)
 
+To get your own contract address with your preferred pool, for now enter:
+
+```
+docker exec -it ama
+chia plotnft create -u https://my.fave.pool.org -s pool
+```
+
+Replace https://my.fave.pool.org with the address of your preferred pool, following their instructins.
+
 Here's an example Settings | Plotting page (plotman.yaml):
 
 ```
