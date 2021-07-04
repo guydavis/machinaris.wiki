@@ -21,7 +21,7 @@ When configuring the plotter, please note these important plotting settings:
 To get your own contract address with your preferred pool, for now enter:
 
 ```
-docker exec -it ama
+docker exec -it machinaris bash
 chia plotnft create -u https://my.fave.pool.org -s pool
 ```
 
