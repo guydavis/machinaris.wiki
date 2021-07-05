@@ -148,3 +148,15 @@ plotting:
                 n_buckets: 256        # Default is 256
 
 ```
+
+## Analyze
+
+Using Plotman, Machinaris is able to offer an analysis of the time spent in each plotting phase for completed plots.  This includes plots created on other Machinaris systems, such as a [worker](https://github.com/guydavis/machinaris/wiki/Workers) connected to the Machinaris controller.
+
+To view the stats, just click on the small stopwatch icon to the far right of the Plots table on Farming page.
+
+![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plot_analzye.png)
+
+Notes: Machinaris checks for the plot job log (by plot_id) on all connected and responding workers (including the fullnode if plotting).  If the plot_id appear in no completed plot job files (~/.machinaris/plotman/logs/), then you will see an error such as this:
+
+![Not Found](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plot_analzye_not_found.png)
