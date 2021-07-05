@@ -1,3 +1,8 @@
+##### Table of Contents  
+* [Official Pools](#official-chia-pools)  
+* [Unofficial Pools](#unofficial-chia-pools)  
+* [Flax Pools](#flax-pools)  
+
 # Official Chia Pools
 
 Currently [under development](https://github.com/guydavis/machinaris/issues/131), but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases).
