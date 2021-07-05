@@ -31,6 +31,13 @@ Replace above https://my.fave.pool.org with the address of your preferred pool, 
 
 Take the `pool contract puzzle` from the show output above and save it into the Settings | Plotting page as the `pool_contract_address`.  Be sure to comment out the `pool_pk` value as that is for solo-plotting.
 
+## Examples
+
+Machinaris is independent of pooling provider.  The following are provided as examples only and are *NOT* an endorsement.  Select your own preferred pool!
+
+* [Space Pool](https://blog.pool.space/get-an-early-start-with-space-pool-mainnet-8855348826a0) - early setup steps
+* [XCH Pool](https://xchpool.org/guide-to-chia-farming/) - early setup steps
+
 # Unofficial Chia Pools
 Honestly, I've never used unofficial pools such as Hpool.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for your unofficial 
 
