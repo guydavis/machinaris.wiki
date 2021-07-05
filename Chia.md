@@ -17,7 +17,7 @@ When configuring the plotter, please note these important plotting settings, ava
 * farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
 * pool_pk: YOUR_POOL_PUBLIC_KEY (required if solo plotting)
 
-If you are using a pool, you must provide a `pool_contract_address`.  Details on the [[[Pools]] page.
+If you are using a pool, you must provide a `pool_contract_address`.  Details on the [[Pools]] page.
 
 Here's an example Settings | Plotting page (plotman.yaml):
 
