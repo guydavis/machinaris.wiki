@@ -1,6 +1,6 @@
 # Official Chia Pools
 
-Currently under development in #131, but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases).
+Currently [under development](https://github.com/guydavis/machinaris/issues/131), but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases).
 
 
 # Unofficial Chia Pools
