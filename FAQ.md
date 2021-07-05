@@ -49,15 +49,13 @@ On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1':'rw'`
 
 Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  
 
-With Unraid, you would create a **Variable** named `plots_dir` to hold the colon-separated list of your container paths.  NOTE: This is not a **Path** configuration in Unraid, but rather a **Variable**:
+With Unraid, you would edit the **Variable** named `plots_dir` to hold the colon-separated list of your container paths.  (Toggle 'Advanced View' first!)  NOTE: This is not a **Path** configuration in Unraid, but rather a **Variable**:
 
 ![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
 Finally, you need to configure both in-container paths in plotman.yaml similar to shown:
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_plots_dir.png) 
-
-NOTE: If enabling multiple plot directories on Unraid, be sure to flip the 'Advanced View' toggle when editing the Machainaris Docker settings.
 
 ### Why are there no challenges shown on the main Machinaris page?
 
