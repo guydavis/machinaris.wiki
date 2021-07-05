@@ -57,6 +57,8 @@ Finally, you need to configure both in-container paths in plotman.yaml similar t
 
 ![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_plots_dir.png) 
 
+NOTE: If enabling multiple plot directories on Unraid, be sure to flip the 'Advanced View' toggle when editing the Machainaris Docker settings.
+
 ### Why are there no challenges shown on the main Machinaris page?
 
 If you are farming successfully, every 10 secs or so, you should see a new challenge such as this:
