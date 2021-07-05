@@ -13,19 +13,11 @@ There are many settings in this file.  Here are some of the more important ones:
 
 By default, Machinaris will use the official Chia™ binaries for plotting.  The official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  
 
-When configuring the plotter, please note these important plotting settings:
-* farmer_pk: YOUR_FARMER_PUBLIC_KEY
-* pool_pk: YOUR_POOL_PUBLIC_KEY
-* pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (optional if plotting solo)
+When configuring the plotter, please note these important plotting settings, available from the Wallet page.
+* farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
+* pool_pk: YOUR_POOL_PUBLIC_KEY (required if solo plotting)
 
-To get your own contract address with your preferred pool, for now enter:
-
-```
-docker exec -it machinaris bash
-chia plotnft create -u https://my.fave.pool.org -s pool
-```
-
-Replace https://my.fave.pool.org with the address of your preferred pool, following their instructions.
+If you are using a pool, you must provide a `pool_contract_address`.  Details on the [[[Pools]] page.
 
 Here's an example Settings | Plotting page (plotman.yaml):
 
