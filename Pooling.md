@@ -17,7 +17,7 @@ Setup and configuration is currently CLI-only. I am looking to automate this thr
 
 When configuring the plotter, please note these important plotting settings, first two are available from the Wallet page.
 * farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
-* pool_pk: YOUR_POOL_PUBLIC_KEY (COMMENT THIS OUT if portable pool plotting)
+* pool_pk: YOUR_POOL_PUBLIC_KEY (*comment this out* if portable pool plotting)
 * pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (required if portable pool plotting)
 
 To get your own contract address with your preferred pool, for now enter:
