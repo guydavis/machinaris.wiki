@@ -10,7 +10,7 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 ### Pre-requisites
 
-You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) installed.
+You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) installed. You should be able [run Docker as a regular user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user), no need to `sudo` every docker command.
 
 ## Install and Launching
 
