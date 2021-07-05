@@ -19,7 +19,7 @@ Most users will want to run a full-node with all services started and full-funct
 Example launch:
 ```
 docker run --name='machinaris' -d -t -h $(hostname -s) \
-    -p 8444:8444 -p 8926:8926 \
+    -p 8926:8926 -p 8927:8927 -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 \
     -e TZ="America/Edmonton" \
     -v '~/.machinaris':'/root/.chia':'rw' \
     -v '/path/to/plots':'/plots':'rw' \
