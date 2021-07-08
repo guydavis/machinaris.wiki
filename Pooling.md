@@ -23,13 +23,11 @@ Depending on how quickly the transaction to join the pool propagates on the bloc
 
 When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.
 
-When configuring the plotter, please note these important plotting settings, first two are available from the Wallet page.
-* farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
-* pool_pk: YOUR_POOL_PUBLIC_KEY (*comment this out* if portable pool plotting)
-* pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (required if portable pool plotting)
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chia_pools_settings.png)
 
+When solo-plotting, farmer_pk and pool_pk must be set and uncommented.  Ensure pool_contract_address is commented out with a # symbol.
 
-
+When pool-plotting, farmer_pk and pool_contract_address must be set and uncommented.  Ensure pool_pk is commented out with a # symbol.
 
 # Unofficial Chia Pools
 Honestly, I've never used unofficial pools such as Hpool.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
