@@ -23,7 +23,7 @@ Depending on how quickly the transaction to join the pool propagates on the bloc
 
 When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.
 
-![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_pools_settings.png)
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_pool_settings.png)
 
 When solo-plotting, farmer_pk and pool_pk must be set and uncommented.  Ensure pool_contract_address is commented out with a # symbol.
 
