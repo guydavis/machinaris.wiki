@@ -9,27 +9,26 @@ Currently [under development](https://github.com/guydavis/machinaris/issues/131)
 
 ## Pre-requisites:
 
-In order to join a pool, you need at least 1 mojo (0.000000000001 XCH) Copy your wallet address from the “Wallet” page. Request some mojos from https://faucet.chia.net/
+In order to join a pool, you need at least 1 mojo (0.000000000001 XCH) Copy your wallet address from the “Wallet” page. Request [some mojos from a faucet](https://faucet.chia.net/).
 
 ## Setup and Config
 
-Setup and configuration is currently CLI-only. I am looking to automate this through the Machinaris WebUI soon.
+View the 'Settings | Pools' page to change your Chia pools selection.  
+
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chia_pools_settings.png)
+
+Initially, you are self-pooling.  To join a pool and create portable plots, select your [preferred pool](https://chiapool.directory/).  When ready, enter your selected pool's URL into the form shown above, and select the 'Connect to pool' option.  Then click Save and confirm the transaction.
+
+Depending on how quickly the transaction to join the pool propagates on the blockchain, you may need to refresh the page every few minutes, until you see a successful PlotNFT created, joined to your pool.
+
+When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.
 
 When configuring the plotter, please note these important plotting settings, first two are available from the Wallet page.
 * farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
 * pool_pk: YOUR_POOL_PUBLIC_KEY (*comment this out* if portable pool plotting)
 * pool_contract_address: YOUR_POOL_CONTRACT_ADDRESS (required if portable pool plotting)
 
-To get your own contract address with your preferred pool, for now enter:
 
-```
-docker exec -it machinaris bash
-chia plotnft create -u https://my.fave.pool.org -s pool
-chia plotnft show
-```
-Replace above https://my.fave.pool.org with the address of your preferred pool, following their instructions.  
-
-Take the `pool contract puzzle` from the show output above and save it into the Settings | Plotting page as the `pool_contract_address`.  Be sure to comment out the `pool_pk` value as that is for solo-plotting.
 
 
 # Unofficial Chia Pools
