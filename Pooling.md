@@ -5,7 +5,7 @@
 
 # Official Chia Pools
 
-Currently [under development](https://github.com/guydavis/machinaris/issues/131), but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases). Check out this [list of pools](https://chiapool.directory/) to compare.
+Currently [under development](https://github.com/guydavis/machinaris/issues/131), but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases). Check out this [list of pools](https://chiapool.directory/) to compare.  
 
 ## Pre-requisites:
 
@@ -28,6 +28,10 @@ When ready, switch to the Settings | Plotting page, and note that the following 
 When solo-plotting, farmer_pk and pool_pk must be set and uncommented.  Ensure pool_contract_address is commented out with a # symbol.
 
 When pool-plotting, farmer_pk and pool_contract_address must be set and uncommented.  Ensure pool_pk is commented out with a # symbol.
+
+To learn more, read:
+* [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
+* [Chia Pooling - FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 
 # Unofficial Chia Pools
 Honestly, I've never used unofficial pools such as Hpool.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
