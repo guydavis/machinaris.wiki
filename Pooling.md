@@ -19,7 +19,7 @@ View the 'Settings | Pools' page to change your Chia pools selection.
 
 Initially, you are self-pooling.  To join a pool and create portable plots, select your [preferred pool](https://chiapool.directory/).  When ready, enter your selected pool's URL into the form shown above, and select the 'Connect to pool' option.  Then click Save and confirm the transaction.
 
-Depending on how quickly the transaction to join the pool propagates on the blockchain, you may need to refresh the page every few minutes, until you see a successful PlotNFT created, joined to your pool.
+Depending on how quickly the transaction to join the pool propagates on the blockchain, you may need to refresh the page every few minutes, until you see a successful PlotNFT created, joined to your selected pool.
 
 When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.
 
