@@ -33,6 +33,14 @@ To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
 * [Chia Pooling - FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 
+### FAQ
+
+**Can I just solo-plot instead like the original launch Chia, not create portable plots?**
+
+Yes, no need to pool if you don't want. Just don't Save changes in the new Settings | Pools area... you can ignore it.  In your plotman.yaml (Settings | Plotting), just be sure you have farmer_pk and pool_pk set.  Leave pool_contract_address commented out and you'll continue plotting solo plots.
+
+However, by continuing to create original solo-plots, you can't change to a pool for them in the future.  So you may want to "self-pool" instead, which is to create an NFT, then chose 'Self-pool'.  Those NFT plots can be farmed to a pool later if you change your mind.
+
 # Unofficial Chia Pools
 Honestly, I've never used unofficial pools such as Hpool.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
 
