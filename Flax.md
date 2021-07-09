@@ -28,6 +28,9 @@ When enabled, Machinaris tracks farming alerts from both [Chiadog](https://githu
 
 ![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flaxdog.png)
 
+
+# FAQ
+
 ## Optional to Disable
 
 If you don't wish to farm Flax, you override the environment variable named `blockchains` on the Docker launch.  For example:
@@ -36,3 +39,7 @@ If you don't wish to farm Flax, you override the environment variable named `blo
 -e blockchains=chia
 ```
 Farming `chia` is required, but you can drop `flax` from the comma-separated list.
+
+## Plot Dirs for Flax
+
+By default, Flax will farm the same [plots_dir environment variable](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots) specified plots directory as Chia.  However, you can override this if you want Flax to only see certain pltos directories.  If so, launch Machinaris with a `flax_plots_dir` environment variable.
