@@ -28,10 +28,11 @@ When enabled, Machinaris tracks farming alerts from both [Chiadog](https://githu
 
 ![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flaxdog.png)
 
-## Optional to Enable
+## Optional to Disable
 
-If you wish to farm Flax, you override the environment variable named `blockchains` on the Docker launch.  For example:
+If you don't wish to farm Flax, you override the environment variable named `blockchains` on the Docker launch.  For example:
 
 ```
--e blockchains=chia,flax
+-e blockchains=chia
 ```
+Farming `chia` is required, but you can drop `flax` from the comma-separated list.
