@@ -35,13 +35,13 @@ To learn more, read:
 
 ## FAQ
 
-###How can import my NFT to Machinaris?
+### How can import my pool settings into Machinaris?
 
 Hi! According to the [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide#multiple-computers), assuming that your NFT is tied to the same private key (mnemonic) you are using on both systems (including Machinaris), then just wait for the wallet to sync and check the Settings | Pools page.  Can also check `chia plotnft show` directory on CLI too.
 
 If your NFT is tied to a different private key (mnenomic) than the one being used by Machinaris, I think you'll either need to import it or create a new NFT for the distinct private key on Machinaris.  Hope this helps!
 
-###Can I just solo-plot instead like the original launch Chia, not create portable plots?
+### Can I just solo-plot instead like the original launch Chia, not create portable plots?
 
 Yes, no need to pool if you don't want. Just don't Save changes in the new Settings | Pools area... you can ignore it.  In your plotman.yaml (Settings | Plotting), just be sure you have farmer_pk and pool_pk set.  Leave pool_contract_address commented out and you'll continue plotting solo plots.
 
