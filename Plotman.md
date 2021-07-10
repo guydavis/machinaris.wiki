@@ -129,6 +129,14 @@ Here's an example showing the transfer of a plot automatically:
 
 Additional details on Plotman configuration are available at that [project's wiki](https://github.com/ericaltendorf/plotman/wiki/Configuration).
 
+## Autoplot
+
+After you have configured your plotting with Machinaris, you can add the AUTO_PLOT environment variable to have plotting begin automatically each time the container is started:
+
+```
+ -e AUTO_PLOT=true
+```
+
 # Plotting View
 
 ![Plotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_plotting.png)
