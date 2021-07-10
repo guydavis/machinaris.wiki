@@ -5,6 +5,7 @@
 * => [Scheduling](#scheduling)
 * => [Plotting](#plotting) 
 * => [Archiving](#archiving) 
+* => [Autoplot](#autoplot)
 * [Plotting View](#plotting-view)  
 
 # Plotman Config
