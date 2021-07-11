@@ -2,7 +2,7 @@ Installing Machinaris on NAS systems that support Docker is a good approach to u
 
 ## TrueNAS Scale
 
-Machinaris currently works with [TrueNas Scale](https://www.truenas.com/truenas-scale/) using the Docker Shell.
+Machinaris currently works with [TrueNas Scale](https://www.truenas.com/truenas-scale/) using the [Docker Shell](https://github.com/guydavis/machinaris/wiki/Docker).
 
 Machinaris has not been tested on TrueNas Core / Enterprise / or FreeNas
 
