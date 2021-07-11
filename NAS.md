@@ -1,8 +1,10 @@
 Installing Machinaris on NAS systems that support Docker is a good approach to use resources you likely have running 24/7.  Machinaris can be run as a full-node or just as a farmer, harvester, or plotter.
 
-## TrueNAS
+## TrueNAS Scale
 
-TODO
+Machinaris currently works with [TrueNas Scale](https://www.truenas.com/truenas-scale/) using the Docker Shell.
+
+Machinaris has not been tested on TrueNas Core / Enterprise / or FreeNas
 
 ## Qnap
 
