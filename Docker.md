@@ -1,4 +1,4 @@
-*The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 As Machinaris is a pure-Docker solution for running the Chia™ the following general guidelines for Docker's `run` command are generally applicable across OSes.  However, we have platform-specific guides for [[Windows]], [[Linux]], [[MacOS]], [[Unraid]], [[Portainer]], and others.
 
