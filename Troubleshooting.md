@@ -11,16 +11,30 @@ Finally, you can also view the main Docker output itself via:
 docker logs machinaris
 ```
 
-## WebUI shows Server Error
+## Internal Server Error
 
-Please take a look in the webui.log for an error and cause.  Details above.  
+Please take a look in the webui.log and apisrv.log for an error and cause.  Details above.  
 
-In v0.3.1+, it's possible to restart the web server without restarting the entire Machinaris container.  Try:
+It's possible to restart the web server without restarting the entire Machinaris container, for example if you're actively plotting.  To do so try:
 
 ```
 docker exec -it machinaris bash
 cd /machinaris
 ./scripts/start_machinaris.sh
+```
+
+## Reset my Databases
+
+Machinaris stores recent status in local Sqlite databases.  Nothing in them is critical to keep, as they are re-populated within a few minutes of Machinaris launch with most recent status.  As such,  there are times you may wish to remove them if SQL-related error is presenting.  This will also ensure a clean SQL schema migration to latest.  To do so, try:
+
+```
+docker stop machinaris
+docker rm machinaris
+cd ~/.machinaris
+mv machinaris/dbs/machinaris.db machinaris/dbs/machinaris.db.bak
+mv machinaris/dbs/stats.db machinaris/dbs/stats.db.bak
+mv chiadog/dbs/chiadog.db chiadog/dbs/chiadog.db.bak
+docker run ...
 ```
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
