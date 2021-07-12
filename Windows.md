@@ -1,4 +1,4 @@
-*The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 Machinaris runs well inside [Docker](https://www.docker.com/products/docker-desktop) on Windows systems.  The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
 
