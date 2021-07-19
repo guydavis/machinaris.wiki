@@ -1,6 +1,26 @@
 # Temporary Plotting Space
 
-## RAID-0 for Unraid
+## Ram Disk for Madmax Plotting
+
+### Un
+
+Open Unraid terminal window, type the following
+
+```
+mkdir /mnt/ram
+
+mount -t tmpfs -o size=115G tmpfs /mnt/ramdisk
+```
+ 
+Add path into your Machinaris setup as a Volume mount:
+* Host Path: /mnt/ramdisk
+* Container Path: /ramdisk
+
+Then on the Settings | Plotting page of Machinaris, uncomment 'directories => tmp2' and use the in-container path (/ramdisk).
+
+## RAID-0 to Combine SSDs
+
+### RAID-0 for Unraid
 
 Unraid offers a Cache Pool to speed up writes to the Arrays.  I would not recommend using your primary Cache Pool for temporary plotting space as it will contend will your other's Applications (Plex, ...).  Instead, you can add dedicated SSDs into another Cache Pool, specifically for Temp plotting.  This Cache Pool can be a RAID-0 brtfs mount, using striping for faster writes.
 
@@ -17,7 +37,7 @@ Once converted, you should see the cache pool showing the full combined size of 
 
 Note, the top pool is my smaller pair of consumer SSDs handling regular appdata etc for Unraid. The second pool named 'Temp' is my pair of high-endurance SSDs in RAID-0. This appears as '/mnt/temp' on my Unraid system, which I mount in Machinaris at the in-container '/plotting' mountpoint.
 
-## RAID-0 for Windows
+### RAID-0 for Windows
 
 Given a pair of high-endurance SSDs, you can use Windows Storage Spaces to create combined volume in a RAID-0 (striped) format to use for temporary plotting space.  Once the drives are in your system, open the Storage Spaces control panel and chose 'Create a new pool and storage space'. Chose 'Simple' (aka No Resiliency) to get RAID-0, which means full space of all drives is available. 
 
@@ -25,7 +45,7 @@ Given a pair of high-endurance SSDs, you can use Windows Storage Spaces to creat
 
 I've got this combined volume mounted as my T: drive, which is then mapped into the Machinaris container at the in-container path of '/plotting'.
 
-## RAID-O for Linux
+### RAID-O for Linux
 
 Haven't tried this, but sounds like [mdadm](https://raid.wiki.kernel.org/index.php/RAID_setup#RAID-0) is the way-to-go here.  Looks like command would be:
 
@@ -37,4 +57,15 @@ Format and mount the [RAID disk](https://raid.wiki.kernel.org/index.php/RAID_set
 
 # Final Farming Drives
 
-TODO Add links to tips on farming HDDs, Unraid arrays vs unassigned etc.
+## Virtual Drive for Unraid
+
+Consider using a Pool of devices.  This is separate from your main Cache Pool (SSDs likely) and from the main Unraid Array (parity redundancy).  For Chia final plot storage you don't want SSDs or redundancy.
+
+## Virtual Drive for Windows
+
+See Storage Spaces as outlined above.
+
+## Virtual Drive for Linux
+Check out [mergerfs](https://github.com/trapexit/mergerfs) as a way of combining multiple drives into a large virtual device.
+
+## 
