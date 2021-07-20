@@ -151,7 +151,7 @@ The Plotting page shows the `plotman status` output including the following colu
 * phase: The major:minor [plotting phase](https://www.chia.net/2021/02/22/plotting-basics.html) of the job. Ranges from 1:1 to 4:0.  Spends most time in phases #1 and #3.
 * size: Current size of the temporary plotting files for a single plotting job.  Varies by phase, but can hit 267 GB or so for a k=32 plot.
 * pid: Process identifier which uniquely identifies the plotting job process in the container OS.
-* stat: [Status of job](https://github.com/ericaltendorf/plotman/blob/main/src/plotman/job.py#L361): RUN (running), STP (stopped), DSK (disk wait), SLP (sleeping), or the status of OS process. 
+* stat: [Status of job](https://github.com/ericaltendorf/plotman/wiki/FAQ#what-is-the-meaning-of-run-dsk-slp-and-stp-in-the-stat-status-column): RUN (running), STP (stopped), DSK (disk wait), SLP (sleeping), or the status of OS process. 
 * mem: Memory currently used by the plotting job process.
 * user: [Time spent](https://stackoverflow.com/a/556411/3072265) by process executing its own code.
 * sys: [Time spent](https://stackoverflow.com/a/556411/3072265) by the process executing OS kernel code.
