@@ -25,9 +25,7 @@ When ready, switch to the Settings | Plotting page, and note that the following 
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_pool_settings.png)
 
-When solo-plotting, farmer_pk and pool_pk must be set and uncommented.  Ensure pool_contract_address is commented out with a # symbol.
-
-When pool-plotting, farmer_pk and pool_contract_address must be set and uncommented.  Ensure pool_pk is commented out with a # symbol.
+When plotting new portable plots, both **farmer_pk** and **pool_contract_address **must be set and **uncommented**.  Ensure **pool_pk **is **commented out** with a # symbol.
 
 To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
