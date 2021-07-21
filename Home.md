@@ -13,7 +13,7 @@ Installation instructions are available for many platforms
 * [[NAS]]
 * [[Docker]]
 
-The project is still in beta, join the [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 # Basic Configuration
 
