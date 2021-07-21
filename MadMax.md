@@ -100,11 +100,9 @@ scheduling:
 
 # Configure the plotter.  See: https://github.com/guydavis/machinaris/wiki/Plotman#plotting
 plotting:
-        # Your farmer public key is always required for plotting
+        # See Keys page, for 'Farmer public key' value
         farmer_pk: REPLACE_WITH_THE_REAL_VALUE
-        # Your pool public key is only required for solo plotting, else comment it out!
-        #pool_pk: REPLACE_WITH_THE_REAL_VALUE
-        # Your pool contract address is only required for portable pool plotting, else comment it out!
+        # See 'Settings | Pools' page, for 'P2 singleton address' value
         pool_contract_address: REPLACE_WITH_THE_REAL_VALUE
 
         # If you enable 'chia', plot in *parallel* with higher tmpdir_max_jobs and global_max_jobs
