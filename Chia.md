@@ -112,7 +112,7 @@ scheduling:
 plotting:
         # See Keys page, for 'Farmer public key' value
         farmer_pk: REPLACE_WITH_THE_REAL_VALUE
-        # See "Settings | Pools" page, for 'P2 singleton address' value
+        # See 'Settings | Pools' page, for 'P2 singleton address' value
         pool_contract_address: REPLACE_WITH_THE_REAL_VALUE
 
         # If you enable 'chia', plot in *parallel* with higher tmpdir_max_jobs and global_max_jobs
