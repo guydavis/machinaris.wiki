@@ -2,12 +2,6 @@ The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) is a pipelined
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman/tree/guydavis_madmax) to interface with both plotting backends: `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  If you only need MadMax at the commandline in a Docker container, checkout the [great image by delucca](https://github.com/madMAx43v3r/chia-plotter#running-in-a-docker-container) instead.
 
-When configuring the plotter, please note these important plotting settings, available from the Wallet page.
-* farmer_pk: YOUR_FARMER_PUBLIC_KEY (always required)
-* pool_pk: YOUR_POOL_PUBLIC_KEY (required if solo plotting)
-
-If you are using a pool, you must provide a `pool_contract_address`.  Details on the [[Pooling]] page.
-
 ## Plotman Config
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
 
