@@ -27,7 +27,7 @@ When ready, switch to the Settings | Plotting page, and note that the following 
 
 When plotting new portable plots, both **farmer_pk** and **pool_contract_address** must be set and **uncommented**.  
 
-If **pool_contract_address** is in the Settings | Plotting page, it will be auto-filled with **P2 singleton address (pool contract address for plotting)** from the Settings | Pools page.
+If **pool_contract_address** is in the Settings | Plotting page, it will be auto-filled with **P2 singleton address (pool contract address for plotting)** from the Settings | Pools page.  You must review and Save this replacement!
 
 Ensure **pool_pk** is **commented out** with a # symbol.
 
