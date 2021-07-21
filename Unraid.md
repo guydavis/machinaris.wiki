@@ -16,7 +16,7 @@ On the install screen, you must change the following paths to suit your system:
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-docker-settings.png)
 
-If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnenomic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
+If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnemonic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
 
 ## Multiple Plot Directories
 
