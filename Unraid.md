@@ -31,7 +31,7 @@ NOTE: By default, Machinaris is configured to run as a full-node with all servic
 
 # Post-Install Configuration
 
-Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Generic#post-install-configuration) steps.
+Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Docker#post-install-configuration) steps.
 
 ## Tips and Tricks
 
