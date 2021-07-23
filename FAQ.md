@@ -14,6 +14,15 @@
 
 Machinaris is a community-supported project with helpful users, willing to lend a hand, particularly on initial setup.  Check out our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
 
+### How can I stop or restart the WebUI?
+
+```
+docker exec -it machinaris bash
+kill $(pidof "gunicorn: master [web:app]")
+kill $(pidof "gunicorn: master [api:app]")
+... time passes ...
+/machinaris/scripts/start_machinaris.sh
+```
 
 ## Plotting
 
@@ -38,6 +47,13 @@ Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](ht
 Unfortunately, no.  A Docker container is a lot like a small virtual machine, so restarting the container is like rebooting the VM.  However, if you are plotting, first stop Plotman on the Plotting page.  This will prevent new plotting jobs from launching, but will allow existing jobs to complete. Then later, when your plotting jobs are done, you can restart the Machinaris container and/or update the Docker image without impacting plotting.
 
 ## Farming
+
+### How can I restart the Chia farmer services?
+
+```
+docker exec -it machinaris bash
+chia start farmer -r
+```
 
 ### Can I use two (or more) final destination directories to hold my plots?
 
