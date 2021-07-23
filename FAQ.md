@@ -20,7 +20,7 @@ Machinaris is a community-supported project with helpful users, willing to lend 
 docker exec -it machinaris bash
 kill $(pidof "gunicorn: master [web:app]")
 kill $(pidof "gunicorn: master [api:app]")
-... time passes ...
+... then later when you want the WebUI running again ...
 /machinaris/scripts/start_machinaris.sh
 ```
 
