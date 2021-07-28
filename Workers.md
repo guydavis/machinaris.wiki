@@ -8,11 +8,11 @@ NOTE: This is NOT intended for management of multiple instances at different geo
 
 # Launching
 
-First, you'll need a Machinaris controller/fullnode running.  Then you can launch workers in a mode from 'harvester', 'plotter', 'harvester+plotter'.  
+First, you'll need a Machinaris controller/fullnode running.  Then you can launch workers such as 'harvester', 'plotter', 'harvester+plotter'.  
 
 ## Controller
 
-As with standalone, one full-node instance of Machinaris should be running as controller for your network. Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
+As with standalone, one full-node instance of Machinaris should be running as controller for your network. Use the [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) to create a Docker Run or Docker Compose command for your system. 
 
 ## Plotter
 
