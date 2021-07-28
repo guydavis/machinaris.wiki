@@ -8,94 +8,29 @@ NOTE: This is NOT intended for management of multiple instances at different geo
 
 # Launching
 
-First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.  All of the `docker run` commands below, can be substituted for a properly configured [docker-compose.yml](https://github.com/guydavis/machinaris/blob/integration/docker-compose.yml).
+First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.  
 
 ## Controller
 
-As with standalone, one full-node instance of Machinaris should be running as controller for your network.  
-
-Example launch on Windows:
-```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on Linux:
-```
-docker run --name=machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v ~/.machinaris:/root/.chia:rw -v /path/to/plots:/plots:rw -v /path/to/temp:/plotting:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on MacOS:
-```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v ~/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-To run as only a farmer, not a full-node, add `-e mode=farmer` above.
+As with standalone, one full-node instance of Machinaris should be running as controller for your network. Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
 ## Plotter
 
-There may be multiple plotters running on the LAN.  Just add the hostname of the controller system above by adding: `-e controller_host=CONTROLLER_HOST` 
-
-Example launch on Windows:
-```
-docker run --name machinaris -e mode=plotter -d -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on Linux:
-```
-docker run --name='machinaris' -e mode=plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -v ~/.machinaris:/root/.chia:rw -v /path/to/plots:/plots:rw -v /path/to/temp:/plotting:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on MacOS:
-```
-docker run --name machinaris -e mode=plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris
-```
+There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  
 
 ## Harvester
 
-There may be multiple harvesters running on the LAN.  Just add the `-e controller_host=HOSTNAME` of the controller system above.  Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
+There may be multiple harvesters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
 * chia_ca.crt
 * chia_ca.key
 * private_ca.crt
 * private_ca.key
 
-Example launch on Windows:
-```
-docker run --name machinaris -e mode=harvester -d -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on Linux:
-```
-docker run -d --name='machinaris' -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -v ~/.machinaris:/root/.chia:rw -v /path/to/plots:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on MacOS:
-```
-docker run --name machinaris -e mode=harvester -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -v ~/.machinaris:/root/.chia:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris
-```
-
 Note, if also harvesting [Flax](https://github.com/guydavis/machinaris/wiki/Flax), be sure to copy the `ca` folder (example on Unraid is /mnt/user/appdata/machinaris/flax/mainnet/config/ssl/ca) over to to `~/.machinaris/flax/farmer_ca`.  This will import the Flax certificates as well.
 
 ## Harvester+Plotter
 
-It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch.  Some examples:
-
-Example launch on Windows:
-```
-docker run --name machinaris -e mode=harvester+plotter -d -t -h (hostname) -e controller_host=CONTROLLER_HOST --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v X:\MY_PLOTTING_DRIVE:/plotting:rw -v Y:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
-
-```
-
-Example launch on Linux:
-```
-docker run -d --name='machinaris' -e mode=harvester+plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/temp':'/plotting':'rw' -v '/path/to/plots':'/plots':'rw' ghcr.io/guydavis/machinaris
-```
-
-Example launch on MacOS:
-```
-docker run --name machinaris -e mode=harvester+plotter -d -t -h $(hostname -s) -e controller_host=CONTROLLER_HOST -p 8926:8926 -p 8927:8927 -e TZ=America/Edmonton -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v /Users/USER/.machinaris:/root/.chia:rw -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw  ghcr.io/guydavis/machinaris
-```
-
-Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
+It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
 
 # Monitoring
 
