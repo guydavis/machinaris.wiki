@@ -8,7 +8,7 @@ NOTE: This is NOT intended for management of multiple instances at different geo
 
 # Launching
 
-First, you'll need a Machinaris controller running (fullnode or farmer).  Then you can launch workers in a mode from 'harvester', 'farmer', 'plotter', 'harvester+plotter', and 'farmer+plotter'.  
+First, you'll need a Machinaris controller/fullnode running.  Then you can launch workers in a mode from 'harvester', 'plotter', 'harvester+plotter'.  
 
 ## Controller
 
@@ -17,6 +17,8 @@ As with standalone, one full-node instance of Machinaris should be running as co
 ## Plotter
 
 There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  
+
+![Plotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_plotter.png)
 
 ## Harvester
 
@@ -28,9 +30,13 @@ There may be multiple harvesters running on the LAN. Visit the Workers page of y
 
 Note, if also harvesting [Flax](https://github.com/guydavis/machinaris/wiki/Flax), be sure to copy the `ca` folder (example on Unraid is /mnt/user/appdata/machinaris/flax/mainnet/config/ssl/ca) over to to `~/.machinaris/flax/farmer_ca`.  This will import the Flax certificates as well.
 
+![Harvester](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester.png)
+
 ## Harvester+Plotter
 
 It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
+
+![HarvesterPlotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester_plotter.png)
 
 # Monitoring
 
