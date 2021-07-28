@@ -14,53 +14,7 @@ You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) in
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available. This launch commands will pull the most recent Docker image released.
-
-Example launch:
-```
-docker run --name='machinaris' -d -t -h $(hostname -s) \
-    -p 8926:8926 -p 8927:8927 -p 8444:8444 -p 8447:8447 -p 6888:6888 -p 6885:6885 \
-    -e TZ="America/Edmonton" \
-    -v '~/.machinaris':'/root/.chia':'rw' \
-    -v '/path/to/plots':'/plots':'rw' \
-    -v '/path/to/temp':'/plotting':'rw' \ 
-    ghcr.io/guydavis/machinaris
-```
-
-Change the following host paths and variables highlighted in bold, before running the command above:
-* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
-* **/path/to/temp**: Should be your fast temporary plotting space.
-* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-
-Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker stop machinaris` or similar.
-
-### Docker Compose
-
-Here's an example config for use with [Docker Compose](https://docs.docker.com/compose/), if you prefer that to `docker run`:
-```
-  machinaris:
-    container_name: machinaris
-    image: ghcr.io/guydavis/machinaris
-    restart: always
-    tty: true
-    hostname: HOSTNAME_OF_COMPUTER
-    ports:
-      - "8444:8444"
-      - "8926:8926"
-    volumes:
-      - "/home/USER/.machinaris:/root/.chia:rw"
-      - "/path/to/plotting:/plotting:rw"
-      - "/path/to/plots:/plots:rw"
-    environment:
-      - TZ=$TZ
-```
-
-As above, change the following host paths and variables highlighted in bold, before running the command above:
-* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
-* **/path/to/temp**: Should be your fast temporary plotting space.
-* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-* **HOSTNAME_OF_COMPUTER**: Change to the same hostname as the real computer running Docker.
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
 ## Other Modes
 
