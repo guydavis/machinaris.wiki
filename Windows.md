@@ -12,7 +12,7 @@ You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) in
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command your system. 
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
 ## Other Modes
 
