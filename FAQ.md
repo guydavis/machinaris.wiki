@@ -55,6 +55,10 @@ docker exec -it machinaris bash
 chia start farmer -r
 ```
 
+### Chiadog reports Harvester is Offline
+
+Unfortunately, sometimes the Chiadog log monitor incorrectly flags a Harvester (or local Harvester service) as being offline, even though the ~/.machinaris/mainnet/log/debug.log clearly shows that harvesting/farming is occurring.  If this recurs even after a restart of the Machinaris container, then try to remove the debug.log after stopping the container, then restart Machinaris.
+
 ### Can I use two (or more) final destination directories to hold my plots?
 
 Yes, Machinaris supports this for both farming and as a plotting destination. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
