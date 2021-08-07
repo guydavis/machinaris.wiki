@@ -5,7 +5,7 @@
 
 # Official Chia Pools
 
-Currently [under development](https://github.com/guydavis/machinaris/issues/131), but available in the [test release](https://github.com/guydavis/machinaris/wiki/Releases). Check out this [list of pools](https://chiapool.directory/) to compare.  
+Check out this [list of pools](https://chiapool.directory/) to compare.  
 
 ## Pre-requisites:
 
