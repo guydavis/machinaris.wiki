@@ -4,7 +4,7 @@ Installing Machinaris on NAS systems that support Docker is a good approach to u
 
 Coming soon! 
 
-<!-- Example image link to machinaris-truenas repo -->
+<!-- Example image link to machinaris-truenas repo.  Please add content here and images below. -->
 
 ![Screenshot1](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/img/machinaris_screenshot1.png)
 
