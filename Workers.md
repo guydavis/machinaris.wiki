@@ -16,25 +16,19 @@ As with standalone, one full-node instance of Machinaris should be running as co
 
 ## Plotter
 
-There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  
+There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  
 
 ![Plotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_plotter.png)
 
 ## Harvester
 
-There may be multiple harvesters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  Before running the container, create the `.machinaris` directory and place a export of [your farmer's CA](https://www.incredigeek.com/home/how-to-setup-a-chia-harvester-on-ubuntu/) in `.machinaris/farmer_ca` which should then contain:
-* chia_ca.crt
-* chia_ca.key
-* private_ca.crt
-* private_ca.key
-
-Note, if also harvesting [Flax](https://github.com/guydavis/machinaris/wiki/Flax), be sure to copy the `ca` folder (example on Unraid is /mnt/user/appdata/machinaris/flax/mainnet/config/ssl/ca) over to to `~/.machinaris/flax/farmer_ca`.  This will import the Flax certificates as well.
+There may be multiple harvesters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  
 
 ![Harvester](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester.png)
 
 ## Harvester+Plotter
 
-It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New button to generate a Docker Run or Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
+It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. Don't forget to copy your fullnode's `ca` certificates over as outlined above in the [harvester](#harvester) section.
 
 ![HarvesterPlotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester_plotter.png)
 
