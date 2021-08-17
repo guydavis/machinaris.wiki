@@ -10,6 +10,7 @@ Installation instructions are available for many platforms
 * [[MacOS]]
 * [[Linux]]
 * [[Unraid]]
+* [[TrueNAS]]
 * [[NAS]]
 * [[Docker]]
 
