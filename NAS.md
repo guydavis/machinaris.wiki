@@ -2,11 +2,7 @@ Installing Machinaris on NAS systems that support Docker is a good approach to u
 
 ## TrueNAS Scale
 
-Coming soon! 
-
-<!-- Example image link to machinaris-truenas repo.  Please add content here and images below. -->
-
-![Screenshot1](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/img/machinaris_screenshot1.png)
+Kris Moore has provided some [excellent documentation](https://github.com/guydavis/machinaris/wiki/TrueNAS) for deploying on TrueNAS.  Thanks!
 
 ## Qnap
 
