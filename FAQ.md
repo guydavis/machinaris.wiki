@@ -46,6 +46,25 @@ Yes, [Plotman](https://github.com/ericaltendorf/plotman) supports [archiving](ht
 
 Unfortunately, no.  A Docker container is a lot like a small virtual machine, so restarting the container is like rebooting the VM.  However, if you are plotting, first stop Plotman on the Plotting page.  This will prevent new plotting jobs from launching, but will allow existing jobs to complete. Then later, when your plotting jobs are done, you can restart the Machinaris container and/or update the Docker image without impacting plotting.
 
+### How to start the next Madmax plotting job while last is still copying to destination?
+
+Try the following in your plotman config, allows 2 concurrent jobs, but won't start a second until the very end stage (copying) of the first job:
+
+```
+        tmpdir_stagger_phase_major: 5
+        tmpdir_stagger_phase_minor: 0
+        # Optional: default is 1
+        tmpdir_stagger_phase_limit: 1
+
+        # Don't run more than this many jobs at a time on a single temp dir.
+        # Increase for staggered plotting by chia, leave at 1 for madmax sequential plotting
+        tmpdir_max_jobs: 2
+
+        # Don't run more than this many jobs at a time in total.
+        # Increase for staggered plotting by chia, leave at 1 for madmax sequential plotting
+        global_max_jobs: 2
+```
+
 ## Farming
 
 ### How can I restart the Chia farmer services?
