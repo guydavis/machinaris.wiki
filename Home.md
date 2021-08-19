@@ -7,8 +7,8 @@ Welcome to the Machinaris wiki!  Building upon the [official Chia™ binaries](h
 Installation instructions are available for many platforms
 
 * [[Windows]]
-* [[MacOS]]
-* [[Linux]]
+* [[MacOS]] - both Intel and Apple Silicon supported.
+* [[Linux]] - including Ubuntu and others
 * [[RaspberryPiOS]]
 * [[Unraid]]
 * [[TrueNAS]]
