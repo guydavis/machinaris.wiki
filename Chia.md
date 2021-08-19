@@ -2,6 +2,11 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 ## Farming
 
+### Validation
+
+To ensure you are farming successfully, see the Challenges being updated on the Summary page, multiple times a minute.  As well, if pooling, you should see Partial Proofs being sent to your pool as proof of space.
+
+### Config
 Visit the Settings | Farming page to view and edit the Chia configuration file via the Machinaris WebUI as shown here:
 
 There are many settings in this file.  Here are some of the more important ones:
