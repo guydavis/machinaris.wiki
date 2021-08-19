@@ -11,18 +11,23 @@ Installation instructions are available for many platforms
 * [[Linux]]
 * [[Unraid]]
 * [[TrueNAS]]
-* [[NAS]]
-* [[Docker]]
+* [[NAS]] including QNap and Synology
+* [[Docker]] via `run` and `compose`
 
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 # Basic Configuration
 
 * [[Keys]] - How create or import your Chia™ keys into Machinaris on container startup.
-* [[Docker]] - How to run Machinaris in different modes: fullnode, farmer, harvester, and plotter.
+* [[Pooling]] - How to create a "PlotNFT" and join a Chia pool, obtaining the keys necessary for plotting.
+* [Plotting](https://github.com/guydavis/machinaris/wiki/Plotman) - Configuring plotting using either the [Chia](https://github.com/guydavis/machinaris/wiki/Chia#plotting) plotter or the [Madmax](https://github.com/guydavis/machinaris/wiki/MadMax) plotter.
+* [Farming](https://github.com/guydavis/machinaris/wiki/Chia#farming) - Farming your plots, validating with both Challenges and Partial Proofs.
+* [Monitoring](https://github.com/guydavis/machinaris/wiki/ChiaDog) - Tracking your farm's daily progress. Receiving alerts and notifications of events.
 
 # Advanced Configuration
 
-Here are some useful guides for advanced usage and configuration:
+* [[Workers]]: Managing the farming and plotting on multiple Machinaris systems, all from a single WebUI.
+* [[Flax]]: Double-farming the same plots on the Flax blockchain too.
 * [[Nginx]]: Proxying and authenticating access to Machinaris behind a [Nginx web server](https://www.nginx.com/), such as [SWAG](https://blog.linuxserver.io/2020/08/21/introducing-swag/).
 * [[Grafana]]: Building beautiful dashboards to get insightful reports on your system's status.
+* [[Hardware]]: Tips on hardware configuration for Machinaris specifically and Chia in general.
