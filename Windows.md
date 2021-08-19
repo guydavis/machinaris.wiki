@@ -35,3 +35,13 @@ For your full-node, you should port-forward your router back to your Docker cont
 Here's an example port-forward config from my Unifi-router:
 
 ![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unifi_port_forward.png)
+
+# Known Issues
+
+## Slower Disk Performance
+
+Docker on Windows offers much slower disk i/o than a Linux system.  Not a big deal for a harvester, but can be a problem for plotting.
+
+## Network Share Access
+
+Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So if you are running Machinaris on Windows and using volumes on a remote NAS, then the plots won't be visible, so can't be farmed.  A potential workaround is to use a named volume as [this Synology NAS user did](https://www.reddit.com/r/sonarr/comments/nk8nij/windows_docker_wsl2_unable_to_mount_network_drive/gzc5xhd?utm_source=share&utm_medium=web2x&context=3).
