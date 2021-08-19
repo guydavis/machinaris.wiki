@@ -9,6 +9,7 @@ Installation instructions are available for many platforms
 * [[Windows]]
 * [[MacOS]]
 * [[Linux]]
+* [[RaspberryPiOS]]
 * [[Unraid]]
 * [[TrueNAS]]
 * [[NAS]] including QNap and Synology
