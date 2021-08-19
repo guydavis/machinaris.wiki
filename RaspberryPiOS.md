@@ -2,9 +2,9 @@
 
 # Install
 
-Machinaris runs well inside Docker on Raspberry PiOS 64-bit systems when used as a [Harvester](https://github.com/guydavis/machinaris/wiki/Workers).  
+Machinaris runs well inside Docker on Raspberry PiOS 64-bit systems when used as a [Harvester](https://github.com/guydavis/machinaris/wiki/Workers), connected to another system running as the Machinaris fullnode/controller.  
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
-Machinaris also supports monitoring and controlling  on your local-area-network.
+Using the "New Worker" Launch Wizard, available on the Workers page of your Machinaris WebUI, it's easy to launch Machinaris in Harvester mode on your Pi device, to farm your plots.
 
