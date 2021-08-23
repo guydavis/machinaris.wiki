@@ -4,6 +4,7 @@ Thank you for taking the time to contribute!
 
 * [Suggesting a feature](#suggesting-a-feature)
 * [Filing a bug report](#filing-a-bug-report)
+* [Setting up a development environment](#setting-up-a-development-environment)
 * [Submitting a pull request](#submitting-a-pull-request)
 
 ## Suggesting a feature
@@ -28,6 +29,11 @@ If all else fails then please raise an Issue to let us know. Be as detailed as p
  - Docker version number (output of `docker info`)
  - Machinaris branch: main/test/develop (you're probably on main)
  - Machinaris version number (see bottom of every Machinaris page)
+
+## Setting up a Development Environment
+
+This is my approach to using Visual Studio Code to develop Machinaris in-container, using a volume to mount editable code.  There are other ways to do this, but it works for me!
+
 
 ## Submitting a pull request
 
