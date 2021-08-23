@@ -1,5 +1,3 @@
-## Help us to help you!
-
 Thank you for taking the time to contribute!
 
 * [Suggesting a feature](#suggesting-a-feature)
@@ -38,15 +36,20 @@ This is my approach to using Visual Studio Code to develop Machinaris in-contain
 1. Then [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) the Machinaris repository using your own Github account.
 1. Git [clone your fork](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository#about-cloning-a-repository) to your development system. It can be the system running Machinaris in step #1 or it can be a laptop with file access to that system (network share for example).
 1. In that repo, switch to the ["integration" branch](https://github.com/guydavis/machinaris/wiki/Releases#code-branches) to base your changes upon.  You can change the [branch](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches#about-branches), using [Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol), after opening the folder.
-1. Restart Machinaris, but this time add a volume mount named `/code` like this:  `-v /path/to/checkout:/code`.  This will ensure the checked out code of the integration branch is now available inside the Machinaris container at `/code`.
+1. Restart Machinaris, but this time add a volume mount named `/code/machinaris` like this:  `-v /path/to/checkout:/code/machinaris`.  This will ensure the checked out code of the integration branch is now available inside the Machinaris container at `/code/machinaris`.
+1. Run the following to stop Machinaris running against the original bundled code: `/machinaris/scripts/stop_machinaris.sh`
+1. In a shell, enter the container with `docker exec -it machinaris bash`, then cd '/machinaris', and `./scripts/dev/start-web.sh` -> This will start the Machinaris WebUI running in the foreground against your code in '/code/machinaris' path.
+1. In another shell, enter the container with `docker exec -it machinaris bash`, then cd '/machinaris', and `./scripts/dev/start-api.sh` -> This will start the Machinaris API server running in the foreground against your code in '/code/machinaris' path.
 
+You can now make changes to the code you checked out.  A simple Control-C in either shell, up-arrow, then run either `start-xxx.sh` will reload your changes.  Then just refresh your browser pointed to http://localhost:8926 to see the changes.
 
+Once you have some changes you would like to propose as a pull request, please follow the [Github giude](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) and see below.
 
 ## Submitting a pull request
 
 If you've decided to fix a bug, even something as small as a single-letter typo then great! Anything that improves the code/documentation for all future users is warmly welcomed.
 
-If you decide to work on a  requested feature it's best to let us (and everyone else) know what you're working on to avoid any duplication of effort. You can do this by replying to the original Issue for the request.
+If you decide to work on a requested feature it's best to let us (and everyone else) know what you're working on to avoid any duplication of effort. You can do this by replying to the original Issue for the request.
 
 If you want to contribute an example; go for it! We might not always be able to accept your code, but there's a lot to be learned from trying anyway and if you're new to GitHub we're willing to guide you on that journey.
 
