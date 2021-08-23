@@ -30,9 +30,16 @@ If all else fails then please raise an Issue to let us know. Be as detailed as p
  - Machinaris branch: main/test/develop (you're probably on main)
  - Machinaris version number (see bottom of every Machinaris page)
 
-## Setting up a Development Environment
+## Setting up a development environment
 
 This is my approach to using Visual Studio Code to develop Machinaris in-container, using a volume to mount editable code.  There are other ways to do this, but it works for me!
+
+1. Install Machinaris on a Windows, Linux, MacOS, Unraid, etc system.
+1. Then [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) the Machinaris repository using your own Github account.
+1. Git [clone your fork](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository#about-cloning-a-repository) to your development system. It can be the system running Machinaris in step #1 or it can be a laptop with file access to that system (network share for example).
+1. In that repo, switch to the ["integration" branch](https://github.com/guydavis/machinaris/wiki/Releases#code-branches) to base your changes upon.  You can change the [branch](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches#about-branches), using [Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol), after opening the folder.
+1. Restart Machinaris, but this time add a volume mount named `/code` like this:  `-v /path/to/checkout:/code`.  This will ensure the checked out code of the integration branch is now available inside the Machinaris container at `/code`.
+
 
 
 ## Submitting a pull request
