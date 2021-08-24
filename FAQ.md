@@ -111,6 +111,10 @@ However, if the problem persists, then you are NOT farming and you are not eligi
 
 Some users, particularly those with lots of plots, have reported that the main Machinaris status (and `chia farm summary` behind the scenes) report zero plots on initial start up, even when plots exist in the `/plots` directory.  This generally resolves itself as Chia catches up on syncing/startup so just wait a while and check later.  One user reported 30 minutes for them once.
 
+### Farming Summary and File Listing Report Different Plot Counts
+
+This is a serious issue where Machinaris listed all configured Plot folders and found X plot files.  However, the Chia farming service (`chia farm summary`) is reporting Y plots on same system, where Y may be zero.  This mismatch may indicate a problem with the harvesting service running on the remote Harvester and warrants investigation into the ~/.machinaris/mainnet/log/debug.log file to ensure harvesting started successfully.
+
 ## Security
 
 ### Why doesn't Machinaris offer an authentication mechanism to allow logins?
