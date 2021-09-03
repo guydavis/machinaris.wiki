@@ -10,10 +10,7 @@ Installation instructions are available for many platforms
 * [[MacOS]] - both Intel and Apple Silicon supported.
 * [[Linux]] - including Ubuntu and others
 * [[RaspberryPiOS]]
-* [[Unraid]]
-* [[TrueNAS]]
-* [[Synology]]
-* [[QNap]]
+* [[Unraid]], [[TrueNAS]], [[Synology]], and [[QNap]]
 * and other [[Docker]] via `run` and `compose`
 
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
