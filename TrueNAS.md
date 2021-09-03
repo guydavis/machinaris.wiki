@@ -13,7 +13,7 @@ Before deploying the Machinaris application, you will need to provision at least
 
 ![Storage Configuration](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/scale-storage1.png)
 
-
+Note, if you wish to plot using your TrueNAS system, add a third volume (ideally fast SSD or RAMDISK) which maps to `/plotting` in the container.
 
 ### Deploying Machinaris
 
@@ -40,7 +40,7 @@ In the Storage section, you will want to click the button to enable a Custom Hos
 
 ![Install Wizard 4](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/scale-install5.png)
 
-If you want to set any custom environment variables that persist inside your container, you can do so here. The Machinaris [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) can be used to help you decide if you need any additional environment variables set here. Otherwise you can leave this empty and click `Next` to continue.
+If you want to set any custom environment variables that persist inside your container, you can do so here. The Machinaris [Launch Wizard](https://www.machinaris.app/) can be used to help you decide if you need any additional environment variables set here. Otherwise you can leave this empty and click `Next` to continue.
 
 ![Install Wizard 5](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/scale-install6.png)
 
@@ -53,7 +53,7 @@ You will be taken back to the applications page, where you should now see the `m
 
 ![Deploying 1](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/machinaris-deploying1.png)
 
-With the application now fully deployed, you can click the `Portal` button to bring up the Machinaris WebUI and begin setting up your Chia services. Good luck and Happy Farming!
+With the application now fully deployed, you can click the `Portal` button to bring up the Machinaris WebUI and begin setting up your Chia services. Good luck and Happy Farming/Plotting!
 
 ![Deploying 2](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/machinaris-deploying2.png)
 
