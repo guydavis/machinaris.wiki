@@ -12,8 +12,9 @@ Installation instructions are available for many platforms
 * [[RaspberryPiOS]]
 * [[Unraid]]
 * [[TrueNAS]]
-* [[NAS]] including QNap and Synology
-* [[Docker]] via `run` and `compose`
+* [[Synology]]
+* [[QNap]]
+* and other [[Docker]] via `run` and `compose`
 
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
