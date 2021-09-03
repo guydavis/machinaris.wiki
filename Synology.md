@@ -39,3 +39,5 @@ Then run the container and view the terminal output:
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_172632.png)
 
 You can also click the 'Create' button to create a terminal and enter `bash` to get an in-container shell if needed.
+
+Browse to http://IP_OF_SYNOLOGY:8926 to view the Machinaris fullnode/controller WebUI.
