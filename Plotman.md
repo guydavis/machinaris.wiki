@@ -112,7 +112,7 @@ archiving:
  ...
 ```
 
-4. Finally, on launching the Machinaris container, enter the in-container shell and start the plotman archiving loop.  Note, this manual step is only required until Issue #88 is fixed.
+4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
 ```
 docker exec -it machinaris bash
