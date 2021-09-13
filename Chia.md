@@ -18,7 +18,7 @@ There are many settings in this file.  Here are some of the more important ones:
 
 By default, Machinaris will use the official Chia™ binaries for plotting.  The official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  
 
-Here's an example Settings | Plotting page (plotman.yaml):
+### Config
 
 ```
 # Learn more about Plotman at https://github.com/ericaltendorf/plotman
@@ -139,6 +139,10 @@ plotting:
                 n_threads: 4          # Default is 4, crank up if you have many cores
                 n_buckets: 256        # Default is 256
 
+        bladebit:
+                # BladeBit plotter: https://github.com/harold-b/bladebit
+                threads: 2            # Threads per job
+                no_numa: false        # Whether to disable NUMA memory support or not
 ```
 
 ## Analyze
