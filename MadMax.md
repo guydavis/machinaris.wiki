@@ -1,6 +1,6 @@
 The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) is a pipelined multi-threaded implementation that is very fast at sequential plot creation.  The goal with Madmax is to use as much of your CPU and disk resources as possible to create a single plot quickly, then move on to the next.  This is the opposite of the [stock Chia plotter](https://github.com/guydavis/machinaris/wiki/Chia#plotting), which really requires many parallel plotting jobs to be efficient.
 
-Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman/tree/guydavis_madmax) to interface with both plotting backends: `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  If you only need MadMax at the commandline in a Docker container, checkout the [great image by delucca](https://github.com/madMAx43v3r/chia-plotter#running-in-a-docker-container) instead.
+Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with both plotting backends: `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  If you only need MadMax at the commandline in a Docker container, checkout the [great image by delucca](https://github.com/madMAx43v3r/chia-plotter#running-in-a-docker-container) instead.
 
 ## Config
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
