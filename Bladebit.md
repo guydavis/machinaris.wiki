@@ -1,4 +1,6 @@
-The [Bladebit plotter](https://github.com/harold-b/bladebit) is a fast RAM-only, k32-only, Chia plotter that is very fast at sequential plot creation.  The goal with Bladebit is to use as much of your CPU and RAM as possible to create a single plot quickly, then move on to the next.  This is the opposite of the [stock Chia plotter](https://github.com/guydavis/machinaris/wiki/Chia#plotting), which really requires many parallel plotting jobs to be efficient.
+The [Bladebit plotter](https://github.com/harold-b/bladebit) is a fast RAM-only, k32-only, Chia plotter that is very fast at sequential plot creation. 416 GiB of RAM are required to run it, plus a few more megabytes for stack space and small allocations.
+
+The goal with Bladebit is to use as much of your CPU and RAM as possible to create a single plot quickly, then move on to the next.  This is the opposite of the [stock Chia plotter](https://github.com/guydavis/machinaris/wiki/Chia#plotting), which really requires many parallel plotting jobs to be efficient.
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
 
