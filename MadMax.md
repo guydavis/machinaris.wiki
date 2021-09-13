@@ -2,7 +2,7 @@ The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) is a pipelined
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman/tree/guydavis_madmax) to interface with both plotting backends: `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  If you only need MadMax at the commandline in a Docker container, checkout the [great image by delucca](https://github.com/madMAx43v3r/chia-plotter#running-in-a-docker-container) instead.
 
-## Plotman Config
+## Config
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
 
 ```
@@ -125,6 +125,11 @@ plotting:
                 n_buckets: 256        # Default is 256
                 n_buckets3: 256       # Default is 256
                 n_rmulti2: 1          # Default is 1 
+
+        bladebit:
+                # BladeBit plotter: https://github.com/harold-b/bladebit
+                threads: 2            # Threads per job
+                no_numa: false        # Whether to disable NUMA memory support or not
 ```
 
 WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter.  Your computer will explode!
