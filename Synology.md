@@ -16,7 +16,7 @@ Next, to farm your plots, add a volume mount for each folder (or a common parent
 
 You **must** also have a read/write application data volume, ideally on an SSD, which maps to `/root/.chia` in the container. Failure to configure this means each restart of the Machinaris container will be a fresh install, resulting in a full blockchain sync taking days.
 
-If you are only going to farm your plots, then make those mounts read-only.  If you are going to plot to those paths, then make then read/write for Machinaris.
+If you are only going to farm your plots, then make those mounts read-only.  If you are also going to plot to those paths, then make then read/write for Machinaris.
 
 Leave network type as Bridge:
 
