@@ -38,7 +38,7 @@ When running, browsing to Machinaris on your Controller instance will show statu
 
 ![Status](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_view.png)
 
-The communication between controller and worker is bi-directional via REST API on port 8927.  Please ensure you have opened the required ports (8926 & 8927) in the firewalls on each computer running Machinaris.  In example above, the worker (gimli) is sending its status to the controller (aragorn), but due to firewall on the worker, the controller shows it as `Unreachable`.
+The communication between controller and worker is bi-directional via REST API on port 8927.  Please ensure you have opened the required ports (8926 & 8927) in the firewalls on each computer running Machinaris.  In example above, the worker (gimli) is sending its status to the controller (aragorn), but due to firewall on the worker, the controller shows it as `Connection Refused`.
 
 ## Control
 
