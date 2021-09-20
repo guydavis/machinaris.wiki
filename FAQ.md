@@ -128,3 +128,9 @@ That's a good question. Nice to meet you! My name is [Guy Davis](https://guydavi
 This led me to create [Machinaris project](https://github.com/guydavis/machinaris), whose code-base is completely [open-source](https://github.com/guydavis/machinaris/blob/main/LICENSE) and which is built via fully-reviewable [Github Actions](https://github.com/guydavis/machinaris/actions).  I take [private key security](https://github.com/guydavis/machinaris/wiki/Keys) seriously and am [actively looking to improve](https://github.com/guydavis/machinaris/issues/53) security with each release.
 
 If you have any concerns, please feel to raise them in our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
+
+## Donations
+
+### How can I donate?
+
+While your thanks are appreciated, I just enjoy programming in my spare time.  No need to donate.  Feel free to drop into the [Discord](https://discord.gg/mX4AtMTt87) server to help other new users with the knowledge you've gained about Chia.
