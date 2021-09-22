@@ -21,15 +21,17 @@ Initially, you are self-pooling.  To join a pool and create portable plots, sele
 
 Depending on how quickly the transaction to join the pool propagates on the blockchain, you may need to refresh the page every few minutes, until you see a successful PlotNFT created, joined to your selected pool.
 
-When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.
+When ready, switch to the Settings | Plotting page, and note that the following public keys should have been auto-populated into the plotman.yaml.  Auto-population works if you have only created one PlotNFT.  You only need one PlotNFT.
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_pool_settings.png)
 
 When plotting new portable plots, both **farmer_pk** and **pool_contract_address** must be set and **uncommented**.  
 
-If **pool_contract_address** is in the Settings | Plotting page, it will be auto-filled with **P2 singleton address (pool contract address for plotting)** from the Settings | Pools page.  You must review and Save this replacement!
+If you created more than one PlotNFT (not required), then Machinaris cannot automatically populate the unique values into the Settings | Plotting page. To manually select your plotting settings, copy the **Farmer public key** value from Keys page.  This is the `farmer_pk` value in your plotting settings.
 
-Ensure **pool_pk** is **commented out** with a # symbol.
+On the Settings | Pools page, select the PlotNFT you want to use, then copy its **P2 singleton address** from the Settings | Pools page and paste it into the `pool_contract_address` key in your Plotting settings.  **You must then review and Save this replacement to your Plotting settings!**
+
+Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to March 2019.
 
 To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
