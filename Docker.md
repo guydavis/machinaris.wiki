@@ -14,58 +14,7 @@ You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) in
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available. These launch commands will pull the most recent Docker image released.
-
-Example launch on Windows:
-```
-docker run --name machinaris -d -t -h (hostname) --dns (Get-DnsClientServerAddress -AddressFamily IPv4 | Select-Object -ExpandProperty ServerAddresses) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v C:\Users\MY_USERNAME\.machinaris:/root/.chia:rw -v T:\MY_PLOTTING_DRIVE:/plotting:rw -v P:\MY_PLOTS_DRIVE:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Example launch on Linux:
-```
-docker run --name='machinaris' -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ="America/Edmonton" -v '/home/USER/.machinaris':'/root/.chia':'rw' -v '/path/to/plots':'/plots':'rw' -v '/path/to/temp':'/plotting':'rw' ghcr.io/guydavis/machinaris
-```
-
-Example launch on MacOS:
-```
-docker run --name machinaris -d -t -h $(hostname -s) -p 8444:8444 -p 8926:8926 -e TZ=America/Edmonton -v "~/.machinaris:/root/.chia:rw" -v /Volumes/MyVolume1/plotting:/plotting:rw -v /Volumes/MyVolume2/plots:/plots:rw ghcr.io/guydavis/machinaris
-```
-
-Change the following host paths and variables highlighted in bold, before running the command above:
-* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
-* **/path/to/temp**: Should be your fast temporary plotting space.
-* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-
-Browse to http://localhost:8926 to view the WebUI.  To stop Machinaris container, you can run `docker stop machinaris` or similar.
-
-### Docker Compose
-
-Here's an example config for use with [Docker Compose](https://docs.docker.com/compose/), if you prefer that to `docker run`:
-```
-  machinaris:
-    container_name: machinaris
-    image: ghcr.io/guydavis/machinaris
-    restart: always
-    tty: true
-    hostname: HOSTNAME_OF_COMPUTER
-    ports:
-      - "8444:8444"
-      - "8926:8926"
-    volumes:
-      - "/home/USER/.machinaris:/root/.chia:rw"
-      - "/path/to/plotting:/plotting:rw"
-      - "/path/to/plots:/plots:rw"
-    environment:
-      - TZ=$TZ
-```
-
-As above, change the following host paths and variables highlighted in bold, before running the command above:
-* /home/**USER**/.machinaris: Will hold the application data, config, and logs for Chia, Plotman, and Machinaris.
-* **/path/to/plots**: Will hold the finished plot files after plotting and when farming.
-* **/path/to/temp**: Should be your fast temporary plotting space.
-* **America/Edmonton**: Change to your [local timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-* **HOSTNAME_OF_COMPUTER**: Change to the same hostname as the real computer running Docker.
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
 ## Other Modes
 
@@ -88,3 +37,14 @@ For your full-node, you should port-forward your router back to your Docker cont
 Here's an example port-forward config from my Unifi-router:
 
 ![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unifi_port_forward.png)
+
+# Upgrade
+
+First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
+```
+docker stop machinaris
+docker rm machinaris
+docker rmi ghcr.io/guydavis/machinaris
+docker run ...
+```
+This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
