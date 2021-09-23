@@ -8,7 +8,7 @@ The following guide covers a standalone install on a single machine. Once launch
 
 Machinaris also supports monitoring and controlling [multiple workers](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
 
-### Pre-requisites
+## Pre-requisites
 
 You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) installed.
 
