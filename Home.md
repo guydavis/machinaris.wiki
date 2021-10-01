@@ -19,11 +19,11 @@ Installation instructions are available for many platforms
 
 # Basic Configuration
 
-* [[Keys]] - How create or import your Chia™ keys into Machinaris on container startup.
-* [[Pooling]] - How to create a "PlotNFT" and join a Chia pool, obtaining the keys necessary for plotting.
-* [Plotting](https://github.com/guydavis/machinaris/wiki/Plotman) - Configuring plotting using either the [Chia](https://github.com/guydavis/machinaris/wiki/Chia#plotting), [Madmax](https://github.com/guydavis/machinaris/wiki/MadMax) or [Bladebit](https://github.com/guydavis/machinaris/wiki/Bladebit) plotter.
-* [Farming](https://github.com/guydavis/machinaris/wiki/Chia#farming) - Farming your plots, validating with both Challenges and Partial Proofs.
-* [Monitoring](https://github.com/guydavis/machinaris/wiki/ChiaDog) - Tracking your farm's daily progress. Receiving alerts and notifications of events.
+1. [[Keys]] - How create or import your Chia™ keys into Machinaris on container startup.
+1. [[Pooling]] - How to create a "PlotNFT" and join a Chia pool, obtaining the keys necessary for plotting.
+1. [Plotting](https://github.com/guydavis/machinaris/wiki/Plotman) - Configuring plotting using either the [Chia](https://github.com/guydavis/machinaris/wiki/Chia#plotting), [Madmax](https://github.com/guydavis/machinaris/wiki/MadMax) or [Bladebit](https://github.com/guydavis/machinaris/wiki/Bladebit) plotter.
+1. [Farming](https://github.com/guydavis/machinaris/wiki/Chia#farming) - Farming your plots, validating with both Challenges and Partial Proofs.
+1. [Monitoring](https://github.com/guydavis/machinaris/wiki/ChiaDog) - Tracking your farm's daily progress. Receiving alerts and notifications of events.
 
 # Advanced Configuration
 
