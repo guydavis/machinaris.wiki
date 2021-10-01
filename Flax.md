@@ -14,11 +14,7 @@ Blockchain challenges from both networks are shown as well.
 
 ## Farming Page
 
-Plots are farmed to both blockchains, with 'Expected Time to Win' displayed for both Chia and Flax.  
-
-![Farming](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_farming.png)
-
-It's also possible to view the debug.log from both farmers.
+Plots are farmed to both the original Chia blockchain and the Flax blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.
 
 ## Alerts Page
 
@@ -35,4 +31,4 @@ In earlier versions of Machinaris (before v0.6.0), the Flax blockchain was farme
 2. Copy the contents of `~/.machinaris` over to `~/.machinaris-flax`.
 3. Remove `flax` and `flaxdog` folders from ~/.machinaris folder (now only farms Chia)
 4. Remove the copied `mainnet` folder from new `~/.machinaris-flax` folder (now only farms Flax)
-5. Windows/Linux/etc users should use the [Machinaris Launch wizard](http://www.machinaris.app) to create a docker-compose.yml that launches one container to farm Chia and one container to farm Flax.
+5. Windows/Linux/etc users should use the [Machinaris Launch wizard](http://www.machinaris.app) to create a docker-compose.yml that launches one container to farm Chia and one container to farm Flax.  Unraid users should install the "Machinaris Flax" application add-on available by searching the Community Applications tab.
