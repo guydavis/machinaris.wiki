@@ -6,7 +6,7 @@ The [NChain Network](https://gitee.com/ext9/ext9-blockchain) is a forked clone o
 
 When NChain farming is enabled, the Summary will include a display of NChain Total Farmed, NChain Netspace Size, and NChain Estimated Time to Win.
 
-![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flax_summary.png)
+![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/nchain_summary.png)
 
 Blockchain challenges from both networks are shown as well.
 
