@@ -36,6 +36,8 @@ Start up Machinaris container and look very closely at:
 * ~/.machinaris/mainnet/log/init.log
 * ~/.machinaris/mainnet/log/debug.log
 
+Also verify farming is starting with `chia farm summary` and wallet is running with `chia wallet show`.
+
 ## Plotting
 
 ### Can I use two (or more) temporary plotting directories?
