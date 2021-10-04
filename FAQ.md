@@ -23,6 +23,18 @@ kill $(pidof "gunicorn: master [api:app]")
 ... then later when you want the WebUI running again ...
 /machinaris/scripts/start_machinaris.sh
 ```
+### Can I copy over Chia blockchain and wallet databases from other installs?
+
+Yes, you can try that to avoid initial blockchain sync time.  Users report about a 50% success rate though, so be sure to save your fresh copies from Machinaris.  First stop the Machinaris container, then from the ~/.machinaris/ path (or similar) on your Host OS disk:
+```
+mv mainnet/db mainnet/db.fresh
+cp -r /PATH/TO/OLD/db mainnet/db
+mv mainnet/wallet/db mainnet/wallet/db.fresh
+cp -r /PATH/TO/OLD/wallet/db mainnet/wallet/db
+```
+Start up Machinaris container and look very closely at:
+* ~/.machinaris/mainnet/log/init.log
+* ~/.machinaris/mainnet/log/debug.log
 
 ## Plotting
 
