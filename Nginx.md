@@ -1,6 +1,6 @@
 Machinaris supports proxying via Nginx and other web servers.  I use [SWAG](https://docs.linuxserver.io/general/swag) (Nginx + Let's Encrypt) on Unraid.  
 
-NOTE: Machinaris [does not provide its own authentication](https://github.com/guydavis/machinaris/wiki/FAQ#why-doesnt-machinaris-offer-an-authentication-mechanism-to-allow-logins) so you must wrap it with .htaccess, Authelia, LDAP, etc to ensure it is not exposed incorrectly.
+NOTE: Machinaris [does not provide its own authentication](https://github.com/guydavis/machinaris/wiki/FAQ#why-doesnt-machinaris-offer-an-authentication-mechanism-to-allow-logins) so you must wrap it with .htaccess, Authelia, LDAP, etc to ensure it is not exposed incorrectly to the public Internet without authentication and SSL.
 
 ## Proxy Root Path
 
