@@ -82,3 +82,13 @@ cat /boot/config/bash_extra.cfg >> /root/.bash_profile
 ```  
   
 this will make an alias when you are booting up and if you need `docker-compose` it will download it...
+
+## How do I update from v0.5.x to v0.6.0+ with Fork support?
+
+Prior to version 0.6.0, Machinaris was a single Docker image which allowed one to farm on the Chia and Flax blockchains.  This was fine, but there are [many more forks of Chia](https://xchforks.com/) out there, including NChain, HDDCoin, and Chives.  In version 0.6.0 Machinaris was enhanced to be more extensible for farming additional forks.  This was done by creating a single Docker image per fork: one for Chia, one for Flax, one for NChain, and so on.
+
+Now the main Machinaris docker image (hosting the Chia blockchain) still acts as the sole controller for your entire farm, providing a single WebUI to both monitor and manage.  The new Docker images for the forks can be run on the same Host machine, but they act as fullnodes for their blockchains, and as workers connecting to the single Machinaris controller: 
+
+
+![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/fork_fullnodes.png)
+
