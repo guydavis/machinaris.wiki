@@ -89,6 +89,8 @@ Prior to version 0.6.0, Machinaris was a single Docker image which allowed one t
 
 Now the main Machinaris docker image (hosting the Chia blockchain) still acts as the sole controller for your entire farm, providing a single WebUI to both monitor and manage.  The new Docker images for the forks can be run on the same Host machine, but they act as fullnodes for their blockchains, and as workers connecting to the single Machinaris controller: 
 
-
 ![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/fork_fullnodes.png)
 
+See the 'Apps' tab of your Unraid server, and search Community Applications for 'machinaris':
+
+![Templates](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_templates.png)
