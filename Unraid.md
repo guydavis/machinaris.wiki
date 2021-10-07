@@ -94,3 +94,19 @@ Now the main Machinaris docker image (hosting the Chia blockchain) still acts as
 See the 'Apps' tab of your Unraid server, and search Community Applications for 'machinaris':
 
 ![Templates](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_templates.png)
+
+So, if you are upgrading, please update your Machinaris main container first.  Please ensure you change the following:
+
+*Networking Mode*: bridge
+*Extra Parameters*: `-h $HOSTNAME`  
+
+*Ports*:
+All are mapped to same port # in container and on host.
+* web: 8926
+* api: 8827
+* chia_protocol: 8444
+* farmer_port: 8447
+
+*Variables*:
+* worker_address: IP_ADDRESS_OF_UNRAID_HOST
+* blockchains: chia (remove ",flax" if present)
