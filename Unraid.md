@@ -111,14 +111,24 @@ All are mapped to same port # in container and on host.
 * worker_address: IP_ADDRESS_OF_UNRAID_HOST
 * blockchains: chia (remove ",flax" if present)
 
-Then once you have updated your existing Machinaris, install the forks you wish to run via the Unraid Community Apps (as shown above).  Simply follow the directions, ensuring you:
+Then once you have updated your existing Machinaris, install the forks you wish to run via the Unraid Community Apps (as shown above). 
+
+Simply follow the directions, ensuring you:
 * Set the host path to first directory containing plots using '/plots' Path. Add more Paths for additional host directories. 
 * Also be sure to set the LAN IP address of your Unraid server in the controller_host and worker_address variables. 
-* After first-launch of the fork container, _copy_ your mnemonic pass-phrase (found in your main Machinaris 
-  install at /mnt/user/appdata/machinaris/mnemonic.txt) over to this /mnt/user/appdata/machinaris-FORK/mnemonic.txt file in place 
+* After first-launch of the fork container, copy your mnemonic pass-phrase (found in your main Machinaris 
+  install at /mnt/user/appdata/machinaris/mnemonic.txt) over to /mnt/user/appdata/machinaris-FORK/mnemonic.txt in place 
   and restart the container.
 * Finally, don't forget to port-forward the fork's farmer_port at your router.
+
+For Flax, as a shortcut, copy your entire Machinaris v0.5.x folder over then remove the Chia mainnet from it:
+```
+cp -r /mnt/user/appdata/machinaris /mnt/user/appdata/machinaris-flax
+rm -rf /mnt/user/appdata/machinaris-flax/mainnet
+```
 
 When done, you should see separate containers in Unraid as shown:
 
 ![Templates](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_forks.png)
+
+You should start seeing the various forks rotate thru on the Summary page of your Machinaris WebUI.
