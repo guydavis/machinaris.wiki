@@ -103,7 +103,7 @@ So, if you are upgrading, please update your Machinaris main container first.  P
 *Ports*:
 All are mapped to same port # in container and on host.
 * web: 8926
-* api: 8827
+* api: 8927
 * chia_protocol: 8444
 * farmer_port: 8447
 
