@@ -107,6 +107,8 @@ All are mapped to same port # in container and on host.
 * chia_protocol: 8444
 * farmer_port: 8447
 
+Example: ![Templates](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_ports.png)
+
 *Variables*:
 * worker_address: IP_ADDRESS_OF_UNRAID_HOST
 * blockchains: chia (remove ",flax" if present)
