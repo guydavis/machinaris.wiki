@@ -98,6 +98,7 @@ See the 'Apps' tab of your Unraid server, and search Community Applications for 
 So, if you are upgrading, please update your Machinaris main container first.  Please ensure you change the following:
 
 *Networking Mode*: bridge
+
 *Extra Parameters*: `-h $HOSTNAME`  
 
 *Ports*:
