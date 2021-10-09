@@ -57,6 +57,8 @@ Now the main Machinaris docker image (hosting the Chia blockchain) still acts as
 
 ![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/fork_fullnodes.png)
 
+First off, visit the [Machinaris launch wizard](https://www.machinaris.app/) where you can generate the `docker-compose.yml` file needed to update Machinaris install.  When ready, execute `docker-compose up -d` from within the `machinaris` folder you placed your generated `docker-compose.yml` within.  NOTE: The old single container launch using a `docker run` command is no longer supported.
+
 * After first-launch of the fork container, copy your mnemonic pass-phrase (found in your main Machinaris 
   install at /mnt/user/appdata/machinaris/mnemonic.txt) over to /mnt/user/appdata/machinaris-FORK/mnemonic.txt in place 
   and restart the container.
