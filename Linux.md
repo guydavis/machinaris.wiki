@@ -42,10 +42,8 @@ Here's an example port-forward config from my Unifi-router:
 
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
 ```
-docker stop machinaris
-docker rm machinaris
-docker rmi ghcr.io/guydavis/machinaris
-docker run ...
+docker-compose pull
+docker-compose up -d --force-recreate
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
 
