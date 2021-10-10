@@ -107,7 +107,7 @@ All are mapped to same port # in container and on host.
 * api: 8927
 * chia_protocol: 8444
 * farmer_port: 8447
-* REMOVE: any stale `flax_farmer_port` port definitions. Flax is handled in a separate container now.
+* REMOVE: any stale `flax_protocol` port definitions. Flax is handled in a separate container now.
 
 ![Ports](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_ports.png)
 
