@@ -12,6 +12,11 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) installed. You should be able [run Docker as a regular user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user), no need to `sudo` every docker command.
 
+Checkout this handy script to install the latest Docker and `docker-compose` on Ubuntu 20.04 from Mr. Biz: 
+
+*bash -c "$(wget -qLO - https://raw.githubusercontent.com/mr-biz/machinaris-setup/main/install-machinaris-env.sh)"
+It will install docker, docker-compose and set the environment so that you can just copy and paste the docker compose parameters from https://www.machinaris.app/ when prompted and then run "docker-compose up"*
+
 ## Install and Launching
 
 Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
