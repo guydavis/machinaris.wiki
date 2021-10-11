@@ -14,8 +14,9 @@ You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) in
 
 Checkout this handy script to install the latest Docker and `docker-compose` on Ubuntu 20.04 from Mr. Biz: 
 
-*bash -c "$(wget -qLO - https://raw.githubusercontent.com/mr-biz/machinaris-setup/main/install-machinaris-env.sh)"
-It will install docker, docker-compose and set the environment so that you can just copy and paste the docker compose parameters from https://www.machinaris.app/ when prompted and then run "docker-compose up"*
+`bash -c "$(wget -qLO - https://raw.githubusercontent.com/mr-biz/machinaris-setup/main/install-machinaris-env.sh)`
+
+*It will install docker, docker-compose and set the environment so that you can just copy and paste the docker compose parameters from https://www.machinaris.app/ when prompted and then run "docker-compose up"*
 
 ## Install and Launching
 
