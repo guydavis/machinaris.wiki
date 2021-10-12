@@ -25,6 +25,8 @@ chia_plot -k 31 -x 9699 -n 1 -r 4 -u 256 -t /YOUR_TEMP_PATH/ -d /YOUR_DEST_PATH/
 
 Plots are farmed to only the Chives blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.
 
+TODO: Chives doesn't support same RPC interface as Chia so Machinaris must be updated to properly display Chives plots.
+
 ## Alerts Page
 
 When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com/martomi/chiadog).
