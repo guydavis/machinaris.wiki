@@ -1,8 +1,8 @@
 *The project is still in beta, start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
 Releases of Machinaris can be found on:
-* [GitHub](https://github.com/guydavis/machinaris/releases)
-* [Dockerhub](https://hub.docker.com/r/guydavis/machinaris)
+* [GitHub](https://github.com/guydavis/machinaris/releases) - [Packages](https://github.com/guydavis/machinaris/pkgs/container/machinaris)
+* [Dockerhub](https://hub.docker.com/r/guydavis/machinaris) - [Tags](https://hub.docker.com/r/guydavis/machinaris/tags)
 
 The most recent [ChangeLog](https://github.com/guydavi/machinaris/blob/main/CHANGELOG.md) is found on Github.
 
