@@ -18,6 +18,8 @@ Chives uses it's own plots, distinct from Chia and other blockchains.  One must 
 
 ![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_plotting_settings.png)
 
+Plotting should be done with `madmax` with `k` set to 29, 30, or 31.  Also set `network_port: 9699`.
+
 ## Farming Page
 
 Plots are farmed to only the Chives blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.  Just click on the fork by name from the worker dropdown menu.
