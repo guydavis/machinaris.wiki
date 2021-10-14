@@ -38,3 +38,5 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 * Unraid users should install the "Machinaris Chives" application add-on available by searching the Community Applications tab.
 
 Be sure to copy over your mnemonic pass-phrase found at ~/.machinaris/mnemonic.txt into the new folder at ~/.machinaris-chives/mnemonic.txt and restart the Chives container to pick it up.  
+
+NOTE: Because Chives uses its own plot files, with its own keys, I strongly recommend that you keep your Chives plots in a separate folder from your regular Chia plots.  Just change the volume mapping path when launching Machinaris!
