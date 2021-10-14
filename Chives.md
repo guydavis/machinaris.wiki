@@ -14,18 +14,17 @@ Blockchain challenges from both networks are shown as well.
 
 ## Plotting Page
 
-Chives uses it's own plots, distinct from Chia and other blockchains.  One must generate k29/k30/k31 plots for Chives using its own keys. Currently, Plotman won't pass thru the required `-x 9699` and `-k 29|30|31` arguments, so one must execute `chia_plot` directly.  Example here:
+Chives uses it's own plots, distinct from Chia and other blockchains.  One must generate k29/k30/k31 plots for Chives using its own keys.  This means you *MUST* copy the "Farmer public key" and "Pool public key" from the Keys page (Chives tab) into the Settings | Plotting page for the particular worker and fork (chives) you with to plot with. Then hit Save button:
 
-```
-docker exec -it machinaris-chives bash
-chia_plot -k 31 -x 9699 -n 1 -r 4 -u 256 -t /YOUR_TEMP_PATH/ -d /YOUR_DEST_PATH/ -f YOUR_CIHVES_FARMER_KEY -p YOUR_CHIVES_POOL_KEY
-```
+![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_plotting_settings.png)
 
 ## Farming Page
 
-Plots are farmed to only the Chives blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.
+Plots are farmed to only the Chives blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.  Just click on the fork by name from the worker dropdown menu.
 
-TODO: Chives doesn't support same RPC interface as Chia so Machinaris must be updated to properly display Chives plots.
+To see only Chives plots, simply enter 'chives' in the Search box on the top-right of the Farming page:
+
+![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_farming_plots.png)
 
 ## Alerts Page
 
