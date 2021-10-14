@@ -8,7 +8,7 @@ The [Chives Network](https://gitee.com/ext9/ext9-blockchain) is a forked clone o
 
 When Chives farming is enabled, the Summary will include a display of Chives Total Farmed, Chives Netspace Size, and Chives Estimated Time to Win.
 
-![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/hddcoin_summary.png)
+![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_summary.png)
 
 Blockchain challenges from both networks are shown as well.
 
