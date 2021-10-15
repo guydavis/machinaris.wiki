@@ -136,3 +136,5 @@ When done, you should see separate containers in Unraid as shown:
 ![Templates](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/unraid_forks.png)
 
 You should start seeing the various forks rotate thru on the Summary page of your Machinaris WebUI.
+
+NOTE: If you see duplication on the Workers page, simply select all rows and click Prune Selected.  All recent status will deleted, but within about 10 minutes, active workers will report back in.  However, the stale workers will stay pruned.
