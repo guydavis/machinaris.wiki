@@ -18,6 +18,15 @@ Checkout this handy script to install the latest Docker and `docker-compose` on 
 
 *It will install docker, docker-compose and set the environment so that you can just copy and paste the docker compose parameters from https://www.machinaris.app/ when prompted and then run "docker-compose up"*
 
+Here's the important part for docker-compose:
+
+```
+#Install latest docker-compose
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+```
+
 ## Install and Launching
 
 Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
