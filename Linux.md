@@ -68,7 +68,7 @@ Prior to version 0.6.0, Machinaris was a single Docker image which allowed one t
 
 Now the main Machinaris docker image (hosting the Chia blockchain) still acts as the sole controller for your entire farm, providing a single WebUI to both monitor and manage.  The new Docker images for the forks can be run on the same Host machine, but they act as fullnodes for their blockchains, and as workers connecting to the single Machinaris controller: 
 
-![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-site/master/img/fork_fullnodes.png)
+![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/fork_fullnodes.png)
 
 First off, visit the [Machinaris launch wizard](https://www.machinaris.app/) where you can generate the `docker-compose.yml` file needed to update Machinaris install.  When ready, execute `docker-compose up -d` from within the `machinaris` folder you placed your generated `docker-compose.yml` within.  NOTE: The old single container launch using a `docker run` command is no longer supported.
 
@@ -84,3 +84,5 @@ rm -rf ~/.machinaris-flax/mainnet
 ```
 
 You should start seeing the various forks rotate thru on the Summary page of your Machinaris WebUI.
+
+NOTE: If you see duplication on the Workers page, simply select all rows and click Prune Selected.  All recent status will deleted, but within about 10 minutes, active workers will report back in.  However, the stale workers will stay pruned.
