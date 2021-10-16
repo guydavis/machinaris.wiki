@@ -29,6 +29,7 @@ All Chia users, including all Machinaris users, are strongly encouraged to creat
 
 [![Digital Spaceport](https://img.youtube.com/vi/rPCpckrTq4c/0.jpg)](https://www.youtube.com/watch?v=rPCpckrTq4c)
 
+- [Some steps to test a Cold Wallet](https://chiaforum.com/t/incident-cold-wallet-self-pooling/9959/16)
 
 ## Import SSH Private Key
 
