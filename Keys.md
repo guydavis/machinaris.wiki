@@ -23,6 +23,10 @@ Click the link 'Settings | Keys' in Machinaris to view public key details.  Alte
 
 However, the Machinaris WebUI won't show your existing private key for security.  To view private key details securely, you need to access the file described above on your host filesystem.  Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
 
+## Using a Cold Wallet
+
+All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport.
+
 ## Import SSH Private Key
 
 Plotman supports an optional [Archive feature](https://github.com/ericaltendorf/plotman/wiki/Archiving) that will copy completed plots to an archive disk via rsync.  It relies upon the `plotman` process in-container to be able to ssh as the configured archive user into your rsync server.  To add the required SSH private at start-up of the machinaris container, add the following to your `docker run`:
