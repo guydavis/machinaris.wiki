@@ -39,4 +39,4 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 
 Be sure to copy over your mnemonic pass-phrase found at ~/.machinaris/mnemonic.txt into the new folder at ~/.machinaris-chives/mnemonic.txt and restart the Chives container to pick it up.  
 
-NOTE: Because Chives uses its own plot files, with its own keys, I strongly recommend that you keep your Chives plots in a separate folder from your regular Chia plots.  Just change the volume mapping path when launching Machinaris!
+NOTE: Because Chives uses its own plot files, with its own keys, I strongly recommend keeping your Chives plots in a separate folder from your regular Chia plots.  By default, the Machinaris install wizard and Machinaris New Worker page, both append a folder named `chives` to your main plots folders on the Host OS.
