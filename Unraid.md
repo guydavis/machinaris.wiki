@@ -109,11 +109,15 @@ All are mapped to same port # in container and on host.
 * farmer_port: 8447
 * REMOVE: any stale `flax_protocol` port definitions. Flax is handled in a separate container now.
 
-![Ports](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_ports.png)
-
 *Variables*:
 * worker_address: IP_ADDRESS_OF_UNRAID_HOST
 * blockchains: chia (remove ",flax" if present)
+
+![1](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-settings/1.png)
+![2](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-settings/2.png)
+![3](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-settings/3.png)
+![4](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-settings/4.png)
+![5](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-settings/5.png)
 
 Then once you have updated your existing Machinaris, install the forks you wish to run via the Unraid Community Apps (as shown above). 
 
