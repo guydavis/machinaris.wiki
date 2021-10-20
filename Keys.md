@@ -34,7 +34,7 @@ Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container 
 
 ## Deleting Mnemonic Off Disk
 
-After initial import, when `chia keys add` has already been run to initialize Chia services, there is no need to keep your mnemonic pass-phrase on disk anymore.  As such, after you have _safely saved_ your pass-phrase, you are strongly encouraged to delete this file from in-container path: `/root/.chia/mnemonic.txt` This usually maps to these locations on the host OS:
+After initial import, when `chia keys add` has already been run to initialize Chia services, there is no need to keep your mnemonic pass-phrase on disk anymore.  As such, after you have _safely saved_ your pass-phrase, you are strongly encouraged to delete this file. In-container path `/root/.chia/mnemonic.txt` usually maps to these locations on the host OS:
 * Linux: `~/.machinaris/mnemonic.txt`
 * Windows: `C:/Users/USERNAME/.machinaris/mnemonic.txt`
 * Unraid: `/mnt/user/appdata/machinaris/mnemonic.txt`
