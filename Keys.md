@@ -39,7 +39,7 @@ After initial import, when `chia keys add` has already been run to initialize Ch
 * Windows: `C:/Users/USERNAME/.machinaris/mnemonic.txt`
 * Unraid: `/mnt/user/appdata/machinaris/mnemonic.txt`
 
-**Treat your mnemonic pass-phrase as a critical password.  Do not lose this pass-phrase as there is no recovery if you do!**
+**Treat your mnemonic 24-word pass-phrase as a critical password.  Do not lose this pass-phrase as there is no recovery if you do!**
 
 ## Using a Cold Wallet
 
