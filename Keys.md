@@ -13,7 +13,7 @@ If not browsing localhost, you may prefer to enter the mnemonic directly into a 
 
 ## OR Generate New Key
 
-If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with a screen where you can choose to have one generated for you.  Just click 'Generate New Key' to proceed.  Your new key can be found 
+If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with a screen where you can choose to have one generated for you.  Just click 'Generate New Key' to proceed.  
 
 ## View Public Key
 
@@ -21,7 +21,25 @@ Click the link 'Settings | Keys' in Machinaris to view public key details.  Alte
 
 ## View Private Key
 
-However, the Machinaris WebUI won't show your existing private key for security.  To view private key details securely, you need to access the file described above on your host filesystem.  Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
+However, the Machinaris WebUI won't show your existing private key for security.  To view private key details securely, you need to access the file described above on your host filesystem.  
+
+Your new key can be found at /root/.chia/mnemonic.txt in the container.  This usually maps to these locations on the host OS:
+* Linux: `~/.machinaris/mnemonic.txt`
+* Windows: `C:/Users/USERNAME/.machinaris/mnemonic.txt`
+* Unraid: `/mnt/user/appdata/machinaris/mnemonic.txt`
+
+Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
+
+# Security
+
+## Deleting Mnemonic Off Disk
+
+After initial import, when `chia keys add` has already been run to initialize Chia services, there is no need to keep your mnemonic pass-phrase on disk anymore.  As such, after you have _safely saved_ your pass-phrase, you are strongly encouraged to delete this file from in-container path: `/root/.chia/mnemonic.txt` This usually maps to these locations on the host OS:
+* Linux: `~/.machinaris/mnemonic.txt`
+* Windows: `C:/Users/USERNAME/.machinaris/mnemonic.txt`
+* Unraid: `/mnt/user/appdata/machinaris/mnemonic.txt`
+
+*NOTE* Treat your mnemonic pass-phrase as a critical password.  Do not lose this pass-phrase as there is no recovery if you do!
 
 ## Using a Cold Wallet
 
