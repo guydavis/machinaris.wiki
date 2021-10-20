@@ -26,6 +26,8 @@ To see only Chives plots, simply enter 'chives' in the Search box on the top-rig
 
 ![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_farming_plots.png)
 
+*Known Issue*: Due to the age of Chives codebase, harvester reporting to the fullnode is weak.  Therefore, if you want a real "Estimated Time to Win" on the Chives view of the Summary page, you must place at least one Chives plot on the fullnode itself. If all your Chives plots are on harvesters, with an empty fullnode, then ETW will be inaccurately listed as 'Now'. 
+
 ## Alerts Page
 
 When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com/martomi/chiadog).
