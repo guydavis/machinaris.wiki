@@ -32,6 +32,7 @@ Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container 
 
 # Security
 
+<!--
 ## Deleting Mnemonic Off Disk
 
 After initial import, when `chia keys add` has already been run to initialize Chia services, there is no need to keep your mnemonic pass-phrase on disk anymore.  As such, after you have _safely saved_ your pass-phrase, you are strongly encouraged to delete this file. In-container path `/root/.chia/mnemonic.txt` usually maps to these locations on the host OS:
@@ -40,7 +41,7 @@ After initial import, when `chia keys add` has already been run to initialize Ch
 * Unraid: `/mnt/user/appdata/machinaris/mnemonic.txt`
 
 **Treat your mnemonic 24-word pass-phrase as a critical password.  Do not lose this pass-phrase as there is no recovery if you do!**
-
+-->
 ## Using a Cold Wallet
 
 All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
