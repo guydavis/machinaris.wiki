@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users.*
 
-# Machinaris - Initial Setup for Chia
+# Initial Setup for Chia
 
 First, you'll need to enable the Docker package on your Synology NAS.  
 
@@ -46,7 +46,7 @@ You can also click the 'Create' button to create a terminal and enter `bash` to 
 
 Browse to http://IP_OF_SYNOLOGY:8926 to view the Machinaris fullnode/controller WebUI.
 
-# Machinaris - Setup for Forks
+# Setup for Forks
 
 The first container (above) provides the Chia blockchain fullnode and also the Machinaris WebUI (aka controller_.  You may wish to choose to also farm your plots against other blockchain forks such as Flax, N-Chain, HDDCoin, etc.  To do so, you will launch another container such as `machinaris-flax` which will farm that blockchain and report status to the main Machinaris container in the background.  The single Machinaris WebUI from the controller container is still where you will monitor both blockchains for your entire farm. 
 
