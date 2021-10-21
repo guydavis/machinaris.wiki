@@ -1,8 +1,10 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users.*
 
-# Synology
+# Machinaris - Initial Setup for Chia
 
-First, you'll need to enable the Docker package on your Synology NAS.  Then using the Docker admin UI offered by Synology, search for the 'machinaris' image and download it:
+First, you'll need to enable the Docker package on your Synology NAS.  
+
+Then using the Docker admin UI offered by Synology, search for the 'machinaris' image and download it:
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_164600.png)
 
@@ -43,3 +45,23 @@ Then run the container and view the terminal output:
 You can also click the 'Create' button to create a terminal and enter `bash` to get an in-container shell if needed.
 
 Browse to http://IP_OF_SYNOLOGY:8926 to view the Machinaris fullnode/controller WebUI.
+
+# Machinaris - Setup for Forks
+
+The first container (above) provides the Chia blockchain fullnode and also the Machinaris WebUI (aka controller_.  You may wish to choose to also farm your plots against other blockchain forks such as Flax, N-Chain, HDDCoin, etc.  To do so, you will launch another container such as `machinaris-flax` which will farm that blockchain and report status to the main Machinaris container in the background.  The single Machinaris WebUI from the controller container is still where you will monitor both blockchains for your entire farm. 
+
+For example, set the following Environment Variables on machinaris-flax container.  Ports will be different for the other machinaris-FORK container.
+
+1 controller_host:  IP address of the machine running main machinaris container.  Could be same machine you are about to run machinaris-flax on.
+1 worker_address: IP address of machine you are about to run machinaris-flax on.
+1 worker_api_port: 8928  (for Flax)
+1 mode=fullnode
+1 blockchains=flax
+
+Network: Bridge
+Ports to allow in:
+- 8928:8928 
+- 6888:6888 
+- 6885:6885 
+
+The quickest way to get the settings you need is to fill in the form at https://www.machinaris.app/  Then just translate the section of docker-compose.yml (Variables, Ports, Volumes) into the GUI settings within the Synology Docker
