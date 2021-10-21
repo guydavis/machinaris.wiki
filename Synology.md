@@ -52,11 +52,11 @@ The first container (above) provides the Chia blockchain fullnode and also the M
 
 For example, set the following Environment Variables on machinaris-flax container.  Ports will be different for the other machinaris-FORK container.
 
-1 controller_host:  IP address of the machine running main machinaris container.  Could be same machine you are about to run machinaris-flax on.
-1 worker_address: IP address of machine you are about to run machinaris-flax on.
-1 worker_api_port: 8928  (for Flax)
-1 mode=fullnode
-1 blockchains=flax
+1. controller_host:  IP address of the machine running main machinaris container.  Could be same machine you are about to run machinaris-flax on.
+1. worker_address: IP address of machine you are about to run machinaris-flax on.
+1. worker_api_port: 8928  (for Flax)
+1. mode=fullnode
+1. blockchains=flax
 
 Network: Bridge
 Ports to allow in:
