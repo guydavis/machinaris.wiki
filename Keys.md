@@ -15,6 +15,17 @@ If not browsing localhost, you may prefer to enter the mnemonic directly into a 
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with a screen where you can choose to have one generated for you.  Just click 'Generate New Key' to proceed.  
 
+## Copy to Forks
+
+Once you create or import your key above, it will be held in `~/.machinaris/mnemonic.txt` file on disk.  If you are farming more than just [[Chia]], but also farming blockchain forks such as [[Flax]], [[HDDCoin]], [[NChain]], etc, then you also need to copy this mnemonic.txt file over into their application data folder:
+
+```
+cp ~/.machinaris/mnemonic.txt ~/.machinaris-flax/
+cp ~/.machinaris/mnemonic.txt ~/.machinaris-hddcoin/
+...etc...
+```
+Then restart the particular fork containers, such as `machinaris-flax`, to have them pick up this key.
+
 ## View Public Key
 
 Click the link 'Settings | Keys' in Machinaris to view public key details.  Alternatively, you can execute the `chia show wallet` command from in-container (`docker exec -it machinaris bash`)
