@@ -17,7 +17,7 @@ If you don't have an existing private key to import, just launch Machinaris and 
 
 ## Copy to Forks
 
-Once you create or import your key above, it will be held in `~/.machinaris/mnemonic.txt` file on disk.  If you are farming more than just [[Chia]], but also farming blockchain forks such as [[Flax]], [[HDDCoin]], [[NChain]], etc, then you also need to copy this mnemonic.txt file over into their application data folder:
+Once you create or import your key above, it will be held in `~/.machinaris/mnemonic.txt` file on disk.  If you will be farming more than just [[Chia]], but also forks such as [[Flax]], [[HDDCoin]], [[NChain]], etc, then you also need to copy this mnemonic.txt file over into their application data folder:
 
 ```
 cp ~/.machinaris/mnemonic.txt ~/.machinaris-flax/
