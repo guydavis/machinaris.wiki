@@ -18,5 +18,5 @@ Plots are farmed to both the original Chia blockchain and the Flora blockchain f
 
 When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com/martomi/chiadog).
 
-![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/flaxdog.png)
+![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/floradog.png)
 
