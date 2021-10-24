@@ -42,3 +42,19 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 Be sure to copy over your mnemonic pass-phrase found at ~/.machinaris/mnemonic.txt into the new folder at ~/.machinaris-chives/mnemonic.txt and restart the Chives container to pick it up.  
 
 NOTE: Because Chives uses its own plot files, with its own keys, I strongly recommend keeping your Chives plots in a separate folder from your regular Chia plots.  By default, the Machinaris install wizard and Machinaris New Worker page, both append a folder named `chives` to your main plots folders on the Host OS.
+
+## Import Existing Blockchain
+
+If you have an existing Chives install with a fully-synced blockchain, you can simply copy that into a fresh install of Machinaris-Chives to avoid the need for a full sync.  After first launch with docker compose up -d, you could then:
+```
+docker-compose stop machinaris-chives
+rm -rf ~/.machinaris-chives/chives/mainnet
+cp -r /path/to/old/chives/mainnet  ~/.machinaris-chives/chives/
+cp /path/to/chives/mnemonic.txt ~/.machinaris-chives/
+docker-compose pull
+docker-compose up -d --force-recreate machinaris-chives
+docker logs -f machinaris-chives
+```
+
+Also tail ~/.machinaris-chives/chives/mainnet/log/debug.log to ensure a clean start of Chives farmer.
+Then browse to http://localhost:8926/ and wait about 10 minutes for things to populate.
