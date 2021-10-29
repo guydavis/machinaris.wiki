@@ -133,3 +133,18 @@ plotting:
 ```
 
 WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter.  Your computer will explode!
+
+# Advanced Usage
+
+Here are some advanced settigs for Madmax:
+
+## Chives
+
+It is possible to set k values of 29,30,31 for plotting [[Chives]].  Please ensure you set network_port=9699 if you do so.
+ 
+## Stagmax
+
+While generally Madmax should plot one at a time, it may be possible to plot concurrently. See this Stagmax video:
+
+[![Digital Spaceport](https://img.youtube.com/vi/flksBuW-cjo/0.jpg)](https://www.youtube.com/watch?v=flksBuW-cjo)
+
