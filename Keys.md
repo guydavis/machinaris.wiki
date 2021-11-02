@@ -90,3 +90,7 @@ If you want to use more than one mnemonic key file, you can pass them as a colon
 ```
 
 You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
+
+## Blockchain Syncing
+
+By default, a  
