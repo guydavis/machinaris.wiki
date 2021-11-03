@@ -89,6 +89,38 @@ If you want to use more than one mnemonic key file, you can pass them as a colon
 -e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
 ```
 
+## Docker Secrets
+
+As an alternative to above, if you wish to use the [Secrets](https://docs.docker.com/compose/compose-file/compose-file-v3/#secrets) mechanism of `docker-compose` to store your mnemonic, update your docker-compose.yml as follows:
+```
+version: '3.7' 
+services: 
+    machinaris: 
+        image: ghcr.io/guydavis/machinaris:latest 
+        container_name: machinaris 
+        hostname: aragorn 
+        restart: always 
+        volumes: 
+            - ~/.machinaris:/root/.chia 
+            - "/mnt/plots:/plots1" 
+            - "/mnt/temp:/plotting" 
+        environment: 
+            - TZ=America/Edmonton 
+            - mode=fullnode 
+            - worker_address=192.168.1.129 
+            - plots_dir=/plots1 
+            - blockchains=chia 
+        ports: 
+            - 8926:8926 
+            - 8927:8927 
+            - 8444:8444 
+            - 8447:8447
+        secrets:
+            - mnemonic
+secrets:
+  mnemonic:
+    file: ./mnemonic.txt
+```
 You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
 
 # Blockchain Initialization
