@@ -28,7 +28,7 @@ Installation instructions are available for many platforms
 # Advanced Configuration
 
 * [[Workers]]: Managing the farming and plotting on multiple Machinaris systems, all from a single WebUI.
-* [[Chives]],[[Flax]],[[Flora]],[[HDDCoin]],[[NChain]],[[Silicoin],[[Staicoin]]: Double-farming the same plots on the other blockchains too.
+* [[Chives]],[[Flax]],[[Flora]],[[HDDCoin]],[[NChain]],[[Silicoin]],[[Staicoin]]: Double-farming the same plots on the other blockchains too.
 * [[Nginx]]: Proxying and authenticating access to Machinaris behind a [Nginx web server](https://www.nginx.com/), such as [SWAG](https://blog.linuxserver.io/2020/08/21/introducing-swag/).
 * [[Grafana]]: Building beautiful dashboards to get insightful reports on your system's status.
 * [[Hardware]]: Tips on hardware configuration for Machinaris specifically and Chia in general.
