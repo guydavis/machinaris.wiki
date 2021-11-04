@@ -39,8 +39,6 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 * Windows/Linux/etc users should use the [Machinaris Launch wizard](http://www.machinaris.app) to create a docker-compose.yml that launches one container to farm Chia and one container to farm Chives.  Then run `docker-compose up` to launch both containers.  
 * Unraid users should install the "Machinaris Chives" application add-on available by searching the Community Applications tab.
 
-Be sure to copy over your mnemonic pass-phrase found at ~/.machinaris/mnemonic.txt into the new folder at ~/.machinaris-chives/mnemonic.txt and restart the Chives container to pick it up.  
-
 NOTE: Because Chives uses its own plot files, with its own keys, I strongly recommend keeping your Chives plots in a separate folder from your regular Chia plots.  By default, the Machinaris install wizard and Machinaris New Worker page, both append a folder named `chives` to your main plots folders on the Host OS.
 
 ## Import Existing Blockchain
