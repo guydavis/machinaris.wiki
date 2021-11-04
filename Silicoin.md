@@ -25,5 +25,3 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 
 * Windows/Linux/etc users should use the [Machinaris Launch wizard](http://www.machinaris.app) to create a docker-compose.yml that launches one container to farm Chia and one container to farm Silicoin.  Then run `docker-compose up` to launch both containers.  
 * Unraid users should install the "Machinaris Silicoin" application add-on available by searching the Community Applications tab.
-
-Be sure to copy over your mnemonic pass-phrase found at ~/.machinaris/mnemonic.txt into the new folder at ~/.machinaris-silicoin/mnemonic.txt and restart the Silicoin container to pick it up.  
