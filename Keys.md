@@ -15,10 +15,6 @@ If not browsing localhost, you may prefer to enter the mnemonic directly into a 
 
 If you don't have an existing private key to import, just launch Machinaris and browse to the WebUI on port 8926.  You'll be presented with a screen where you can choose to have one generated for you.  Just click 'Generate New Key' to proceed.  
 
-## Persistent Keys
-
-As an advanced user, if you would prefer to not provide a mnemonic phrase, then you are welcome to manage keys yourself.  This could include importing a keyring or performing other actions at the CLI.  To have Machinaris skip over any key management, simply set the `keys` environment variable to `persistent` and restart the container.
-
 ## View Public Key
 
 Click the link 'Settings | Keys' in Machinaris to view public key details.  Alternatively, you can execute the `chia show wallet` command from in-container (`docker exec -it machinaris bash`)
@@ -54,6 +50,9 @@ All Chia users, including all Machinaris users, are strongly encouraged to creat
 
 - [Chia - Official Cold Wallet Guidance](https://github.com/Chia-Network/chia-blockchain/wiki/Chia-Keys-Management#2-keys-farming-key--cold-storage-key)
 - [Some steps to test a Cold Wallet](https://chiaforum.com/t/incident-cold-wallet-self-pooling/9959/16)
+
+
+# Advanced Configuration
 
 ## Import SSH Private Key
 
@@ -125,3 +124,7 @@ rm -rf ~/.machinaris/mainnet/
 cp /path/to/your/mainnet  ~/.machinaris/
 ```
 Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
+
+## Persistent Keys
+
+As an advanced user, if you would prefer to not provide a mnemonic phrase, then you are welcome to manage keys yourself.  This could include importing a keyring or performing other actions at the CLI.  To have Machinaris skip over any key management, simply set the `keys` environment variable to `persistent` and restart the container.
