@@ -30,8 +30,6 @@ Your new key can be found at /root/.chia/mnemonic.txt in the container.  This us
 
 Alternatively execute `chia wallet show --show-mnemonic-seed` from in-container (`docker exec -it machinaris bash`).  
 
-# Security
-
 <!--
 ## Deleting Mnemonic Off Disk
 
