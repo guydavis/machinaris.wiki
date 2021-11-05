@@ -124,16 +124,6 @@ secrets:
 ```
 You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
 
-# Blockchain Initialization
-
-On first launch of Machinaris, the Chia farmer service begins to sync the blockchain from peers on the network.  The current design of the Chia peer network means this initial sync of the blockchain database takes multiple days.  Also, the Chia design precludes farming your plots before the blockchain is fully synced.  Therefore, normally a new install of Chia requires days to become fully functional.
-
-Machinaris however takes a much faster approach on fresh setup, by directly downloading a recently synced blockchain database directly from [Chia Forks Blockchains](https://chiaforksblockchain.com/).  The blockchain database is approaching 30 GB in size, so takes multiple minutes to download initially, before setup may begin.  However, this initial download saves days of waiting for the blockchain to sync as described above.  So please be patient!
-
-## Blockchain Syncing
-
-If you prefer to have Chia (or the other forks such as Flax, Chives, etc) sync the blockchain database themselves over a few days, then simply set the following environment variable on the launch of the Machinaris container:  `blockchain_skip_download = true`
-
 ## Blockchain Import
 
 Alternatively, for users migrating to Machinaris from another Chia installation, it is possible to use your synced blockchain database instead.  After initially launching Machinaris the first time, just stop the `machinaris` container and then:
