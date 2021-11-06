@@ -6,7 +6,7 @@ The [Staicoin Network](https://github.com/STATION-I/staicoin-blockchain) is a fo
 
 When Staicoin farming is enabled, the Summary will include a display of Staicoin Total Farmed, Staicoin Netspace Size, and Staicoin Estimated Time to Win.
 
-![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/staincoin_summary.png)
+![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/staicoin_summary.png)
 
 Blockchain challenges from both networks are shown as well.
 
