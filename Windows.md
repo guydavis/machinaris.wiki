@@ -40,7 +40,12 @@ Here's an example port-forward config from my Unifi-router:
 
 ## Slower Disk Performance
 
-Docker on Windows offers much slower disk i/o than a Linux system.  Not a big deal for a harvester, but can be a problem for plotting.
+Docker on Windows offers much slower disk i/o than a Linux system.  Not a big deal for a harvester, but can be a showstopper for plotting.  As a workaround, please download [Stotik's Windows version of the madmax plotter](https://stotiks.github.io/chia-plotter/) directly to a folder on your Windows machine. From the Machinaris WebUI, copy these settings to plot with using Windows Powershell:
+* Machinaris WebUI -> Keys page, copy your `Farmer public key` value.  Use as `-f` to `chia_plot.exe`
+* Machinaris WebUI -> Settings | Pools page, copy your `Pool contract address` value.  Use as `-c` parameter to `chia_plot.exe`
+
+An native Machinaris plot manager for Windows is *coming soon* which will execute `chia_plot.exe` via the Machinaris WebUI | Plotting page.  This will be the final solution to speed up plotting on Windows using Machinaris.
+
 
 ## Network Share Access
 
