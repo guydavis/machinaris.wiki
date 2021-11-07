@@ -1,8 +1,12 @@
-While the Chia blockchain is the largest by netspace-size, there are many [blockchain forks](https://xchforks.com/) which can be farmed using Machinaris.  Most support farming the exact same plot files as the main Chia blockchain, in which case the same mnemonic key is required by each fork's fullnode container to farm those plots.  A smaller group of forks use their own plot files and are independent of the 
+While the Chia blockchain is the largest by netspace-size, there are many [blockchain forks](https://xchforks.com/) which can be farmed using Machinaris.  Most support farming the [same plot files](#farm-chia-plots) as the main Chia blockchain, in which case the same mnemonic key is required by each fork's fullnode container to farm those plots.  A smaller group of forks use their [own plot files](#farm-fork-plots) and are independent of the Chia blockchain entirely.
+
+
 
 # Farm Chia Plots
 
-These forks all can farm the same plots (k32, k33, k34, etc) that you are farming on the main Chia blockchain.  As such, by default they are configured to same plot directories as the main Machinaris container (with Chia).
+These forks all can farm the same plots (k32, k33, k34, etc) that you are farming on the main Chia blockchain.  As such, by default they are configured to same plot directories as the main Machinaris container (with Chia).  
+
+Even Chia portable plots (aka NFT) can be farmed on these blockchains.  Keep in mind that the 7/8 pool reward in that case does eventually get to you, but takes a week.  Machinaris automatically performs a reward recovery using the `fd-cli` script for each blockchain daily.  However, you are welcome to execute it yourself as well, through the [All the Blocks - NFT Recovery](https://alltheblocks.net/nft-recovery) site.
 
 * [[Flax]]
 * [[Flora]]
