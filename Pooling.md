@@ -37,6 +37,16 @@ To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
 * [Chia Pooling - FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 
+### Multiple PlotNFTS
+
+Machinaris takes a simple approach currently and operates on the first NFT, however some users have created many.  The workaround for now in your case, is to get to the Chia CLI via docker exec -it machinaris bash, then perform the join there specifying the NFT wallet id to use:
+```
+chia plotnft show
+chia wallet show
+chia plotnft join -i WALLET_ID_# --pool-url https://YOUR_CHIA_POOL_URL
+```
+The first commands shows your NFTs, the seconds shows your Wallets (with IDs of 1,2,3).  The 3rd command will join YOUR_CHIA_POOL_URL with the WALLETID# you specify. 
+
 ## FAQ
 
 ### How can import my pool settings into Machinaris?
