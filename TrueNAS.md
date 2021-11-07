@@ -1,5 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users. Also, check out the [TrueNAS Discord Server](https://discord.gg/Q3St5fPETd) for additional help using TrueNAS SCALE.*
 
+Update: 2021-11-07 With the move to a multi-container architecture, supporting many different blockchain forks, version 0.6.0+ of Machinaris needs some extra steps to deploy on TrueNAS Scale which is expecting a single-container.  Details are below.
 
 ## TrueNAS Scale
 
@@ -15,7 +16,7 @@ Before deploying the Machinaris application, you will need to provision at least
 
 Note, if you wish to plot using your TrueNAS system, add a third volume (ideally fast SSD or RAMDISK) which maps to `/plotting` in the container.
 
-### Deploying Machinaris
+# Deploying Machinaris v0.5.x
 
 After creation of your Configuration and Plots datasets, it is easy to start the deployment process of the Machinaris application. Navigate over to the "Apps" section and locate the Machinaris application in the default catalog.
 
@@ -58,5 +59,29 @@ With the application now fully deployed, you can click the `Portal` button to br
 ![Deploying 2](https://raw.githubusercontent.com/guydavis/machinaris-truenas/master/docs/images/machinaris-deploying2.png)
 
 
+# Deploying Machinaris v0.6.0+
+
+Workaround for multi-container Machinaris is provided by Discord user: k2skaterii  Thanks much!
+
+"I think I just figured out how to make this work... Just deployed my "Machinaris2" APP on my TN-Scale and I'm now plotting with the madmax plotter that is now a part of the chia install.
+
+I will say my primary reason for wanting to upgrade my plotter to Chia v1.2.11 was because I wanted to see the updated madmax plotter now that "madmax" works for Chia...and start kicking out some K33 or K34 MadMax plots.  The inclusion of Bladebit plotter is cool, but doesn't do me much good with a mere 384 GB of RAM in my TrueNAS Scale system - Maybe 32x 32GB sticks will fall off a truck in front of my house soon, you never know."
+
+```
+That being said here's what I did.
+SSH'ed into my TN-Scale - navigated to:
+/mnt/<pool-name>/ix-applications/catalogs/github_com_truenas_charts_git_master/charts
+copied the machinaris folder to machinaris2 folder.
+renamed the machinaris2/1.0.11/ to machinaris2/1.0.13/
+navigated into the 1.0.13 folder and made the following changes to the specified files.
+1.0.13/test_values.yaml:
+    tag: v0.6.3
+1.0.13/ix_values.yaml:
+    tag: v0.6.3
+1.0.13/chart.yaml:
+    appVersion: v0.6.3
+    name: machinaris2
+    version: 1.0.13
+```
 
 
