@@ -39,7 +39,7 @@ To learn more, read:
 
 ### Multiple PlotNFTS
 
-Machinaris takes a simple approach currently and operates on the first NFT, however some users have created many.  The workaround for now in your case, is to get to the Chia CLI via docker exec -it machinaris bash, then perform the join there specifying the NFT wallet id to use:
+Machinaris takes a simple approach currently and operates on the first NFT, however some users have created many.  The workaround for now is to get to the Chia CLI via docker exec -it machinaris bash, then perform the join there specifying the NFT wallet id to use:
 ```
 chia plotnft show
 chia wallet show
