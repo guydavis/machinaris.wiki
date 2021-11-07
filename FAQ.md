@@ -148,3 +148,5 @@ If you have any concerns, please feel to raise them in our [Discord group](https
 ### How can I donate?
 
 While your thanks are appreciated, I just enjoy programming in my spare time.  No need to donate.  Feel free to drop into the [Discord](https://discord.gg/mX4AtMTt87) server to help other new users with the knowledge you've gained about Chia.
+
+If you find the Machinaris applications useful, please star them on [Github](https://github.com/guydavis?tab=repositories&q=machinaris&type=&language=&sort=) and [Dockerhub](https://hub.docker.com/u/guydavis), if you have logins there.
