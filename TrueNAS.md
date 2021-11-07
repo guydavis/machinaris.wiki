@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users. Also, check out the [TrueNAS Discord Server](https://discord.gg/Q3St5fPETd) for additional help using TrueNAS SCALE.*
 
-Update: 2021-11-07 With the move to a multi-container architecture, supporting many different blockchain forks, version 0.6.0+ of Machinaris needs some extra steps to deploy on TrueNAS Scale which is expecting a single-container.  Details are below.
+Update: 2021-11-07 With the move to a multi-container architecture, supporting many different blockchain forks, version 0.6.0+ of Machinaris needs some extra steps to deploy on TrueNAS Scale which is expecting a single-container.  Details are [below](#deploying-machinaris-v060).
 
 ## TrueNAS Scale
 
