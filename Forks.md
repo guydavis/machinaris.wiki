@@ -1,0 +1,18 @@
+While the Chia blockchain is the largest by netspace-size, there are many [blockchain forks](https://xchforks.com/) which can be farmed using Machinaris.  Most support farming the exact same plot files as the main Chia blockchain, in which case the same mnemonic key is required by each fork's fullnode container to farm those plots.  A smaller group of forks use their own plot files and are independent of the 
+
+# Farm Chia Plots
+
+These forks all can farm the same plots (k32, k33, k34, etc) that you are farming on the main Chia blockchain.  As such, by default they are configured to same plot directories as the main Machinaris container (with Chia).
+
+* [[Flax]]
+* [[Flora]]
+* [[HDDCoin]]
+* [[NChain]]
+* [[Silicoin]]
+* [[Staicoin]]
+
+# Farm Fork Plots
+
+These blockchains are different from the Chia blockchain, in that they use their own plots.  These fullnodes cannot farm regular Chia plots on their blockchains.  By default, Machinaris recommends placing these plots in a child-folder of your main Chia plot locations on each drive/volume.  This helps to keep them separate.  One interesting use-case is to fill up the remaining disk space on a drive with small Chives plots, when a single Chia plot more will not fit.
+
+* [[Chives]]
