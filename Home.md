@@ -6,7 +6,7 @@ Powerful plotters like [Madmax](https://github.com/guydavis/machinaris/wiki/MadM
 
 # Getting Started
 
-Installation instructions are available for many platforms
+Installation instructions are available for many platforms:
 
 * [[Windows]]
 * [[MacOS]] - both Intel and Apple Silicon supported.
