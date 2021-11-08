@@ -95,12 +95,14 @@ Unfortunately, sometimes the Chiadog log monitor incorrectly flags a Harvester (
 ### Can I use two (or more) final destination directories to hold my plots?
 
 Yes, Machinaris supports this for both farming and as a plotting destination. First, you need to mount them as separate volumes in-container.  For example, let's say you have:
-* `/mnt/disks/disk1/plots` mapped to `/plots/disk1` in container.
-* `/mnt/disks/disk2/plots` mapped to `/plots/disk2` in container.
+* `/mnt/disks/disk1/plots` mapped to `/plots1` in container.
+* `/mnt/disks/disk2/plots` mapped to `/plots2` in container.
 
-On Docker run, this looks like `-v '/mnt/disks/disk1/plots':'/plots/disk1'` and `-v '/mnt/disks/disk2/plots':'/plots/disk2'`
-
-Next you need to let the farming binaries know about the multiple plot directories.  Override the `plots_dir` environment variable when launching the Machinaris container.  This can hold multiple in-container paths, separated by a colon, such as `-e plots_dir="/plots/disk1:/plots/disk2"` on your `docker run` command.  
+Using the [Machinaris launch wizard](https://www.machinaris.app), your docker-compose.yml looks like:
+```
+    -v /mnt/disks/disk1/plots:/plots1
+    -v /mnt/disks/disk2/plots:/plots2
+```
 
 With Unraid, go the Unraid Admin UI, click Docker tab, then select Machinaris from the list of containers and choose Edit.  You would then edit the **Variable** named `plots_dir` to hold the colon-separated list of your container paths.  (Toggle 'Advanced View' first!)  NOTE: This is not a **Path** configuration in Unraid, but rather a **Variable**:
 
