@@ -2,7 +2,9 @@ Advanced dashboard monitoring of the blockchain status (farming and harvesting o
 
 # Farmr
 
-[Farmr](https://farmr.net) is a web dashboard that allows you to monitor your farm (Chia & forks) and sends notifications when blocks are found and new plots are completed through a discord bot. It can link multiple farmers/harvesters to your account.  
+[Farmr](https://farmr.net) is a web dashboard that allows you to monitor your farm (Chia & forks) and sends notifications when blocks are found and new plots are completed through a discord bot. It can link multiple farmers/harvesters to your account. 
+
+*NOTE*: Farmr is an external service, not affiliated with the Machinaris project.  Unlike Machinaris, Farmr is hosted on the public Internet, therefore your farm's status will be stored outside your network. 
 
 ## Initialization
 
