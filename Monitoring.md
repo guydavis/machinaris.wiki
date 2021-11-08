@@ -4,7 +4,7 @@ Advanced dashboard monitoring of the blockchain status (farming and harvesting o
 
 [Farmr](https://farmr.net) is a web dashboard that allows you to monitor your farm (Chia & forks) and sends notifications when blocks are found and new plots are completed through a discord bot. It can link multiple farmers/harvesters to your account.  
 
-## Configuration
+## Initialization
 
 Each Machinaris container (farmer/harvester) contains the `farmr` binary which sends monitoring reports from your network to the Farmr.net endpoints on the public Internet.  This occurs only when you register each Machinaris container with the Farmr.net dashboard using the unique Farmr device ID.  
 
@@ -19,6 +19,18 @@ Then copy this Farmr ID value, including the fork currency symbol on the end, in
 **NOTE:** Due to the way the `farmr` binary terminates itself until the Device ID is linked to an account on Farmr.net, you need to **restart the Machinaris container** to get `farmr` submitting reports consistently and to appear in the dashboard.  Please be patient before submitting defects related to Farmr.net.
 
 ![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_xfx_dashboard.png)
+
+## Configuration
+
+The first thing to do once you see the generic 'Farmer' or 'Harvester' appear in the Farmr dashboard after initialization by a Machinaris worker above is to configure it.  With the generic name selected along the left-side of the Farmr dashboard, click the Setup icon in the top-right.
+
+![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_configuration.png)
+
+Some recommended updates:
+* Change the generic 'Farmer' or 'Harvester' name to hostname of your Machinaris worker.
+* If this is a Chia or Chives worker, then enable 'Plot Notifications' and 'Drive Notifications'.  Don't turn these on very each fork container as you will likely get duplicated alerts.
+* Choose your preferred currency conversion.
+Then don't forget to hit the Save button!
 
 # Grafana
 
