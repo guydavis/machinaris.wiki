@@ -1,7 +1,28 @@
+Advanced dashboard monitoring of the blockchain status (farming and harvesting only) can be accomplished with either [Farmr](#farmr) or [Grafana](#grafana).  Both are optional add-ons which enhance and complement the basic monitoring and alerting provided for farming, harvesting, and plotting by Machinaris itself.
+
 # Farmr
 
+(Farmr)(https://farmr.net) is a web dashboard that allows you to monitor your farm (Chia & forks) and sends notifications when blocks are found and new plots are completed through a discord bot. It can link multiple farmers/harvesters to your account.  
+
+## Configuration
+
+Each Machinaris container (farmer/harvester) contains the `farmr` binary which sends monitoring reports from your network to the Farmr.net endpoints on the public Internet.  This occurs only when you register each Machinaris container with the Farmr.net dashboard using the unique Farmr device ID.  
+
+This ID can be viewed in the Machinaris WebUI on the Workers page.  Select the Worker by row, and click into it for details.  
+
+![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_worker_details.png)
+
+Then copy this Farmr ID value, including the fork currency symbol on the end, into the 'Add Device' (plus button in top-right) of the Farmr.net dashboard.  Look for a message of 'Linked ID with success' in the bottom-left to indicate the Machinaris container will now submit monitoring reports. 
+
+![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_add_device.png)
+
+**NOTE:** Due to the way the `farmr` binary continually terminates itself until the Device ID is linked to an account on Farmr.net, you need to **restart the Machinaris container** to get `farmr` submitting reports consistently, to appear in the dashboard.  Please be patient before submitting defects related to Farmr.net.
+
+![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_xfx_dashboard.png)
 
 # Grafana
+
+*Note: This was a user-contributed solution provided in May 2021.  It has not be validated with more recent versions of Machinaris.*
 
 The Grafana dashboard platform can be used to build beautiful reporting of your Chia farming and plotting.  Here are some great pre-built dashboards to try:
 
