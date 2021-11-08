@@ -22,11 +22,11 @@ Then copy this Farmr ID value, including the fork currency symbol on the end, in
 
 ## Configuration
 
-The first thing to do once you see the generic 'Farmer' or 'Harvester' appear in the Farmr dashboard after initialization by a Machinaris worker above is to configure it.  With the generic name selected along the left-side of the Farmr dashboard, click the Setup icon in the top-right.
+The first thing to do once you see the generic 'Farmer' or 'Harvester' appear in the Farmr dashboard after initialization by a Machinaris worker above is to configure it.  With the generic name selected along the left-side of the Farmr dashboard, click the Setup icon in the top-right to view the Settings dialog:
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_configuration.png)
 
-Some recommended updates:
+Some recommended configuration updates:
 * Change the generic 'Farmer' or 'Harvester' name to hostname of your Machinaris worker.
 * If this is a Chia or Chives worker, then enable 'Plot Notifications' and 'Drive Notifications'.  Don't turn these on very each fork container as you will likely get duplicated alerts.
 * Choose your preferred currency conversion.
