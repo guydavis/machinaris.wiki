@@ -16,7 +16,7 @@ Then copy this Farmr ID value, including the fork currency symbol on the end, in
 
 ![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_add_device.png)
 
-**NOTE:** Due to the way the `farmr` binary continually terminates itself until the Device ID is linked to an account on Farmr.net, you need to **restart the Machinaris container** to get `farmr` submitting reports consistently, to appear in the dashboard.  Please be patient before submitting defects related to Farmr.net.
+**NOTE:** Due to the way the `farmr` binary terminates itself until the Device ID is linked to an account on Farmr.net, you need to **restart the Machinaris container** to get `farmr` submitting reports consistently and to appear in the dashboard.  Please be patient before submitting defects related to Farmr.net.
 
 ![Worker](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farmr_xfx_dashboard.png)
 
