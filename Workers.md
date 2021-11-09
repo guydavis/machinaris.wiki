@@ -50,14 +50,8 @@ With multiple Machinaris plotters on your LAN, you can configure and control the
 
 # My network has no local DNS, can I use IPs to connect workers?
 
-While Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, it is possible to override this behavior when launching Machainaris.  If you pass `-e worker_address=IP_ADDRESS` where IP_ADDRESS is a routable address within your LAN (or VLAN if using VPN), then a common DNS shouldn't be needed as Machinaris systems will reach that worker by the IP, not an un-routable hostname.
-
-For example, on Linux, to launch a harvester+plotter at 192.168.1.120 connecting to the controller at 192.168.1.103:
-```
-docker run -d --name=machinaris -e mode=harvester+plotter -d -t -h $(hostname -s) -e controller_host=192.168.1.103 -e worker_address=192.168.1.120 -p 8926:8926 -p 8927:8927 -e TZ="America/Edmonton" -e farmer_address=FARMER_HOST -e farmer_pk=YOUR_FARMER_PK -e pool_pk=YOUR_POOL_PK -v ~/.machinaris:/root/.chia:rw -v /path/to/temp:/plotting:rw -v /path/to/plots:/plots:rw ghcr.io/guydavis/machinaris
-```
-API requests sent between the controller and worker should then all use these IP addresses, bypassing the need for a DNS lookup.  Don't forget to [copy your `farmer_ca` SSL certs into place](https://github.com/guydavis/machinaris/wiki/Docker#harvester-only) before launching though!
+While the Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, I discovered that most don't have a functional DNS on their LAN. As such, please ensure you use the IP addresses for environment variables (`farmer_address`, `controller_host` and `worker_address`) when you create your worker's docker-compose.yml on the Workers page of the WebUI.
 
 # What communication happens between controller and workers?
 
-All controllers and workers are running a REST-API server on port tcp/8927.  In general, workers submit their own status (farm/plotting/plots/etc) to their controller's API endpoint.  As well, the controller can send commands to a worker at their API endpoint, to start/stop plotting, view logs, etc.  Currently, there is no authentication of these endpoints as it is intended for ease-of-use on a home LAN.  As such, you mustn't expose these ports outside your LAN or VLAN, particularly not to the public Internet.
+All controllers and workers are running a REST-API server on port tcp/8927.    In general, workers submit their own status (farm/plotting/plots/etc) to their controller's API endpoint.  As well, the controller can send commands to a worker at their API endpoint, to start/stop plotting, view logs, etc.  Currently, there is no authentication of these endpoints as it is intended for ease-of-use on a home LAN.  As such, you mustn't expose these ports outside your LAN or VLAN, particularly not to the public Internet.
