@@ -2,7 +2,7 @@ Welcome to the Machinaris wiki!  Building upon the [official Chia™ binaries](h
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_home.png)
 
-Powerful plotters like [Madmax](https://github.com/guydavis/machinaris/wiki/MadMax) and [Bladebit](https://github.com/guydavis/machinaris/wiki/Bladebit) are also included, along with [Flax](https://github.com/guydavis/machinaris/wiki/Flax) for double-farming!
+Powerful plotters like [Madmax](https://github.com/guydavis/machinaris/wiki/MadMax) and [Bladebit](https://github.com/guydavis/machinaris/wiki/Bladebit) are also included, along with various [forks](https://github.com/guydavis/machinaris/wiki/forks) for double-farming!
 
 # Getting Started
 
