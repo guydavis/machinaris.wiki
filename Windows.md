@@ -75,6 +75,7 @@ docker exec -it machinaris bash
 apt-get update && apt-get install -y cifs-utils vim
 cd /mnt && mkdir /mnt/mynas
 mount -t cifs -o username=myuser,password=mypass //192.168.1.129/data /mnt/mynas
+chia plots add -d /mnt/mynas/myplots
 ```
 Then, assuming plots are found at `/mnt/mynas/myplots`, just add that path to the `plots_dir` environment variable so it is used on each restart.  NOTE: If this approach works for you, then we can look at scripting an automatic mounting during container start to avoid typing above each time.  Please let me know!
 
