@@ -49,4 +49,15 @@ An native Machinaris plot manager for Windows is *coming soon* which will execut
 
 ## Network Share Access
 
-Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So if you are running Machinaris on Windows and using volumes on a remote NAS, then the plots won't be visible, so can't be farmed.  A potential workaround is to use a named volume as [this Synology NAS user did](https://www.reddit.com/r/sonarr/comments/nk8nij/windows_docker_wsl2_unable_to_mount_network_drive/gzc5xhd?utm_source=share&utm_medium=web2x&context=3).
+Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So if you are running Machinaris on Windows and using volumes on a remote NAS, then the plots won't be visible, so can't be farmed.  
+
+Workaround is to [mount the CIFS](https://forums.docker.com/t/best-solution-to-mount-a-windows-share-within-a-container/65424/10) share inside the Machinaris container when started:
+```
+docker exec -it machinaris bash
+apt-get update && apt-get install -y cifs-utils vim
+cd /mnt && mkdir /mnt/mynas
+mount -t cifs -o username=myuser,password=mypass //192.168.1.129/data /mnt/mynas
+```
+Then, assuming plots are found at `/mnt/mynas/myplots`, just add that path to the `plots_dir` environment variable so it is used on each restart.  NOTE: If this approach works for you, then we can look at scripting an automatic mounting during container start to avoid typing above each time.  Please let me know!
+
+NOT TESTED: Another potential workaround is to use a named volume as [this Synology NAS user did](https://www.reddit.com/r/sonarr/comments/nk8nij/windows_docker_wsl2_unable_to_mount_network_drive/gzc5xhd?utm_source=share&utm_medium=web2x&context=3).
