@@ -4,7 +4,7 @@ While the default installation of Machinaris is [standalone](https://github.com/
 
 ![Workers](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
-NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 6885 (Flax), 8926 or 8927 at your router.  **Ports 8447, 6885, 8926 and 8927 should NOT be available to the public Internet!**
+NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 8926 or 8927 at your router.  **Ports 8447, 8926 and 8927 should NOT be available to the public Internet!**
 
 # Launching
 
