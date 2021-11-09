@@ -51,7 +51,7 @@ An native Machinaris plot manager for Windows is *coming soon* which will execut
 
 Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So if you are running Machinaris on Windows and using volumes on a remote NAS, then the plots won't be visible, so can't be farmed.  
 
-Workaround is to [mount the CIFS](https://forums.docker.com/t/best-solution-to-mount-a-windows-share-within-a-container/65424/10) share inside the Machinaris container when started.  First, edit the docker-compose.yml to include these `cap_add` lines after the ports definitions:
+Workaround is to [mount the CIFS share](https://forums.docker.com/t/best-solution-to-mount-a-windows-share-within-a-container/65424/10) inside the Machinaris container when started.  First, edit the docker-compose.yml to include these `cap_add` lines after the ports definitions:
 
 ```
         environment:
