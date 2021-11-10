@@ -121,10 +121,12 @@ plotting:
 
         # The madmax plotter: https://github.com/madMAx43v3r/chia-plotter
         madmax:
+                k: 32                 # Default is 32 for Chia, but can do 33 or 34. Use 29,30,31 for Chives
                 n_threads: 4          # Default is 4, SLOWLY crank up if you have many cores
                 n_buckets: 256        # Default is 256
                 n_buckets3: 256       # Default is 256
-                n_rmulti2: 1          # Default is 1 
+                n_rmulti2: 1          # Default is 1
+                network_port: 8444    # Default is 8444, but use 9699 for Chives
 
         bladebit:
                 # BladeBit plotter: https://github.com/harold-b/bladebit
