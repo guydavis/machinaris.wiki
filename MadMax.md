@@ -138,7 +138,20 @@ WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max
 
 # Advanced Usage
 
-Here are some advanced settigs for Madmax:
+Here are some advanced settigs for Madmax.
+
+## N-plots
+
+While the default behavior is for Plotman (manager) to invoke Madmax in an infinite loop, asking for a single plot each time, it is possible to have Plotman ask Madmax to make exactly N plots.
+
+Set a `n: X` value under the `madmax:` section of Setting | Plotting page.  Only use case is:
+1. You have a drive where you know want exactly X more plots made, let it run overnight, no failed attempts due to lack of space.
+1. You set n: X, then start Plotman.
+1. Plotman invokes Madmax with n of X.  Madmax starts plotting.
+1. You immediately stop Plotman and remove the n from your Settings | Plotting page, returning to 1 at a time (infinitely).
+1. With Plotman stopped, Madmax will plot those X plots then stop itself.  Another run of Madmax won't be started.
+
+The downside is that Plotman will log those X plots as if it was one long job, which messes a bit with stats.  No big deal though.
 
 ## Chives
 
