@@ -31,7 +31,7 @@ If you created more than one PlotNFT (not required), then Machinaris cannot auto
 
 On the Settings | Pools page, select the PlotNFT you want to use, then copy its **P2 singleton address** from the Settings | Pools page and paste it into the `pool_contract_address` key in your Plotting settings.  **You must then review and Save this replacement to your Plotting settings!**
 
-Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to March 2019.
+Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to original Chia mainnet launch.
 
 To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
