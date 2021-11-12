@@ -22,3 +22,13 @@ These blockchains are different from the Chia blockchain, in that they use their
 Also, the default Settings | Plotting page for these forks use different configuration settings which emphasize the use of the `madmax` plotter at smaller `k` sizes such as `k29`, `k30`, and `k31`.
 
 * [[Chives]] - port-forward: tcp/9699
+
+# FAQ
+
+## How do I test port-forwards?
+
+You can use the Machinaris WebUI - Connections page, select the fork's tab, then click 'Check Port Forward' button.
+
+## How do I add connections?
+
+To speed up your initial sync of a fork, you can use the Machinaris WebUI - Connections page, select the fork's tab, then enter an IP:PORT and click 'Add Connection' button.  You can find nodes on a network to connect to on the fork's Discord server or on the fork's page at [XchForks.com](https://xchforks.com/)
