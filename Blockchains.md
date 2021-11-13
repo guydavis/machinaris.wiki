@@ -1,5 +1,7 @@
 The blockchain (and wallet) databases are 
 
+## Blockchain Sync
+
 ## Blockchain Import
 
 Alternatively, for users migrating to Machinaris from another Chia installation, it is possible to use your synced blockchain database instead.  After initially launching Machinaris the first time, just stop the `machinaris` container and then:
