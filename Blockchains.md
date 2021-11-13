@@ -27,4 +27,8 @@ NOTE: This often works, but is *not* guaranteed to work.  In particular, your da
 
 A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  Various [blockchain enthusiast groups](https://chiaforksblockchain.com/) offer these fully synced databases.  However, like any Internet file download, there are risks with this approach.  
 
-NOTE: By choosing 'Download New' for the 'Initial Blockchain' choice, you are acknowledging you understand and accept these risks. 
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download_progress.png)
+
+NOTE: By choosing 'Download New' for the 'Initial Blockchain' choice, you are acknowledging you understand and accept these risks.
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download.png)
