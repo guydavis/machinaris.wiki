@@ -114,15 +114,6 @@ secrets:
 ```
 You can even use a separate read-only volume to mount just your mnemonic.txt at startup.  For example, if your mnemonic is in ~/keyfile on your host, then pass `-v ./keyfile:/root/.chia/mnemonic.txt:ro`
 
-## Blockchain Import
-
-Alternatively, for users migrating to Machinaris from another Chia installation, it is possible to use your synced blockchain database instead.  After initially launching Machinaris the first time, just stop the `machinaris` container and then:
-```
-rm -rf ~/.machinaris/mainnet/
-cp /path/to/your/mainnet  ~/.machinaris/
-```
-Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
-
 ## Persistent Keys
 
 As an advanced user, if you would prefer to not provide a mnemonic phrase, then you are welcome to manage keys yourself.  This could include importing a keyring or performing other actions at the CLI.  To have Machinaris skip over any key management, simply set the `keys` environment variable to `persistent` and restart the container.
