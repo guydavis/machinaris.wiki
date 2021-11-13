@@ -9,7 +9,7 @@ When starting with a fresh install of Machinaris, there are 3 ways to get your b
 
 The default option to sync a blockchain database from the start of the chain, the standard sync proceeds by connecting to peers on the network, each providing small parts of the overall blockchain as it grows. This is much like the bittorrent protocol allows file downloads.  Once fully synced and farming, this is also how the fullnode stays synced as transactions are added to the blockchain.
 
-NOTE: This is the safest way to sync your blockchain.  It can take days to complete from scratch, particuarly for the large Chia blockchain.
+NOTE: This is the safest way to sync your blockchain. However, it can *take days to complete* from scratch, particuarly for the large Chia blockchain.
 
 
 ## Blockchain Import
@@ -25,4 +25,6 @@ NOTE: This often works, but is *not* guaranteed to work.  In particular, your da
 
 ## Blockchain Download
 
-An alternative is for Machinaris to download a fully synced blockchain database automatically on first launch.  
+A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  Various [blockchain enthusiast groups](https://chiaforksblockchain.com/) offer these fully synced databases.  However, like any Internet file download, there are risks with this approach.  
+
+NOTE: By choosing 'Download New' for the 'Initial Blockchain' choice, you are acknowledging you understand and accept these risks. 
