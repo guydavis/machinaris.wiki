@@ -16,7 +16,7 @@ Most users will want to run a full-node with all services started and full-funct
 
 ## Network Share Access
 
-Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So, if you have hold your plots on a remote share (such as a NAS), then the [Launch Wizard](https://www.machinaris.app/) allows you to mark a Windows volume as "Remote".  In that case, the remote share is mounted inside the Machinaris container using the CIFS library upon startup.
+Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So, if you hold your plots on a remote share (such as a NAS), then the [Launch Wizard](https://www.machinaris.app/) allows you to mark a Windows volume as "Remote".  In that case, the remote share is mounted inside the Machinaris container using the CIFS library upon startup.
 
 ![Remote](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_remote_share.png)
 
