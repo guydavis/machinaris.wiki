@@ -14,6 +14,23 @@ You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) in
 
 Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
+## Network Share Access
+
+Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So, if you have hold your plots on a remote share (such as a NAS), then the [Launch Wizard](https://www.machinaris.app/) allows you to mark a Windows volume as "Remote".  In that case, the remote share is mounted inside the Machinaris container using the CIFS library upon startup.
+
+![Remote](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_remote_share.png)
+
+Note the `remote_mounts` environment variable containing remote shares and their local mount paths.
+
+![Remote](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_remote_compose.png)
+
+In this case, the remote share and mount point of "//192.168.1.129/data" is passed into the container, to be mounted as a CIFS share internally using Samba. You MUST save the mounting credentials for your remote share into a new `~/.machinaris/smbcredentials.txt` file.  This must contain a username, password, and optionally a `domain`.  Here are some example contents:
+
+```
+username=myusername
+password=mypassword
+```
+
 ## Other Modes
 
 A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvesterplotter) instead.
@@ -45,38 +62,3 @@ Docker on Windows offers much slower disk i/o than a Linux system.  Not a big de
 * Machinaris WebUI -> Settings | Pools page, copy your `Pool contract address` value.  Use as `-c` parameter to `chia_plot.exe`
 
 An native Machinaris plot manager for Windows is *coming soon* which will execute `chia_plot.exe` via the Machinaris WebUI | Plotting page.  This will be the final solution to speed up plotting on Windows using Machinaris.
-
-
-## Network Share Access
-
-Docker on Windows won't allow a container such as Machinaris to list the contents of a remote network share (even a mapped drive letter).  So if you are running Machinaris on Windows and using volumes on a remote NAS, then the plots won't be visible, so can't be farmed.  
-
-Workaround is to [mount the CIFS share](https://forums.docker.com/t/best-solution-to-mount-a-windows-share-within-a-container/65424/10) inside the Machinaris container when started.  First, edit the docker-compose.yml to include these `cap_add` lines after the ports definitions:
-
-```
-        environment:
-            ...
-            - plots_dir: /mnt/mynas/myplots
-        ...
-        ports: 
-            - 8926:8926 
-            - 8927:8927 
-            - 8444:8444 
-            - 8447:8447
-        cap_add:
-            - SYS_ADMIN
-            - DAC_READ_SEARCH
-```
-
-Change the plots_dir variable to match the mount steps, performed below on each container start:
-
-```
-docker exec -it machinaris bash
-apt-get update && apt-get install -y cifs-utils vim
-cd /mnt && mkdir /mnt/mynas
-mount -t cifs -o username=myuser,password=mypass //192.168.1.129/data /mnt/mynas
-chia plots add -d /mnt/mynas/myplots
-```
-Then, assuming plots are found at `/mnt/mynas/myplots`, just add that path to the `plots_dir` environment variable so it is used on each restart.  NOTE: If this approach works for you, then we can look at scripting an automatic mounting during container start to avoid typing above each time.  Please let me know!
-
-NOT TESTED: Another potential workaround is to use a named volume as [this Synology NAS user did](https://www.reddit.com/r/sonarr/comments/nk8nij/windows_docker_wsl2_unable_to_mount_network_drive/gzc5xhd?utm_source=share&utm_medium=web2x&context=3).
