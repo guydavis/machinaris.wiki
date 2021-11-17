@@ -37,4 +37,6 @@ To speed up your initial sync of a fork, you can use the Machinaris WebUI - Conn
 
 Each Machinaris fullnode container for a given blockchain fork will need between 2-4 GB of memory to participate in that blockchain's network.  Please see [this discussion](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1054045). 
 
-Based on your available compute resources, you should pick only the forks (above) you want to run. Please note that one can deploy the Machinaris fullnode for forks such as Flax, Flora, Cactus, etc. on machines other than the main Machinaris controller (aka Chia fullnode).  It's *not* necessary for the fullnode containers to all run on the same machine. Just set the `controller_host` env var of the fullnode fork container to point to the main Machinaris controller.
+Based on your available compute resources, you should pick only the forks (above) you want to run. 
+
+Please note that one can deploy the Machinaris fullnode for forks such as Flax, Flora, Cactus, etc. on machines other than the main Machinaris controller (aka Chia fullnode).  It's *not* necessary for the fullnode containers to all run on the same machine. Just set the `controller_host` env var of the fullnode fork container to point to the main Machinaris controller.
