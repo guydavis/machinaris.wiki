@@ -32,3 +32,9 @@ You can use the Machinaris WebUI - Connections page, select the fork's tab, then
 ## How do I add connections?
 
 To speed up your initial sync of a fork, you can use the Machinaris WebUI - Connections page, select the fork's tab, then enter an IP:PORT and click 'Add Connection' button.  You can find nodes on a network to connect to on the fork's Discord server or on the fork's page at [XchForks.com](https://xchforks.com/)
+
+## How much memory is required?
+
+Each Machinaris fullnode container for a given blockchain fork will need between 2-4 GB of memory to participate in that blockchain's network.  Please see [this discussion](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1054045). 
+
+Based on your available compute resources, you should pick only the forks (above) you want to run. Please note that one can deploy the Machinaris fullnode for forks such as Flax, Flora, Cactus, etc. on machines other than the main Machinaris controller (aka Chia fullnode).  It's *not* necessary for the fullnode containers to all run on the same machine. Just set the `controller_host` env var of the fullnode fork container to point to the main Machinaris controller.
