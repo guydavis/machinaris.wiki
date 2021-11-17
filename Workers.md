@@ -8,7 +8,7 @@ NOTE: This is NOT intended for management of multiple instances at different geo
 
 # Launching
 
-First, you'll need a Machinaris controller/full-node running.  Then you can launch workers such as 'harvester', 'plotter', 'harvester+plotter'.  When you add blockchain [[Forks]] to your farm, you will first launch that fork's full-node.
+First, you'll need a Machinaris controller/full-node running.  Then you can launch workers such as 'harvester', 'plotter', 'harvester+plotter'.  When you later add blockchain [[Forks]] to your farm, you will first launch that fork's full-node.
 
 ## Controller
 
