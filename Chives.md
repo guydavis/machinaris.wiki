@@ -28,6 +28,8 @@ To see only Chives plots, simply enter 'chives' in the Search box on the top-rig
 
 *Known Issue*: Due to the age of Chives codebase, harvester reporting to the fullnode is weak.  Therefore, if you want a real "Estimated Time to Win" on the Chives view of the Summary page, you must place at least one Chives plot on the fullnode itself. If all your Chives plots are on harvesters, with an empty fullnode, then ETW will be inaccurately listed as 'Now'. 
 
+*NOTE*: Because Chives plots are different than Chia plots, the [Machinaris Wizard](https://www.machinaris.app) suggests putting Chives plots into a child folder (named `chives`) within your Chia plot folders.  This is a good default, but can be confusing for some existing Chives users who are bringing their own plots.  Please double-check your `plots_dir` environment variable for the `machinaris-chives` container.  
+
 ## Alerts Page
 
 When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com/martomi/chiadog).
