@@ -1,0 +1,17 @@
+# Hot Wallet
+
+# Cold Wallets
+
+All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
+
+[![Digital Spaceport](https://img.youtube.com/vi/rPCpckrTq4c/0.jpg)](https://www.youtube.com/watch?v=rPCpckrTq4c)
+
+- [Chia - Official Cold Wallet Guidance](https://github.com/Chia-Network/chia-blockchain/wiki/Chia-Keys-Management#2-keys-farming-key--cold-storage-key)
+- [Some steps to test a Cold Wallet](https://chiaforum.com/t/incident-cold-wallet-self-pooling/9959/16)
+
+Note: To display all your wallet balances (both hot and cold), you can add your Cold Wallet Address to the Wallets page of the Machinaris WebUI.  This will ensure your cold wallet balance is included in the "Wallet Balance" amount on the Summary page.
+
+# Useful tools:
+* [Nucle](https://wallet.nucle.io/) - in a web browser
+* [Light Wallet](https://www.reddit.com/r/chia/comments/qvczbk/light_wallet_beta_is_available/) - on your desktop
+* [Chiew](https://play.google.com/store/apps/details?id=org.vrebac.chiew&hl=en_CA&gl=US) - on your phone
