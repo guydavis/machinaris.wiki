@@ -1,5 +1,7 @@
 # Hot Wallet
 
+The standard wallet running within the Machinaris container is used by the Chia full-node services.  Details are available on the [[Keys]] and Wallets pages of the Machinaris WebUI.  This wallet is tied to your mnenomic phrase.
+
 # Cold Wallets
 
 All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
