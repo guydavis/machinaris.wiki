@@ -132,10 +132,13 @@ Additional details on Plotman configuration are available at that [project's wik
 
 ## Autoplot
 
-After you have configured your plotting with Machinaris, you can add the AUTO_PLOT environment variable to have plotting begin automatically each time the container is started:
+After you have configured your plotting with Machinaris, you can add the AUTO_PLOT environment variable, to the `environment:` section, to have plotting begin automatically each time the container is started:
 
 ```
- -e AUTO_PLOT=true
+        environment:
+            ...
+            - AUTO_PLOT=true
+            ...
 ```
 
 # Plotting View
