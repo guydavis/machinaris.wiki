@@ -25,7 +25,7 @@ docker-compose up -d --force-recreate
 
 ### Downgrading
 
-To downgrate to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:test` to `:latest` (for example), then:
+To downgrade to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:test` to `:latest` (for example), then:
 ```
 docker-compose stop
 docker-compose rm -f
