@@ -13,6 +13,27 @@ The following image tags will be available:
 * *TEST*: `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff.
 * *DEVELOP*: `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break!
 
+### Upgrading
+
+To upgrade to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:latest` to `:test` (for example), then:
+```
+docker-compose stop
+docker-compose rm -f 
+docker-compose pull
+docker-compose up -d --force-recreate
+```
+
+### Downgrading
+
+To downgrate to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:test` to `:latest` (for example), then:
+```
+docker-compose stop
+docker-compose rm -f
+rm -f ~/.machinaris*/machinaris/dbs/machinaris.db 
+docker-compose pull
+docker-compose up -d --force-recreate
+```
+
 ## Code Branches
 * *LATEST*: Built from the `main` branch. <-- Receives only final commits - stable and fully tested.
 * *TEST*: Built from the `integration` branch.  <-- Devs, fork and pull request off this branch for fixes and enhancements.
