@@ -70,4 +70,12 @@ rm -rf ~/.machinaris-flax/mainnet
 
 You should start seeing the various forks rotate thru on the Summary page of your Machinaris WebUI.
 
-NOTE: If you see duplication on the Workers page, simply select all rows and click Prune Selected.  All recent status will deleted, but within about 10 minutes, active workers will report back in.  However, the stale workers will stay pruned.
+NOTE: If you see duplication on the Workers page, simply select all rows and click Prune Selected.  All recent status will deleted, but within about 10 minutes, active workers will report back in.  However, the stale workers will stay pruned.  You can also delete the machinaris.db if needed: 
+
+```
+docker-compose stop
+docker-compose rm -f
+rm -f ~/.machinaris*/machinaris/dbs/machinaris.db 
+docker-compose pull
+docker-compose up -d --force-recreate
+```
