@@ -12,7 +12,6 @@ Even Chia portable plots (aka NFT) can be farmed on these blockchains.  Keep in 
 * [[Flora]] - port-forward: tcp/18644
 * [[HDDCoin]] - port-forward: tcp/28444
 * [[NChain]] - port-forward: tcp/58445
-* [[Silicoin]] - port-forward: tcp/22222
 * [[Staicoin]] - port-forward: tcp/1999
 * [[Stor]] - port-forward: tcp/8668  
 
