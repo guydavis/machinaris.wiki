@@ -14,6 +14,7 @@ All Chia users, including all Machinaris users, are strongly encouraged to creat
 Note: To display all your wallet balances (both hot and cold), you can add your Cold Wallet Address to the Wallets page of the Machinaris WebUI.  This will ensure your cold wallet balance is included in the "Wallet Balance" amount on the Summary page.
 
 # Other Wallets:
+While Machinaris does a good job of providing a read-only display of your current wallets status, please use the following for interactive usage of wallets, including creating transactions:
 * [Nucle](https://wallet.nucle.io/) - in a web browser
 * [Light Wallet](https://www.reddit.com/r/chia/comments/qvczbk/light_wallet_beta_is_available/) - on your desktop
 * [Chiew](https://play.google.com/store/apps/details?id=org.vrebac.chiew&hl=en_CA&gl=US) - on your phone
