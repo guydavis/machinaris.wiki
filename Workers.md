@@ -12,7 +12,11 @@ First, you'll need a Machinaris controller/full-node running.  Then you can laun
 
 ## Controller
 
-As with standalone, one full-node instance of Machinaris should be running as controller for your network. Use the [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) to create a Docker Run or Docker Compose command for your system. 
+As with standalone, one full-node instance of Machinaris should be running as controller for your network. This controller will be the Chia full-node as well.  Use the [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) to create a Docker Run or Docker Compose command for your system. 
+
+By default, a Machinaris full-node includes the ability to plot as an out-of-the-box all-in-one solution.  However, if you only plot on other systems, you can specifically **disable** the Madmax and Bladebit plotters by passing these environment variables:
+* bladebit_skip_build=true 
+* madmax_skip_build=true
 
 ## Plotter
 
