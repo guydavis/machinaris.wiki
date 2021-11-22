@@ -31,4 +31,5 @@ Installation instructions are available for many platforms:
 * [[Forks]]: Multi-farming the same plots on other blockchains too.
 * [[Proxying|Nginx]]: Exposing Machinaris WebUI behind a [Nginx web server](https://www.nginx.com/), such as [SWAG](https://blog.linuxserver.io/2020/08/21/introducing-swag/).
 * [[Monitoring]]: Advanced dashboards for additional insight into your farm, including Farmr and Grafana.
+* [[Scaling]]: Deployment on hundreds workers (forks), harvesting many tens of thousands of plots, totaling many petabytes of storage.
 * [[Hardware]]: Tips on hardware configuration for Machinaris specifically and Chia in general.
