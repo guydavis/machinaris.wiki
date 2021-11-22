@@ -1,4 +1,4 @@
-Machinaris primary goal is to be an all-one-solution that allows easy farming and plotting through control and monitoring of your entire farm.  
+Machinaris' primary goal is to be an all-one-solution that allows easy farming and plotting through control and monitoring of your entire farm.  
 * For many, their entire farm may be a single [[Docker]] container running just the Chia blockchain on a bit of spare drive space.  
 * Others may add workers farming the same plots to additional [[forks]] such as [[Flax]] and [[HDDCoin]].  
 * They may increase their plotting speed by controlling other [[workers]] on their LAN.
