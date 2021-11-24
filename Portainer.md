@@ -2,7 +2,9 @@
 
 Machinaris runs well on Portainer, however unlike the streamlined [`docker-compose`](https://www.machinaris.app) approach, additional work is required within Portainer.
 
-Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command. You'll want to map this command to Portainer launch configuration.  Oone MUST ensure they launch only the main `machinaris` container first on initial setup.  Do not allow Portainer to randomly launch any container in an unordered fashion.  This means leaving the [[forks]] containers off on initial setup.
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command. You'll want to map this command to Portainer launch configuration.  
+
+You MUST ensure they launch only the main `machinaris` container first on initial setup.  Do not allow Portainer to randomly launch any container in an unordered fashion.  This means leaving the [[forks]] containers off on initial setup.
 
 Check out this great video from [Digital Spaceport](https://www.youtube.com/channel/UCiaQzXI5528Il6r2NNkrkJA) for installing Machinaris in Portainer on Ubuntu:
 
