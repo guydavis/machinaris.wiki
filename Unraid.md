@@ -32,6 +32,36 @@ NOTE: By default, Machinaris is configured to run as a full-node with all servic
 
 ![AppsTab](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_mode_variable.png)
 
+To obtain the values needed for the manual configuration below, visit the Workers page of your Machinaris WebUI and click the 'New Worker' button.  Complete the form to generate a `docker-compose.yml`.  While the Unraid Community Apps approach can't use a docker-compose.yml directly, you can see the `environment` ==> Variable, the `volumes` ==> Path, and `ports` ==> Port mappings that will be needed.
+
+### Harvester
+
+If you wish to run as a Harvester worker by modifying the default Fullnode template from Unraid Community Apps, please ensure you add/edit the following in the Docker configuration:
+
+* VARIABLE: mode: must be 'harvester' all lower-case
+* VARIABLE: farmer_address: must be the IP of your fullnode farming system
+* VARIABLE: farmer_port: must be the farming port on your fullnode system.  For example, Chia is 8447, each fork is different.
+* VARIABLE: controller_host: must be the IP of your controller system (Chia fullnode), *probably* the same as farmer_address
+* VARIABLE: worker_address: must be the IP of the new Harvester worker system
+* VARIABLE: worker_api_port: must be the API port of the new Harvester worker system (8927 for Chia, each for is different).
+* PORT: worker_port: must the actual PORT ingress allowed so Unraid binds the `worker_api_port` for listening.
+
+### Plotter
+
+* VARIABLE: mode: must be 'plotter' all lower-case
+* VARIABLE: farmer_pk: should be your farming key from [[Keys]] page. 
+* VARIABLE: pool_pk OR pool_contract_adddress: should be your plotting key.  See [[Keys]] or "Settings | Pools" page.
+* VARIABLE: controller_host: must be the IP of your controller system (Chia fullnode), *probably* the same as farmer_address
+* VARIABLE: worker_address: must be the IP of the new Harvester worker system
+* VARIABLE: worker_api_port: must be the API port of the new Harvester worker system (8927 for Chia, each for is different).
+* PORT: worker_port: must the actual PORT ingress allowed so Unraid binds the `worker_api_port` for listening.
+
+### Harvester,Plotter
+
+A worker can be both a harvester and plotter at the same time, combining all Variables and Ports above:
+
+* VARIABLE: mode: should be 'harvester,plotter' all lower-case
+
 # Post-Install Configuration
 
 Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Docker#post-install-configuration) steps.
