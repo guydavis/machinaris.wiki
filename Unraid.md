@@ -22,6 +22,33 @@ Check out this great video from [Digital Spaceport](https://www.youtube.com/chan
 
 [![Digital Spaceport](https://img.youtube.com/vi/nKM8f9vUdNs/0.jpg)](https://www.youtube.com/watch?v=nKM8f9vUdNs?t=563)
 
+## RAM Disk
+
+If plotting with [[Bladebit]] or [[Madmax]], a RAM disk is very useful.  For Bladebit, a 416 GB RAM disk is required.  For Madmax, a 110 GB RAM disk is recommended, but not required.
+
+On Unraid to create a ram disk, first install the "User Scripts" plugin from Community Apps. Then go to Settings tab, "User Scripts" and create a new script, named 'plottng' or similar:
+
+```
+#!/bin/bash
+mkdir -p /tmp/plotting2
+chmod -R 777 /tmp/plotting2
+mount -t tmpfs -o size=110g tmpfs /tmp/plotting2
+echo 'Completed mount of RAM disk at /tmp/plotting2'
+```
+Set this script to run "At First Array Start Only", as you only need to have this RAM disk mounted immediately after boot of our Unraid server.
+
+Then edit the Machinaris docker configuration in Unraid Docker tab, add new Path configuration like this:
+
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-ram_disk.png)
+
+This will map the `/tmp/plotting2` RAM disk to the `/plotting2` path inside the container.  Restart Machinaris (Chia or Chives) container(s).
+
+Then in Machinaris WebUI, switch to Settings | Plotting page, find the config for your plotting system (either Chia or Chives), scroll down to the line:
+```
+        # tmp2: /plotting2
+```
+and uncomment (remove the hash character) to tell Madmax or Bladebit to use this `/plotting` RAM disk path for the temp2 location during plotting.  Save the settings, switch to Plotting page, and start plotting.
+
 ## Multiple Plot Directories
 
 You can specify more than one directory/drive holding plots by [following this guide](https://github.com/guydavis/machinaris/wiki/FAQ#farming).
