@@ -35,7 +35,7 @@ chmod -R 777 /tmp/plotting2
 mount -t tmpfs -o size=110g tmpfs /tmp/plotting2
 echo 'Completed mount of RAM disk at /tmp/plotting2'
 ```
-Set this script to run "At First Array Start Only", as you only need to have this RAM disk mounted immediately after boot of our Unraid server.
+Run the script directly once and verify the path is created on your Unraid.  Set this script to run "At First Array Start Only", as you only need to have this RAM disk mounted immediately after boot of our Unraid server.
 
 Then edit the Machinaris docker configuration in Unraid Docker tab, add new Path configuration like this:
 
