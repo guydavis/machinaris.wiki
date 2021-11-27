@@ -39,7 +39,7 @@ Set this script to run "At First Array Start Only", as you only need to have thi
 
 Then edit the Machinaris docker configuration in Unraid Docker tab, add new Path configuration like this:
 
-![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-ram_disk.png)
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_ram_disk.png)
 
 This will map the `/tmp/plotting2` RAM disk to the `/plotting2` path inside the container.  Restart Machinaris (Chia or Chives) container(s).
 
