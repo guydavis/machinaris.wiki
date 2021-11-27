@@ -26,7 +26,7 @@ Check out this great video from [Digital Spaceport](https://www.youtube.com/chan
 
 If plotting with [[Bladebit]] or [[Madmax]], a RAM disk is very useful.  For Bladebit, a 416 GB RAM disk is required.  For Madmax, a 110 GB RAM disk is recommended, but not required.
 
-On Unraid to create a ram disk, first install the "User Scripts" plugin from Community Apps. Then go to Settings tab, "User Scripts" and create a new script, named 'plottng' or similar:
+On Unraid to create a ram disk, first install the "User Scripts" plugin from Community Apps. Then go to Settings tab, "User Scripts" and create a new script, named 'ram_disk_plotting' or similar:
 
 ```
 #!/bin/bash
