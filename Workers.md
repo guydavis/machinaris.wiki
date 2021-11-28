@@ -44,20 +44,61 @@ When running, browsing to Machinaris on your Controller instance will show statu
 
 The communication between controller and worker is bi-directional via REST API on port 8927.  Please ensure you have opened the required ports (8926 & 8927) in the firewalls on each computer running Machinaris.  In example above, the worker (gimli) is sending its status to the controller (aragorn), but due to firewall on the worker, the controller shows it as `Connection Refused`.
 
-## Control
+# Control
 
 With multiple Machinaris plotters on your LAN, you can configure and control them from the Plotting page on your Controller instance:
 
 ![Plotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_plotting.png)
 
-## FAQ
+# FAQ
 
-# My network has no local DNS, can I use IPs to connect workers?
+## My network has no local DNS, can I use IPs to connect workers?
 
-While the Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, I discovered that most don't have a functional DNS on their LAN. As such, please ensure you use the IP addresses for environment variables (`farmer_address`, `controller_host` and `worker_address`) when you create your worker's docker-compose.yml on the Workers page of the WebUI.
+While the Workers design was primarily for a home LAN with a shared local DNS resolving all local machine hostnames, I discovered that most don't have a functional DNS on their LAN. As such, please ensure you use *IP addresses* for environment variables (`farmer_address`, `controller_host` and `worker_address`) when you create your worker's docker-compose.yml on the Workers page of the WebUI.
 
-# What communication happens between controller and workers?
+## What communication happens between controller and workers?
 
 All controllers and workers are running a REST-API server on port tcp/8927. To allow multiple fork containers on a single worker, this default port in incremented for each container.  Flax is 8928, N-Chain is 8929, etc.  All of this is generated for you on the Workers page when you click the New Worker button.
 
 In general, workers submit their own status (farm/plotting/plots/etc) to their controller's API endpoint.  As well, the controller can send commands to a worker at their API endpoint, to start/stop plotting, view logs, etc.  Currently, there is no authentication of these endpoints as it is intended for ease-of-use on a home LAN.  As such, you mustn't expose these ports outside your LAN or VLAN, particularly not to the public Internet.
+
+# Troubleshooting
+
+Here are some common tips for troubleshooting connection issues between the controller and workers.
+
+## Worker Missing
+
+If you have launched a Worker (harvester and/or plotter), and after 10-15 minutes still do not see it listed on the Workers page of the Machinaris WebUI, please check the following:
+
+### Environment Variables
+As outlined [above](https://github.com/guydavis/machinaris/wiki/Workers/#what-communication-happens-between-controller-and-workers), please ensure that each worker has the correct environment variables provided to it on container, which allow it to contact the Machinaris controller:
+* `controller_host`: The IP address (not hostname) of the Machinaris controller on your LAN.
+* `farmer_address`: If the worker is a harvester, it must have the address of the full-node which will handle farming.  Normally, this is the same IP address as `controller_host`.
+
+### Verify Startup
+
+Check `docker logs -f machinaris` (or `docker logs -f machinaris-[FORK]`) on the worker system to ensure a clean startup, without launch errors.
+
+### Connect to Controller
+
+Similar to the general [log troubleshooting](https://github.com/guydavis/machinaris/wiki/Troubleshooting#where-are-the-logs) guidance, please check that the `~/.machinaris[-FORK]/machinaris/logs/apisrv.log` file does not have errors about failure to reach the controller.  For example, you can test if a firewall is blocking the worker from registering with the controller by: 
+
+```
+docker exec -it machinaris bash
+curl http://${controller_host}:${controller_api_port}/ping/
+```
+
+Example successful response: 
+```
+root@aragorn:/chives-blockchain# curl http://${controller_host}:${controller_api_port}/ping/
+Pong!
+root@aragorn:/chives-blockchain#
+```
+
+If you don't get a `Pong!` back, then the worker is unable to reach the controller, so it will not be listed on the Workers page.
+
+### Harvester Problems
+
+If a Harvester worker is listed on the Workers page, but does not appear in the "Blockchain Challenges" chart on the Summary page, showing timely responses, then please ensure that certificates were automatically pulled on startup (first launch only).  You *must click New Worker button* on the Machinaris WebUI, then you can delete any old `~/.machinaris*` folders on the harvester, and re-launch Machinaris worker on the harvester.  Follow the log output with `docker logs -f machinaris` to see the certificates come over in a zip bundle, be inflated and imported to Chia.
+
+As well, ensure you have the correct Timezone set for each worker.  If you worker thinks it is hours behind the rest of your farm, then its blockchain challenges will not appear on the Summary page chart.  To check this, browse to Workers page of Machinaris WebUI. Click into the particular worker by name and check `Time on Worker` field.  Is it in the same timezone as rest of your farm?  If not, you have overridden the default `TZ` environment variable automatically provided when using the New Worker wizard.
