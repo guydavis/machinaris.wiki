@@ -62,3 +62,7 @@ Docker on Windows offers much slower disk i/o than a Linux system.  Not a big de
 * Machinaris WebUI -> Settings | Pools page, copy your `Pool contract address` value.  Use as `-c` parameter to `chia_plot.exe`
 
 An native Machinaris plot manager for Windows is *coming soon* which will execute `chia_plot.exe` via the Machinaris WebUI | Plotting page.  This will be the final solution to speed up plotting on Windows using Machinaris.
+
+## Cleaning up WSL2 Disk Space
+
+If you find a large amount (GBs) of space used within C:\Users\USERNAME\AppData\local\Docker\wsl\data\ext4.vhdx, please follow these directions to [shrink the virtual disk](https://nickjanetakis.com/blog/reclaiming-tons-of-diskspace-by-compacting-your-docker-desktop-wsl-2-vm).
