@@ -10,11 +10,11 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 ### Pre-requisites
 
-You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) and `docker-compose` installed. You should be able [run Docker as a regular user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user), no need to `sudo` every docker command.
+You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) and `docker-compose` installed. You should be able [run Docker as a regular user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user), no need to `sudo` every docker command.  Ensure you have at least 40 GB of free space to hold the Chia blockchain (more required for [[Forks]]).  Also, use an SSD to hold the Machinaris appdata (including blockchains) as an HDD will be too slow.  HDDs are great to hold plots though!
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create `docker-compose.yml` file for your system. 
 
 Place the docker-compose.yml you generated from https://www.machinaris.app/ into a folder on your computer, could be in your Home, recommend naming the folder machinaris.  Then open a shell in that folder: 
 ```
