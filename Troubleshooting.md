@@ -66,3 +66,7 @@ Some systems, such as Unraid, may offer a window which enters directly to the in
 ![ContainerCLI](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_container_cli.png)
 
 Once there you can run commands against the `chia`, `plotman`, etc binaries.
+
+## Workers Are Missing
+
+Please see the [worker page](https://github.com/guydavis/machinaris/wiki/Troubleshooting/#worker-missing) for tips on troubleshooting connectivity between workers and the controller.
