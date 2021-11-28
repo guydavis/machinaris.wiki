@@ -10,8 +10,8 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 * You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) and `docker-compose` installed. 
 * Recommend a minimum of 16 GB for a Machinaris controller (full-node).  May need 32 GB+ if you add many [[forks]]. Machinaris harvesters will use less memory than full-nodes, even 4-8GB can work on some hardware.
-* Ensure you have at least 40 GB of free space to hold the Chia blockchain (more required for [[forks]]).  
-* Use an SSD to hold the Machinaris appdata (including blockchains) as an HDD will be too slow.  HDDs are great to hold plots though!
+* Ensure you have at least 40 GB of free space to hold the Chia blockchain... more required for [[forks]].  
+* Use a SSD to hold the Machinaris appdata (including blockchains) as a HDD will be too slow.  HDDs are great to hold plots though!
 
 ## Install and Launching
 
