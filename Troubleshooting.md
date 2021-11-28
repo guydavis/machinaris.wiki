@@ -1,5 +1,7 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
+First off, Machinaris (and Chia blockchains in general) are long-running processes, highly asynchronous in nature.  As such, you must be patient when starting up a Machinaris container and immediately reporting a defect.  Always wait at least 15 minutes after a startup, before re-checking for a concern.  Thanks for your patience!
+
 Here are some common issues encountered by Machinaris users.  Solutions provided below.
 
 ## Where are the logs?
