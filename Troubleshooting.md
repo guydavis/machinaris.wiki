@@ -27,7 +27,7 @@ cd /machinaris
 
 ## Reset Machinaris Database
 
-Machinaris stores recent status in local Sqlite databases, allowing fast page responses.  Nothing in them is critical to keep, as they are re-populated within 10-15 minutes of Machinaris launch with most recent status.  As such,  there are times you may wish to remove them if SQL-related error is presenting.  This will also ensure a clean SQL schema migration to latest.  To do so, try:
+Machinaris stores recent status in local Sqlite databases, allowing fast page responses.  Nothing in them is critical to keep, as they are re-populated within 10-15 minutes of Machinaris launch with most recent status.  As such,  there are times you may wish to remove them if SQL-related error is presenting.  This will also ensure a clean SQL schema migration to latest.  To do so, on Linux and MacOS try:
 
 ```
 docker-compose stop
@@ -36,6 +36,14 @@ rm -f ~/.machinaris/machinaris/dbs/machinaris.db
 docker-compose pull
 docker-compose up -d --force-recreate
 ```
+
+On Windows, use Powershell from within your C:\Users\USERNAME\.machinaris folder.
+
+On Unraid: 
+1. Stop the Machinaris container from Unraid Admin UI | Docker tab.
+2. From the Unraid Console, delete the database file with: `rm -f /mnt/user/appdata/machinaris/machinaris/dbs/machinaris.db`
+3. Start the Machinaris container from Unraid Admin UI | Docker tab.
+4. Wait 10-15 minutes for data to re-populate, then browse to http://UNRAID_TOWER_NAME:8296
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
