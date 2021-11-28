@@ -8,19 +8,24 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 
 ### Pre-requisites
 
-You'll need a recent [Docker](https://www.docker.com/products/docker-desktop) installed.
+* You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) and `docker-compose` installed. 
+* Recommend a minimum of 16 GB for a Machinaris controller (full-node).  May need 32 GB+ if you add many [[forks]]. Machinaris harvesters will use less memory than full-nodes, even 4-8GB can work on some hardware.
+* Ensure you have at least 40 GB of free space to hold the Chia blockchain (more required for [[forks]]).  
+* Use an SSD to hold the Machinaris appdata (including blockchains) as an HDD will be too slow.  HDDs are great to hold plots though!
 
 ## Install and Launching
 
-Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
+Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create `docker-compose.yml` file for your system. 
 
-## Other Modes
+Place the docker-compose.yml you generated from https://www.machinaris.app/ into a folder on your computer, could be in your Home diretory, I recommend naming the folder machinaris.  Then open a shell in that folder: 
+```
+docker-compose config
+docker-compose pull
+docker-compose up -d
+docker logs -f machinaris
+```
 
-A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvesterplotter) instead.
-
-# Post-Install Configuration
-
-Once you have launched Machinaris, be sure to do the following, regardless of which platform you are using. For fullnode (default) and farmer modes, you'll need to either import a key or generate a new one as described below.  Plotter and harvester modes DO NOT require key import or generation (see steps above).
+That config command will check the docker-compose.yml and output an error if problems.  Watch the logs command to ensure a clean startup happens, then browse to http://localhost:8926/.  From there you can run the [Setup](https://github.com/guydavis/machinaris/wiki#getting-started) through the Machinaris WebUI. 
 
 ## Import Key Mnemonic
 
