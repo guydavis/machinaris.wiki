@@ -69,4 +69,4 @@ Once there you can run commands against the `chia`, `plotman`, etc binaries.
 
 ## Workers Are Missing
 
-Please see the [worker page](https://github.com/guydavis/machinaris/wiki/Troubleshooting/#worker-missing) for tips on troubleshooting connectivity between workers and the controller.
+Please see the [worker page](https://github.com/guydavis/machinaris/wiki/Workers/#worker-missing) for tips on troubleshooting connectivity between workers and the controller.
