@@ -23,18 +23,16 @@ cd /machinaris
 ./scripts/start_machinaris.sh
 ```
 
-## Reset my Databases
+## Reset Machinaris Database
 
-Machinaris stores recent status in local Sqlite databases.  Nothing in them is critical to keep, as they are re-populated within a few minutes of Machinaris launch with most recent status.  As such,  there are times you may wish to remove them if SQL-related error is presenting.  This will also ensure a clean SQL schema migration to latest.  To do so, try:
+Machinaris stores recent status in local Sqlite databases, allowing fast page responses.  Nothing in them is critical to keep, as they are re-populated within 10-15 minutes of Machinaris launch with most recent status.  As such,  there are times you may wish to remove them if SQL-related error is presenting.  This will also ensure a clean SQL schema migration to latest.  To do so, try:
 
 ```
-docker stop machinaris
-docker rm machinaris
-cd ~/.machinaris
-mv machinaris/dbs/machinaris.db machinaris/dbs/machinaris.db.bak
-mv machinaris/dbs/stats.db machinaris/dbs/stats.db.bak
-mv chiadog/dbs/chiadog.db chiadog/dbs/chiadog.db.bak
-docker run ...
+docker-compose stop
+docker-compose rm -f
+rm -f ~/.machinaris/machinaris/dbs/machinaris.db
+docker-compose pull
+docker-compose up -d --force-recreate
 ```
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
@@ -60,6 +58,8 @@ First you need to get a shell inside the container, for general Docker users, th
 ```
 docker exec -it machinaris bash
 ```
+
+For the fork containers, please use their name such as `machinaris-flax`, `machinaris-hddcoin`, etc in place of the main `machinaris` container name.
 
 Some systems, such as Unraid, may offer a window which enters directly to the in-container shell.
 
