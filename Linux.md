@@ -16,6 +16,16 @@ You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) an
 
 Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command for your system. 
 
+Place the docker-compose.yml you generated from https://www.machinaris.app/ into a folder on your computer, could be in your Home, recommend naming the folder machinaris.  Then open a shell in that folder: 
+```
+docker-compose config
+docker-compose pull
+docker-compose up -d
+docker logs -f machinaris
+```
+
+That config command will check the docker-compose.yml and output an error if problems.  Watch the logs command to ensure a clean startup happens, then browse to http://localhost:8926/.  From there you can run the [Setup](https://github.com/guydavis/machinaris/wiki#getting-started) through the Machinaris WebUI. 
+
 ## Other Modes
 
 A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvesterplotter) instead.
