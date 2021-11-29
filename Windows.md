@@ -93,4 +93,4 @@ Unfortunately, Docker on Windows does not seem to allow Volume Mounting paths li
 
 ASK: If anyone has an approach to do this with Docker on Windows, please let me know on Discord.
 
-WORKAROUND: Share the drives on your network and [mount them within the Machinaris container](https://github.com/guydavis/machinaris/wiki/Windows#network_share_access) as CIFS shares.
+WORKAROUND: Share the drives on your network and [mount them within the Machinaris container](https://github.com/guydavis/machinaris/wiki/Windows#network-share-access) as CIFS shares.
