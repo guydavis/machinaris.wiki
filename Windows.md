@@ -79,3 +79,18 @@ An native Machinaris plot manager for Windows is *coming soon* which will execut
 ## Cleaning up WSL2 Disk Space
 
 If you find a large amount (GBs) of space used within C:\Users\USERNAME\AppData\local\Docker\wsl\data\ext4.vhdx, please follow these directions to [shrink the virtual disk](https://nickjanetakis.com/blog/reclaiming-tons-of-diskspace-by-compacting-your-docker-desktop-wsl-2-vm).
+
+## Drives Mounted as Folders
+
+Because Windows runs out of drive letters at 26, Microsoft bolted on the ability to mount drive to a folder path within drive letter.  For example: 
+```
+C:\Mounts\DriveA
+C:\Mounts\DriveB
+C:\Mounts\DriveC
+...
+```
+Unfortunately, Docker on Windows does not seem to allow Volume Mounting paths like this, at least not in a way that allows a process in the container to list the plots.  
+
+ASK: If anyone has an approach to do this with Docker on Windows, please let me know on Discord.
+
+WORKAROUND: Share the drives on your network and [mount them within the Machinaris container](https://github.com/guydavis/machinaris/wiki/Windows#network_share_access) as CIFS shares.
