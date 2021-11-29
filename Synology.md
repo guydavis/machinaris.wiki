@@ -24,7 +24,7 @@ Leave network type as Bridge:
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_165404.png)
 
-Leave default ports as shown:
+Set ports as shown, but don't include the rows for 6885 and 6888 as in this old screenshot.  They're needed for the Flax fork below.
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_165725.png)
 
