@@ -38,6 +38,19 @@ Start up Machinaris container and look very closely at:
 
 Also verify farming is starting with `chia farm summary` and wallet is running with `chia wallet show`.
 
+### Machinaris Drive Full
+
+By default, Machinaris stores its appdata (including the full Chia blockchain @ 30 GB) in the $HOME directory of the OS user. So, when creating a `docker-compose.yml` at https://www.machinaris.app, you will see a Volume line like:
+```
+  - ~/.machinaris:/root/.chia
+```
+This tells Machinaris to store its appdata in a folder like `C:\Users\USERNAME\.machinaris`  This will include the full Chia blockchain, so 40 GB or more.  To move this:
+1) Stop all the Machinaris containers.
+2) Move all the  `.machinaris*` folders from C:\Users\USERNAME over to D:\machinaris_appdata(for example)
+3) In your `docker-compose.yml` change all occurrences of `~/.machinaris*` to "D:/machinaris_appdata/machinaris*" for example.
+4) Then start up the containers one by one.  
+They should then use the appdata folder on D: drive instead of C:, with nothing in state lost. 
+
 ## Plotting
 
 ### Can I use two (or more) temporary plotting directories?
