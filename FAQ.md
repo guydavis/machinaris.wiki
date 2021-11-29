@@ -44,7 +44,7 @@ By default, Machinaris stores its appdata (including the full Chia blockchain @ 
 ```
   - ~/.machinaris:/root/.chia
 ```
-This tells Machinaris to store its appdata in a folder like `C:\Users\USERNAME\.machinaris`  This will include the full Chia blockchain, so 40 GB or more.  To move this:
+This tells Machinaris to store its appdata in a folder like `C:\Users\USERNAME\.machinaris`. To move this:
 1) Stop all the Machinaris containers.
 2) Move all the  `.machinaris*` folders from C:\Users\USERNAME over to D:\machinaris_appdata(for example)
 3) In your `docker-compose.yml` change all occurrences of `~/.machinaris*` to "D:/machinaris_appdata/machinaris*" for example.
