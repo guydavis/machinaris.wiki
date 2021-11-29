@@ -32,7 +32,7 @@ Most importantly, you must set plots_dir.  DO NOT REMOVE any variables, just lea
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_165943.png)
 
-If running as a harvester, you must set `mode=harvester` and `controller_host` and `farmer_address` to the IP of your Machinaris controller. Also must set `worker_ip_address`.
+If running as a harvester, you must set `mode=harvester` and `controller_host` and `farmer_address` to the IP of your Machinaris controller. Also must set `worker_address`.
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_170203.png)
 
