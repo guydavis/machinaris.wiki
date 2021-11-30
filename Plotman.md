@@ -70,9 +70,18 @@ Under the `plotting` section in the Settings | Plotting page, the `type` attribu
 
 ## Archiving 
 
-Plotman supports optional archiving of completed plots to a plot storage machine running rsync. 
+Plotman supports optional archiving of completed plots either
 
-First, configure your final plot storage server to run an rsync daemon.
+1. To a set of locally mounted drives on the same machine OR
+2. Transfered to a set of drives on another machine running rsync server. 
+
+### Local Archiving
+
+See the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
+
+### Remote Archiving
+
+To use remote archivng, first, configure your final plot storage server to run an rsync daemon.
 
 Example rsyncd.conf for a system with different disks mounted at /mnt/disks as /mnt/disks/plots1, /mnt/disks/plots2, etc.
 ```
