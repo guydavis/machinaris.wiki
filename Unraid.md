@@ -99,10 +99,12 @@ Please learn from my mistakes, regarding disks, shares, and hardware:
 
 DO's:
 * Use SSDs for your temporary plotting space.
-* Use Unraid HDD array or unassigned HDD devices to store your completed plots. 
+* Use Unraid HDD array or unassigned HDD devices to store your completed plots.
+* Manage your [cores and memory](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1061916).  Syncing blockchains (just installed Machinaris) will take much more CPU.  
 
 DON'T's:
 * Don't use the Unraid HDD array for temporary plotting space.  This is super slow!
+* Don't store your plots on the main Array, with Parity.  Parity is wasted space for plots.  You can always re-plot, don't back them up.
 
 ## Frequently Asked Questions
 
