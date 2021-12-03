@@ -4,7 +4,7 @@ The [BTCGreen Network](https://github.com/BTCGreen-Network/btcgreen-blockchain) 
 
 ## Summary Page
 
-When BTCGreen farming is enabled, the Summary will include a display of BTCGreen Total Farmed, BTCGreen Netspace Size, and BTCGreen Estimated Time to Win.
+When BTCGreen farming is enabled, the Summary will include a display of Total Farmed, Netspace Size, and Estimated Time to Win.
 
 ![Summary](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/btcgreen_summary.png)
 
