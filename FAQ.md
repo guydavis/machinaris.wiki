@@ -113,8 +113,11 @@ Yes, Machinaris supports this for both farming and as a plotting destination. Fi
 
 Using the [Machinaris launch wizard](https://www.machinaris.app), your docker-compose.yml looks like:
 ```
-    -v /mnt/disks/disk1/plots:/plots1
-    -v /mnt/disks/disk2/plots:/plots2
+    volumes:
+        /mnt/disks/disk1/plots:/plots1
+        /mnt/disks/disk2/plots:/plots2
+    environment:
+        plots_dir=/plots1:/plots2
 ```
 
 With Unraid, go the Unraid Admin UI, click Docker tab, then select Machinaris from the list of containers and choose Edit.  You would then edit the **Variable** named `plots_dir` to hold the colon-separated list of your container paths.  (Toggle 'Advanced View' first!)  NOTE: This is not a **Path** configuration in Unraid, but rather a **Variable**:
