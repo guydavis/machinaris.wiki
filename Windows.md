@@ -89,8 +89,6 @@ C:\Mounts\DriveB
 C:\Mounts\DriveC
 ...
 ```
-Unfortunately, Docker on Windows does not seem to allow Volume Mounting paths like this, at least not in a way that allows a process in the container to list the plots.  
-
-ASK: If anyone has an approach to do this with Docker on Windows, please let me know on Discord.
+Unfortunately, Docker on Windows does not seem to allow Volume Mounting paths like this, at least not in a way that allows a process in the container to list the plot files they contain, making your plots invisible to Machinaris.  
 
 WORKAROUND: Share the drives on your network and [mount them within the Machinaris container](https://github.com/guydavis/machinaris/wiki/Windows#network-share-access) as CIFS shares.
