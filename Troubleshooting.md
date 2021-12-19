@@ -32,7 +32,7 @@ Machinaris stores recent status in local Sqlite databases, allowing fast page re
 ```
 docker-compose stop
 docker-compose rm -f
-rm -f ~/.machinaris/machinaris/dbs/machinaris.db
+rm -f ~/.machinaris/machinaris/dbs/*.db
 docker-compose pull
 docker-compose up -d --force-recreate
 ```
