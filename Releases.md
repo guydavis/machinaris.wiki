@@ -13,6 +13,8 @@ The following image tags will be available:
 * *TEST*: `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff.
 * *DEVELOP*: `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break!
 
+**NOTE**: Please **DO NOT** mix versions across containers, for example running `:develop` version of the main Machinaris container with a released version (`:latest`) of some forks. When selecting a release stream to run, please set **ALL** Machinaris containers to the same image version tag. Thanks!
+
 ### Upgrading
 
 To upgrade to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:latest` to `:test` (for example), then:
