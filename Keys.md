@@ -75,8 +75,11 @@ Then you'll need to run `plotman archive` from the in-container CLI which will s
 
 To manually add your file, with an existing mnemonic-seed (24 words, space-separated, single-line) to use, place the single line into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
 
-If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
+### Multiple Keys
 
+While you can specify multiple mnemonic key path files (default is just `~/.machinaris/mnemonic.txt`), this is not really recommended or supported yet.  This is due to the fact that the Chia CLI (just like the GUI) can only sync a single wallet/key at a time!  Just the act of calling `chia wallet show` and to see details of a wallet by number, actually stops syncing other wallet/keys. Machinaris does not yet have support for time-rotating thru wallet syncing.   
+
+If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
 ```
 -e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
 ```
