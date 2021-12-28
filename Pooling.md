@@ -56,8 +56,8 @@ Yes, no need to pool if you don't want. Just don't Save changes in the new Setti
 
 However, by continuing to create original solo-plots, you can't change to a pool for them in the future.  So you may want to "self-pool" instead, which is to create an NFT, then chose 'Self-pool'.  Those NFT plots can be farmed to a pool later if you change your mind.
 
-# Unofficial Chia Pools
-Honestly, I've never used unofficial pools such as Hpool.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
+# Unofficial Pools
+Honestly, I've never used unofficial pools such as Hpool or Foxy.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
 
 # Flax Pools
 None that I know of.  With a netspace-size currently (2021-07-05) at 20x smaller than Chia's and ETW measured in days, not months, pooling is not as critical for Flax.
