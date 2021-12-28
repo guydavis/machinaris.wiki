@@ -1,19 +1,20 @@
 ##### Table of Contents  
-* [Official Pools](#official-chia-pools)  
-* [Unofficial Pools](#unofficial-chia-pools)  
+* [Official Pools](#official-pools)  
+* [Unofficial Pools](#unofficial-pools)  
 * [Flax Pools](#flax-pools)  
 
-# Official Chia Pools
+# Official Pools
 
-Check out this [list of pools](https://chiapool.directory/) to compare.  
+* Chia: Check out this [list of pools](https://chiapool.directory/) to compare.  
+* Chives: Unfortunately, I only know of one [Chives pool](https://pool.chivespool.com).
 
 ## Pre-requisites:
 
-In order to join a pool, you need at least 1 mojo (0.000000000001 XCH) Copy your wallet address from the “Wallet” page. Request [some mojos from a faucet](https://faucet.chia.net/).
+In order to join a Chia pool, you need at least 1 mojo (0.000000000001 XCH) Copy your wallet address from the “Wallet” page. Request [some mojos from a faucet](https://faucet.chia.net/).  If pooling for Chives, you also need to get some [mojos from their faucet](https://faucet.chivescoin.org/).
 
 ## Setup and Config
 
-View the 'Settings | Pools' page to change your Chia pools selection.  
+View the 'Settings | Pools' page to change your blockchain's pool selection.  
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chia_pools_settings.png)
 
@@ -31,7 +32,7 @@ If you created more than one PlotNFT (not required), then Machinaris cannot auto
 
 On the Settings | Pools page, select the PlotNFT you want to use, then copy its **P2 singleton address** from the Settings | Pools page and paste it into the `pool_contract_address` key in your Plotting settings.  **You must then review and Save this replacement to your Plotting settings!**
 
-Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to original Chia mainnet launch.
+Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to original Chia mainnet launch.  Only use `pool_pk` if you want to generate solo plots which can NEVER be pooled.
 
 To learn more, read:
 * [Chia Pooling - User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
@@ -39,13 +40,7 @@ To learn more, read:
 
 ### Multiple PlotNFTS
 
-Machinaris takes a simple approach currently and operates on the first NFT, however some users have created many.  The workaround for now is to get to the Chia CLI via docker exec -it machinaris bash, then perform the join there specifying the NFT wallet id to use:
-```
-chia plotnft show
-chia wallet show
-chia plotnft join -i WALLET_ID_# --pool-url https://YOUR_CHIA_POOL_URL
-```
-The first commands shows your NFTs, the seconds shows your Wallets (with IDs of 1,2,3).  The 3rd command will join YOUR_CHIA_POOL_URL with the WALLETID# you specify. 
+Machinaris recommends you only create a single PlotNFT per blockchain on a single mnemonic/key.  However, multiple PlotNFTS will be displayed in Machinaris.  The onus is ON YOU however to ensure you configure your preferred `pool_contract_address` value on the "Settings | Plotting" page.  When you have only one PlotNFT, this is plotting configuration happens automatically.
 
 ## FAQ
 
