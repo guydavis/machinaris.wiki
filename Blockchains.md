@@ -25,10 +25,7 @@ NOTE: This often works, but is *not* guaranteed to work.  In particular, your da
 
 ## Blockchain Download
 
-*NOTE*: *As of 2021-12-09, the Maize Team has started charging for their Chia blockchain DB download.  As such, this option will no longer work in Machinaris and you will by default perform a standard sync.  Alternatives are being investigated.  This does not affect blockchain download for the forks, only for Chia.*
-
-*NOTE*: *As of 2021-12-15, the Maize team is moving to other approaches for downloads of blockchains.  On [Machinaris.app](https://www.machinaris.app), I have disabled all "blockchain_db_download" functionality for all forks, including Chia.  If you run an old version (v0.6.7 and earlier), the download will simply fail.  I am looking for dependable alternatives.*
- 
+*NOTE*: *As of 2021-12-29, previous links for all blockchain DB downloads were broken in December.  I've sourced alternatives, but this change is only in the `:develop` branch.  In v0.6.7 release (`:latest`) and v0.6.8 images (`:test`), the blockchain DB download simply won't work and a standard sync will occur over a few days instead.* 
 
 A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  This blockchain [download service](https://chiaforksblockchain.com/) is 100% developed and sponsored by the [Maize fork](https://github.com/Maize-Network/maize-blockchain).  However, like any Internet file download, there are risks with this approach.  
 
