@@ -9,8 +9,7 @@ When starting with a fresh install of Machinaris, there are 3 ways to get your b
 
 The default option to sync a blockchain database from the start of the chain, the standard sync proceeds by connecting to peers on the network, each providing small parts of the overall blockchain as it grows. This is much like the bittorrent protocol allows file downloads.  Once fully synced and farming, this is also how the fullnode stays synced as transactions are added to the blockchain.
 
-NOTE: This is the safest way to sync your blockchain. However, it can *take days to complete* from scratch, particuarly for the large Chia blockchain.
-
+NOTE: This is the safest way to sync your blockchain. However, it can *take days to complete* from scratch, particularly for the large Chia blockchain.
 
 ## Blockchain Import
 
@@ -22,6 +21,23 @@ cp /path/to/your/mainnet  ~/.machinaris/
 Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
 
 NOTE: This often works, but is *not* guaranteed to work.  In particular, your database may not be cleanly copied or imported.  If errors are encountered, please delete the ~/.machinaris/mainnet folder and perform a standard sync upon restarting Machinaris.
+
+### Detailed Example
+
+Here's an even more detailed example than above.  In this case, the Maize DB must be [downloaded via web-browser](https://chiaforksblockchain.com/) first:
+
+```
+docker-compose stop machinaris-maize
+docker-compose rm -f machinaris-maize
+rm -rf ~/.machinaris-maize
+mkdir -p ~/.machinaris-maize/maize/mainet/db 
+mv /PATH/TO/blockchain_v1_mainnet.sqlite ~/.machinaris-maize/maize/mainnet/db/
+mv /PATH/TO/peer_table_node.sqlite ~/.machinaris-maize/maize/mainnet/db/
+docker-compose up -d machinaris-maize
+docker logs -f machinaris-maize
+```
+
+Then also watch the `~/.machinaris-maize/maize/mainnet/log/debug.log` file as the blockchain starts.  Add connections via Machinaris WebUI from https://alltheblocks.net/maize to get over the missing connections issue some blockchains face.
 
 ## Blockchain Download
 
