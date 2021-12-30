@@ -85,7 +85,7 @@ Please see the [worker page](https://github.com/guydavis/machinaris/wiki/Workers
 
 Chia blockchains require a fair amount of resources to run, particularly when the fullnode is syncing.  Multiply this by the number of fork fullnodes you are running on the same machine and you may have issues on your hardware.  Add in a regular Chia "dust storm" or two and you may see a "Farming" status of "Not Synced".  To troubleshoot these sync issues:
 
-1. Ensure you are running Machinaris fullnodes (Chia & forks) on with the `/root/.chia` volume mount (aka appdata) on a decent SSD drive.  Do not use a HDD drive to hold the blockchains and other application data.  This is too slow.
+1. Ensure you are running Machinaris fullnodes (Chia & forks) with the `/root/.chia` volume mount (aka appdata) on a decent SSD drive.  Do not use a HDD drive to hold the blockchains and other application data.  This is too slow.
 2. Then, stop all containers.
 3. Start only the Machinaris container (aka the Chia fullnode).  Run that for 24 hours with no other forks and verify that Chia is synced and stays synced.
 4. Only if you have a synced Chia container, then start up a fork fullnode container and let it run until fully synced.  Let it run another few hours to ensure the fork fullnode maintains its sync.  Ensure the Chia fullnode **does not** lose sync when you are running the fork fullnode.
