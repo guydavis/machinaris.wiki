@@ -6,6 +6,8 @@ These forks all can farm the same plots (k32, k33, k34, etc) that you are farmin
 
 Even Chia portable plots (aka NFT) can be farmed on these blockchains.  Keep in mind that the 7/8 pool reward in that case does eventually get to you, but takes a week.  Machinaris automatically performs a reward recovery using the `fd-cli` script for each blockchain twice daily.  However, you are welcome to execute it yourself as well, through the [All the Blocks - NFT Recovery](https://alltheblocks.net/nft-recovery) site.
 
+The Chia network port is tcp/8444, but each fork has its own:
+
 * [[Cactus]] - port-forward: tcp/11444
 * [[Cryptodoge]] - port-forward: tcp/15994
 * [[Flax]] - port-forward: tcp/6888  
