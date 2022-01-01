@@ -22,10 +22,16 @@ To configure plotting, note the Keys page values for MMX, then switch to Setting
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_plotting_settings.png)
 
-Switch to the Plotting page, then select your Worker menu, drop-down to 'mmx' and begin plotting your first MMX plot:
+As with Chives, I strongly recommend keeping your MMX plots in a separate folder on your HOST OS.  For example, if I have a drive mounted at `/mnt/disks/plots7`:
+* I place Chia plots directly within `/mnt/disks/plots7`
+* I place Chives plots within `/mnt/disks/plots7/chives`
+* I place MMX plots within `/mnt/disks/plots7/mmx`
+
+This is done with volume-mounts, different for each of Chia, Chives, and MMX.  Each container simply read/writes plots from `/plots7` mounted in-container.
+
+Then switch to the Plotting page, then select your Worker menu, drop-down to 'mmx' and begin plotting your first MMX plot:
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_plotting_job.png)
-
 
 # Reset During Testing
 
