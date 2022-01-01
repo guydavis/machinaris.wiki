@@ -1,6 +1,6 @@
 [MMX](https://github.com/madMAx43v3r/mmx-node) is another Proof of Space and Time (PoST) crypto, similar to Chia. MMX is **NOT** simply a fork of Chia however, being a fresh codebase on a new blockchain.  They **DO NOT** share the same plot files.
 
-MMX support in Machinaris is very early and requires you run `:develop` images on all your Machinaris containers.  Expect things to break, not just in MMX, but in Machinaris WebUI and other containers as well as you upgrade frequently.  If this does not sound fun to you, then stick with the last official release (aka `:latest` images).
+MMX support in Machinaris is very early and requires you run `:develop` images on all your Machinaris containers.  Expect things to break, not just in MMX, but in Machinaris WebUI and other containers as well as you upgrade frequently.  If this does not sound fun to you, then stick with the last official release (aka `:latest` images), waiting a few weeks for MMX to stabilize.
 
 That said, I welcome feedback from those brave enough to test.  MMX looks like a promising blockchain and Machinaris will be there to provide useful WebUI for MMX as it transitions from test mode to mainnet release.
 
