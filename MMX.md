@@ -18,6 +18,34 @@ To start trying out MMX:
 
 Once the Machinaris-MMX container has been running for a while, visit the Machinaris WebUI and look for the `mmx` fork to appear on the Wallets, Keys, Connections, Workers, and Summary pages.
 
-To configure plotting, note the Keys page values for MMX, then switch to Settings | Plotting page, choose your fullnode worker and `mmx` as the fork.  The farmer and 
+To configure plotting, note the Keys page values for MMX, then switch to Settings | Plotting page, choose your fullnode worker and `mmx` as the fork.  The farmer and pool public keys should be automatically replaced in the plotman.yaml configuration shown.  Verify they are correct and **then Save the settings**.
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_plotting_settings.png)
+
+Switch to the Plotting page, then select your Worker menu, drop-down to 'mmx' and begin plotting your first MMX plot:
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_plotting_job.png)
+
+
+# Reset During Testing
+
+As MMX itself, and Machinaris' support for this blockchain, are in testing, expect things to break and you to have to start from scratch.  If needed:
+1. Stop the Machinaris-MMX container.
+2. Delete the entire appdata at ~/.machinaris/machinaris-mmx or /mnt/user/appdata/machinaris-mmx.
+3. Start the Machinaris-MMX container.
+
+If you have already plotted, then you may will want to use your original seed after step 3 above.
+```
+docker exec -it machinaris-mmx bash
+rm -f /root/.mmx/wallet.dat
+mmx wallet create YOUR_SEED -f /root/.chia/mmx/wallet.dat
+```
+then restart the Machinaris-MMX container.
+
+# Submitting Issue Reports
+
+Please post questions and issues in the #development channel of the Machinaris [Discord](https://discord.gg/mX4AtMTt87).  Thanks for testing this very early-stage blockchain!
+
+
 
 
