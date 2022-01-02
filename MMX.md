@@ -2,7 +2,7 @@
 
 MMX support in Machinaris is at an early stage and requires you run `:develop` images on all your Machinaris containers.  Expect things to break as you upgrade frequently.  If this does not sound fun to you, then stick with the last official release (aka `:latest` images), waiting a few weeks for this integration to stabilize.
 
-That said, I welcome feedback from those brave enough to test.  MMX looks like a very promising blockchain and Machinaris will be there to provide a useful WebUI for MMX as it progresses.
+That said, I welcome feedback from those brave enough to test.  MMX looks like a very promising blockchain and Machinaris will be there to provide a useful WebUI, with monitoring and control of farming and plotting, as MMX progresses.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_summary.png)
 
