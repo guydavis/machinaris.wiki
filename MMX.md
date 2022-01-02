@@ -52,6 +52,13 @@ then restart the Machinaris-MMX container.
 
 Please post questions and issues in the #development channel of the Machinaris [Discord](https://discord.gg/mX4AtMTt87).  Thanks for testing this very early-stage blockchain!
 
+# Frequently Asked Questions
+
+## Can I use my GPU?
+
+Maybe.  This needs to be investigated, tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
+
+
 
 
 
