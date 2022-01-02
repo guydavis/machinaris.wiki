@@ -4,6 +4,8 @@ MMX support in Machinaris is very early and requires you run `:develop` images o
 
 That said, I welcome feedback from those brave enough to test.  MMX looks like a very promising blockchain and Machinaris will be there to provide useful WebUI for MMX as it progresses.
 
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_summary.png)
+
 # Installation
 
 To start trying out MMX:
