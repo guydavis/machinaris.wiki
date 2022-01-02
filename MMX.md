@@ -58,7 +58,9 @@ Please post questions and issues in the #development channel of the Machinaris [
 
 Maybe.  This needs to be investigated, tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
 
+## Where can I learn about MMX?
 
+Check out their [Github](https://github.com/madMAx43v3r/mmx-node) repository and their [Discord server](https://discord.gg/AbnWFjRh)
 
 
 
