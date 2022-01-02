@@ -40,7 +40,7 @@ As MMX itself, and Machinaris' support for this blockchain, are in testing, expe
 2. Delete the entire appdata at ~/.machinaris/machinaris-mmx or /mnt/user/appdata/machinaris-mmx.
 3. Start the Machinaris-MMX container.
 
-If you have already plotted, then you may will want to use your original seed after step 3 above.
+If you have already plotted, then you will want to use your original seed after step 3 above.
 ```
 docker exec -it machinaris-mmx bash
 rm -f /root/.mmx/wallet.dat
@@ -60,7 +60,7 @@ Maybe.  This needs to be investigated, tested, and documented.  Please drop into
 
 ## Where can I learn about MMX?
 
-Check out their [Github](https://github.com/madMAx43v3r/mmx-node) repository and their [Discord server](https://discord.gg/AbnWFjRh)
+Check out their [Github](https://github.com/madMAx43v3r/mmx-node) repository and their [Discord server](https://discord.gg/AbnWFjRh).
 
 
 
