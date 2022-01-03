@@ -17,13 +17,14 @@ The Chia network port is tcp/8444, but each fork has its own:
 * [[Staicoin]] - port-forward: tcp/1999
 * [[Stor]] - port-forward: tcp/8668  
 
-# Farm Fork Plots
+# Farm Own Plots
 
-These blockchains are different from the Chia blockchain, in that they use their own plots.  These fullnodes cannot farm regular Chia plots on their blockchains.  By default, Machinaris recommends placing these plots in a child-folder of your main Chia plot locations on each drive/volume.  This helps to keep them separate.  One interesting use-case is to fill up the remaining disk space on a drive with small Chives plots, when a single Chia plot more will not fit.
+These blockchains are different from the Chia blockchain, in that they use their own plots.  These full-nodes cannot farm regular Chia plots on their blockchains.  By default, Machinaris recommends placing these plots in a child-folder of your main Chia plot locations on each drive/volume.  This helps to keep them separate.  One interesting use-case is to fill up the remaining disk space on a drive with smaller plots, when a single Chia plot more will not fit.
 
 Also, the default Settings | Plotting page for these forks use different configuration settings which emphasize the use of the `madmax` plotter at smaller `k` sizes such as `k29`, `k30`, and `k31`.
 
 * [[Chives]] - port-forward: tcp/9699
+* [[MMX]] - port-forward: tcp/12333 (`test3` network)
 
 # FAQ
 
