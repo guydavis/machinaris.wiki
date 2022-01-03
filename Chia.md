@@ -6,9 +6,11 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 To ensure you are farming successfully, see the Challenges being updated on the Summary page, multiple times a minute.  As well, if pooling, you should see Partial Proofs being sent to your pool as proof of space.
 
-### Checked
+### Check
 
 On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The absence of an icon in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. 
+
+### Analyze
 
 If the plot was made with Machinaris, then Plotman will have an Analyze result showing the time spent during plotting for it.  The absence of a stop-watch icon indicates the plot has either not been analyzed yet (too new) or, more likely, that the plot was created outside Machinaris by some other plotting software.  Such external plots are fine, they will be farmed, you just won't see the Plotman Analyze result showing plotting speed for them.
 
