@@ -6,6 +6,8 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 To ensure you are farming successfully, see the Challenges being updated on the Summary page, multiple times a minute.  As well, if pooling, you should see Partial Proofs being sent to your pool as proof of space.
 
+On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The absence of an icon in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. 
+
 ### Config
 Visit the Settings | Farming page to view and edit the Chia configuration file via the Machinaris WebUI as shown here:
 
