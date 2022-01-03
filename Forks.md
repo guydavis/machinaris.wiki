@@ -43,3 +43,9 @@ Each Machinaris fullnode container for a given blockchain fork will need between
 Based on your available compute resources, you should pick only the forks (above) you want to run. 
 
 Please note that one can deploy the Machinaris fullnode for forks such as Flax, Flora, Cactus, etc. on machines other than the main Machinaris controller (aka Chia fullnode).  It's *not* necessary for the fullnode containers to all run on the same machine. Just set the `controller_host` env var of the fullnode fork container to point to the main Machinaris controller.
+
+## Target Peer Count
+
+Machinaris includes the excellent [Forktools](https://github.com/Qwinn1/forktools) command-line tools inside each fork container.  To tune your blockchain, be sure to edit the `~/.machinaris-FORK/forktools/ftconfigs/config.forkfixconfig` as those settings are applied on each restart of the container.  
+
+For example, don't change `target_peer_count` directly in the blockchain's config.yaml file.  Instead change `SETFNTARGETPEERCOUNT` in `confif.forkfixconfig` file and restart the container.
