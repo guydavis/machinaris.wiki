@@ -113,7 +113,7 @@ DON'T's:
 You can definitely perform a fresh-install of Machinaris as above, but *if you're already running* the [official Docker](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/), there is a quick way to copy the configuration over to Machinaris:
 `mkdir -p /mnt/user/appdata/machinaris && cp -r /mnt/user/appdata/chia/* /mnt/user/appdata/machinaris/` This has the benefit of copying both your existing `mnemonic.txt` and also all the GBs of blockchain you have probably already downloaded.
 
-Be sure to set your `mainnet/config/config.yaml` to have `logging -> logstdout: false` and `logging -> log_level: INFO` as both Chiadog and Machinaris need detailed logging to go to the `mainnet/log/debug.log` file from Chia.
+Be sure to set your `mainnet/config/config.yaml` to have `logging -> log_stdout: false` and `logging -> log_level: INFO` as both Chiadog and Machinaris need detailed logging to go to the `mainnet/log/debug.log` file from Chia.
 
 ### Get ``docker-compose`` in Unraid  
   
