@@ -51,6 +51,10 @@ Here's an example port-forward config from my Unifi-router:
 
 ![PortForward](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unifi_port_forward.png)
 
+## Delay Docker Launch on Boot
+
+If your Docker service is starting Machinaris before all your drives are mounted, then you can either [add a delay on boot](https://askubuntu.com/a/1042010) OR you can try this approach suggested by user `efnats` in the Machinaris Discord, namely to add a dependency in the Docker service on the Mount service in the systemd units.
+
 # Upgrade
 
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
