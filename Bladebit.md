@@ -135,3 +135,9 @@ plotting:
 ```
 
 WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter unless you have more memory than the NSA!
+
+# Advanced Usage
+
+## Disable Building
+
+Madmax is built when the container launches, so you want to disable plotter build for fullnodes  & plotters (only in Chia, Chives, and MMX, also not happening on harvesters regardless of blockchain), then you can set env var: `madmax_skip_build` with value `true`.  
