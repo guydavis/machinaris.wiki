@@ -44,6 +44,8 @@ username=myusername
 password=mypassword
 ```
 
+NOTE: Some users have reported authentication errors when their `smbcredentials.txt` file had Windows line-endings.  So, if you encounter `STATUS_LOGON_FAILURE` in `dmesg` in the container, try saving the file with Linux line-endings instead.
+
 ## Other Modes
 
 A Machinaris plotter is a remotely-controlled worker.  Please see the [Workers page](https://github.com/guydavis/machinaris/wiki/Workers) for details on launching a [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter), a [harvester](https://github.com/guydavis/machinaris/wiki/Workers#harvester), a [harvester+plotter](https://github.com/guydavis/machinaris/wiki/Workers#harvesterplotter) instead.
