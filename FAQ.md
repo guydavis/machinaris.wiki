@@ -147,6 +147,10 @@ Some users, particularly those with lots of plots, have reported that the main M
 
 This is a serious issue where Machinaris listed all configured Plot folders and found X plot files.  However, the Chia farming service (`chia farm summary`) is reporting Y plots on same system, where Y may be zero.  This mismatch may indicate a problem with the harvesting service running on the remote Harvester and warrants investigation into the ~/.machinaris/mainnet/log/debug.log file to ensure harvesting started successfully.
 
+### Target Peer Count
+
+Default network peers for Chia is 80, but this is [configurable](https://github.com/guydavis/machinaris/wiki/Forks#target-peer-count).
+
 ## Security
 
 ### Why doesn't Machinaris offer an authentication mechanism to allow logins?
