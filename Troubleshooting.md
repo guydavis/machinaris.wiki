@@ -41,7 +41,7 @@ On Windows, use Powershell from within your C:\Users\USERNAME\.machinaris folder
 
 On Unraid: 
 1. Stop the Machinaris container from Unraid Admin UI | Docker tab.
-2. From the Unraid Console, delete the database file with: `rm -f /mnt/user/appdata/machinaris/machinaris/dbs/machinaris.db`
+2. From the Unraid Console, delete all the database files with: `rm -f /mnt/user/appdata/machinaris/machinaris/dbs/*.db`
 3. Start the Machinaris container from Unraid Admin UI | Docker tab.
 4. Wait 10-15 minutes for data to re-populate, then browse to http://UNRAID_TOWER_NAME:8296
 
