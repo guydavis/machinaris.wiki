@@ -45,13 +45,23 @@ On Unraid:
 3. Start the Machinaris container from Unraid Admin UI | Docker tab.
 4. Wait 10-15 minutes for data to re-populate, then browse to http://UNRAID_TOWER_NAME:8296
 
+## Reset Chia Config/Wallet/Blockchain
+
+Sometimes, even after multiple restarts of the Chia (or fork) container, the farming and/or wallet services simply do not start correctly.  You may see repeated errors about "failing to connect" or "port not listening" in the logs outlined above.  If you are certain that `chia farm summary` and/or `chia wallet show` is not good and not correcting itself, you can first try to delete the current Chia config.yaml and restart.  The file is `~/.machinaris/mainnet/config/config.yaml`.   This will force a fresh (recent) configuration file to reset to the Chia defaults.  This can sometimes fix issues.
+
+However, if after a restart, and waiting 20-30 minutes, the Chia farmer or wallet still will not work, you may need to stop the container and delete these databases:
+1. ~/.machinaris/mainnet/db/
+2. ~/.machinaris/mainnet/wallet/
+then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.
+
+
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
 Machinaris runs as a Docker container.  Think of this as a tiny virtual machine (VM) running on your host computer (Windows/Linux/Mac/etc).  The Machinaris "VM" only knows about itself and it's filesystem. Using Docker volume mounts at container runtime, the Machinaris container has access to a handful of directories/folders on the host computer.  However, the paths to a file within the Machinaris container and on the host filesystem ARE NOT THE SAME.
 
 For example, when launching Machinaris on the Unraid host OS, the following host:container volume mapping is included:
 ```
--v '/home/USER/.machinaris':'/root/.chia':'rw'
+- ~/.machinaris:/root/.chia
 ```
 Let's break this down:
 1. On the HOST filesystem, there is a folder named `/home/USER/.machinaris`
