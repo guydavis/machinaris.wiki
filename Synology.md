@@ -28,11 +28,11 @@ Set ports as shown, but don't include the rows for 6885 and 6888 as in this old 
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_165725.png)
 
-Most importantly, you must set plots_dir.  DO NOT REMOVE any variables, just leave default values if unsure.
+Also must create a variable `worker_address` and set it to machine's IP address. Most importantly, you must set plots_dir.  DO NOT REMOVE any variables, just leave default values if unsure.
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_165943.png)
 
-If running as a harvester, you must set `mode=harvester` and `controller_host` and `farmer_address` to the IP of your Machinaris controller. Also must set `worker_address`.
+If running as a harvester, you must set `mode=harvester` and `controller_host` and `farmer_address` to the IP of your Machinaris controller. Also must set `worker_address` to machine's IP address.
 
 ![Image](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/synology/20210901_170203.png)
 
