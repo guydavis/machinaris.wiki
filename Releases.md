@@ -9,9 +9,9 @@ The most recent [ChangeLog](https://github.com/guydavi/machinaris/blob/main/CHAN
 ## Release Streams
 
 The following image tags will be available:
-* *LATEST*: `ghcr.io/guydavis/machinaris`  (aka: `docker pull ghcr.io/guydavis/machinaris:latest`) <-- This is the one you want.  Stable release!
-* *TEST*: `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff.
-* *DEVELOP*: `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break!
+* *LATEST*: `ghcr.io/guydavis/machinaris`  (aka: `docker pull ghcr.io/guydavis/machinaris:latest`) <-- This is the one you want.  Stable release!  ([ChangeLog](https://github.com/guydavis/machinaris/blob/main/CHANGELOG.md))
+* *TEST*: `ghcr.io/guydavis/machinaris:test` --> Generally holds upcoming changes, stable enough for testing out the new stuff. ([ChangeLog](https://github.com/guydavis/machinaris/blob/integration/CHANGELOG.md))
+* *DEVELOP*: `ghcr.io/guydavis/machinaris:develop` --> Changes regularly as development happens, not stable.  Will break! ([ChangeLog](https://github.com/guydavis/machinaris/blob/develop/CHANGELOG.md))
 
 **NOTE**: Please **DO NOT** mix versions across containers, for example running `:develop` version of the main Machinaris container with a released version (`:latest`) of some forks. When selecting a release stream to run, please set **ALL** Machinaris containers to the same image version tag. Thanks!
 
