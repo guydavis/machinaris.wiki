@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-*Table of Contents  *
+**Table of Contents**
 * [General](#general)  
 * [Farming](#farming) 
 * [Plotting](#plotting)  
