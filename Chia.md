@@ -153,6 +153,10 @@ plotting:
                 no_numa: false        # Whether to disable NUMA memory support or not
 ```
 
+### Harvesting
+
+To launch Machinaris on another computer with plots, which will connect to your Machinaris fullnode, please see the [Workers] page.
+
 ## Analyze
 
 Using Plotman, Machinaris is able to offer an analysis of the time spent in each plotting phase for completed plots.  This includes plots created on other Machinaris systems, such as a [worker](https://github.com/guydavis/machinaris/wiki/Workers) connected to the Machinaris controller.
