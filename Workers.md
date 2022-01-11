@@ -104,3 +104,21 @@ If you don't get a `Pong!` back, then the worker is unable to reach the controll
 If a Harvester worker is listed on the Workers page, but does not appear in the "Blockchain Challenges" chart on the Summary page, showing timely responses, then please ensure that certificates were automatically pulled on startup (first launch only).  You *must click New Worker button* on the Machinaris WebUI, then you can delete any old `~/.machinaris*` folders on the harvester, and re-launch Machinaris worker on the harvester.  Follow the log output with `docker logs -f machinaris` to see the certificates come over in a zip bundle, be inflated and imported to Chia.
 
 As well, ensure you have the correct Timezone set for each worker.  If you worker thinks it is hours behind the rest of your farm, then its blockchain challenges will not appear on the Summary page chart.  To check this, browse to Workers page of Machinaris WebUI. Click into the particular worker by name and check `Time on Worker` field.  Is it in the same timezone as rest of your farm?  If not, you have overridden the default `TZ` environment variable automatically provided when using the New Worker wizard.
+
+It is also possible to reset a Harvester, to ensure that certificates are configured correctly on first launch:
+```
+docker-compose stop
+docker-compose rm -f
+rm -rf ~/.machinaris-FORK
+docker-compose pull
+docker-compose up -d
+docker logs -f machinaris-FORK
+```
+
+In the Docker logs of the FORK container, you should see the pull of certificates from the fullnode as  zip, then unzip before the harvester is started.  Once running, you can grep the harvester log for a successful connection to the fullnode.
+
+```
+docker exec -it machinaris-FORK
+cd /root/.FORK/
+grep -i connect mainnet/log/debug.log
+```
