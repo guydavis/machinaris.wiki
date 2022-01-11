@@ -27,3 +27,5 @@ If you want to reduce the downtime, this is an alternative approach, replacing s
 1. At each "Image details" tab, click on "Pull from registry" (download button).
 1. Check under "Images" that you now have unused "latest" images.
 1. Update the Stack with the new docker-compose content, and click on "Update the stack".
+
+Another approach is to [recreate the container](https://www.wundertech.net/how-to-update-a-docker-container-using-portainer/).  Of course [upgrading](https://github.com/guydavis/machinaris/wiki/Releases#upgrading) is much simpler with `docker-compose` as Portainer introduces a needlessly complex GUI for very little benefit.
