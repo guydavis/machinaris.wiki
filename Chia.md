@@ -155,7 +155,7 @@ plotting:
 
 ### Harvesting
 
-To launch Machinaris on another computer with plots, which will connect to your Machinaris fullnode, please see the [Workers] page.
+To launch Machinaris on another computer with plots, which will connect to your Machinaris fullnode, please see the [[Workers]] page.
 
 ## Analyze
 
