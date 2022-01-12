@@ -99,7 +99,7 @@ root@aragorn:/chives-blockchain#
 
 If you don't get a `Pong!` back, then the worker is unable to reach the controller, so it will not be listed on the Workers page.
 
-### Harvester Problems
+## Harvester Problems
 
 If a Harvester worker is listed on the Workers page, but does not appear in the "Blockchain Challenges" chart on the Summary page, showing timely responses, then please ensure that certificates were automatically pulled on startup (first launch only).  You *must click New Worker button* on the Machinaris WebUI, then you can delete any old `~/.machinaris*` folders on the harvester, and re-launch Machinaris worker on the harvester.  Follow the log output with `docker logs -f machinaris` to see the certificates come over in a zip bundle, be inflated and imported to Chia.
 
