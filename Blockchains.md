@@ -41,9 +41,9 @@ Then also watch the `~/.machinaris-maize/maize/mainnet/log/debug.log` file as th
 
 ## Blockchain Download
 
-*NOTE*: *As of 2021-12-29, previous links for all blockchain DB downloads were broken in December.  I've sourced alternatives, but this change is only in the `:develop` branch.  In v0.6.7 release (`:latest`) and v0.6.8 images (`:test`), the blockchain DB download simply won't work and a standard sync will occur over a few days instead.* 
+**NOTE**: Requires version v0.6.9+ of Machinaris (currently `:test` images as of 2022-01-12)
 
-A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  This blockchain [download service](https://chiaforksblockchain.com/) is 100% developed and sponsored by the [Maize fork](https://github.com/Maize-Network/maize-blockchain).  However, like any Internet file download, there are risks with this approach.  
+A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach.   Download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains have no DB download within Machinaris: BTCGreen, Cryptodoge, Maize, MMX, N-Chain, SHIBGreen.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download_progress.png)
 
