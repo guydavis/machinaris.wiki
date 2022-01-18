@@ -98,7 +98,7 @@ Once you have Machinaris installed on your Unraid server, you should follow thes
 Please learn from my mistakes, regarding disks, shares, and hardware:
 
 DO's:
-* Use SSDs for your temporary plotting space.
+* Use SSD drives and/or RAM disks for your temporary plotting space.
 * Use Unraid HDD array or unassigned HDD devices to store your completed plots.
 * Manage your [cores and memory](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1061916).  Syncing blockchains (just installed Machinaris) will take much more CPU.  
 
