@@ -52,7 +52,8 @@ Sometimes, even after multiple restarts of the Chia (or fork) container, the far
 However, if after a restart, and waiting 20-30 minutes, the Chia farmer or wallet still will not work, you may need to stop the container and delete these databases:
 1. ~/.machinaris/mainnet/db/
 2. ~/.machinaris/mainnet/wallet/
-then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.
+
+Then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.  Alternatively, you can skip the days of database sync by [downloading the blockchain DB directly](https://www.chia-database.com/).
 
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
