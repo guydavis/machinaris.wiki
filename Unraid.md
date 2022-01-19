@@ -147,3 +147,7 @@ this will make an alias when you are booting up and if you need `docker-compose`
 Recent versions of the Unassigned Devices plugin and Common Problems plugin for Unraid suggest that you choose "Read/Write - Slave" mode for your particular volume mount points.  If you want to use this setting, go ahead.
 
 ![Img](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_rw_slave.png)
+
+### Madmax Plotter Missing
+
+If you get a message that the `chia_plot` plotter has not built and you have waited 15 minutes after launching Machinaris, then you are likely running an older version of Unraid than 6.9.2.  Please upgrade to the current release of Unraid.  
