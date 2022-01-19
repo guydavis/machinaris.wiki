@@ -12,11 +12,11 @@ Blockchain challenges from both networks are shown as well.
 
 ## Plotting Page
 
-Chives uses it's own plots, distinct from Chia and other blockchains.  One must generate k29/k30/k31 plots for Chives using its own keys.  This means you *MUST* copy the "Farmer public key" and "Pool public key" from the Keys page (Chives tab) into the Settings | Plotting page for the particular worker and fork (chives) you with to plot with. Then hit Save button:
+Chives uses it's own plots, distinct from Chia and other blockchains.  One must generate k29/k30/k31 plots for Chives.
 
 ![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_plotting_settings.png)
 
-Plotting should be done with `madmax` with `k` set to 29, 30, or 31.  Also set `network_port: 9699`.
+Plotting should be done with `madmax` with `k` set to 29, 30, or 31.  Also leave `network_port: 9699` set.
 
 ## Farming Page
 
@@ -25,8 +25,6 @@ Plots are farmed to only the Chives blockchain fork. From the Farming page listi
 To see only Chives plots, simply enter 'chives' in the Search box on the top-right of the Farming page:
 
 ![Chives](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chives_farming_plots.png)
-
-*Known Issue*: Due to the age of Chives codebase, harvester reporting to the fullnode is weak.  Therefore, if you want a real "Estimated Time to Win" on the Chives view of the Summary page, you must place at least one Chives plot on the fullnode itself. If all your Chives plots are on harvesters, with an empty fullnode, then ETW will be inaccurately listed as 'Now'. 
 
 *NOTE*: Because Chives plots are different than Chia plots, the [Machinaris Wizard](https://www.machinaris.app) suggests putting Chives plots into a child folder (named `chives`) within your Chia plot folders.  This is a good default, but can be confusing for some existing Chives users who are bringing their own plots.  Please double-check your `plots_dir` environment variable for the `machinaris-chives` container.  
 
