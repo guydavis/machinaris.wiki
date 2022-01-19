@@ -59,40 +59,10 @@ If your Docker service is starting Machinaris before all your drives are mounted
 
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
 ```
+docker-compose stop
+docker-compose rm -f
 docker-compose pull
 docker-compose up -d --force-recreate
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
 
-## How do I update from v0.5.x to v0.6.0+ with Fork support?
-
-Prior to version 0.6.0, Machinaris was a single Docker image which allowed one to farm on the Chia and Flax blockchains.  This was fine, but there are [many more forks of Chia](https://xchforks.com/) out there, including NChain, HDDCoin, and Chives.  In version 0.6.0 Machinaris was enhanced to be more extensible for farming additional forks.  This was done by creating a single Docker image per fork: one for Chia, one for Flax, one for NChain, and so on.
-
-Now the main Machinaris docker image (hosting the Chia blockchain) still acts as the sole controller for your entire farm, providing a single WebUI to both monitor and manage.  The new Docker images for the forks can be run on the same Host machine, but they act as fullnodes for their blockchains, and as workers connecting to the single Machinaris controller: 
-
-![FullNodes](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/fork_fullnodes.png)
-
-First off, visit the [Machinaris launch wizard](https://www.machinaris.app/) where you can generate the `docker-compose.yml` file needed to update Machinaris install.  When ready, execute `docker-compose up -d` from within the `machinaris` folder you placed your generated `docker-compose.yml` within.  NOTE: The old single container launch using a `docker run` command is no longer supported.
-
-* After first-launch of the fork container, copy your mnemonic pass-phrase (found in your main Machinaris 
-  install at /mnt/user/appdata/machinaris/mnemonic.txt) over to /mnt/user/appdata/machinaris-FORK/mnemonic.txt in place 
-  and restart the container.
-* Finally, don't forget to port-forward the fork's farmer_port at your router.
-
-For Flax, as a shortcut, copy your entire Machinaris v0.5.x folder over then remove the Chia mainnet from it:
-```
-cp -r ~/.machinaris ~/.machinaris-flax
-rm -rf ~/.machinaris-flax/mainnet
-```
-
-You should start seeing the various forks rotate thru on the Summary page of your Machinaris WebUI.
-
-NOTE: If you see duplication on the Workers page, simply select all rows and click Prune Selected.  All recent status will deleted, but within about 10 minutes, active workers will report back in.  However, the stale workers will stay pruned.  You can also delete the machinaris.db if needed: 
-
-```
-docker-compose stop
-docker-compose rm -f
-rm -f ~/.machinaris*/machinaris/dbs/machinaris.db 
-docker-compose pull
-docker-compose up -d --force-recreate
-```
