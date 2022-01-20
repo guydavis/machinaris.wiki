@@ -7,6 +7,7 @@ The Summary table shows a terse display of each blockchain being farmed.  Column
 * Plots: The total count of plots you are farming on this blockchain.
 * Harvesters: The number of online workers (out of total) either farming or harvesting your plots.  Note, a fullnode is also included in this count.
 * Max Resp.: The maximum harvester response time to a blockchain challenge in seconds in **recent** challenges (past minutes).  See Alerts page for longer time periods.
+* Partials: The number of partial proof submissions to your pools in the past day, on a per hour basis.
 * ETW: The estimated time to win a block, based on your plot count and the current netspace of the blockchain.  Emphasis on **estimated**.
 * Wallet: The sum of blockchain coins in your wallet plus any in your cold wallets.
 * USD*: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your coins to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
