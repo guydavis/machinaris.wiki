@@ -2,6 +2,17 @@
 
 The standard wallet running within the Machinaris container is used by the Chia full-node services.  Details are available on the [[Keys]] and Wallets pages of the Machinaris WebUI.  This wallet is tied to your mnenomic phrase.
 
+## Wallets Page
+
+The Wallets summary table shows a terse display of each blockchain being farmed.  Columns include:
+* Blockchain: The name of the blockchain such as 'chia', 'flax', etc.
+* Status: The state of your wallet such as Synced, Syncing, Not Synced, Offline, etc.
+* Wallet Balance: The sum of blockchain coins in your wallet.
+* Cold Wallet Balance: The sum of blockchain coins in your cold wallet addresses, if you provided them.
+* Total Balance: The total of blockchain coins in your wallets.
+* USD*: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your coins to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
+* Updated At: Date the `wallet show` command last gathered wallet info at the command-line. Indicates if data is recent or stale.
+
 # Cold Wallet
 
 All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
