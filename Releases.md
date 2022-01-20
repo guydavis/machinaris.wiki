@@ -31,7 +31,7 @@ To downgrade to a different stream of Machinaris, simply change the image tag (e
 ```
 docker-compose stop
 docker-compose rm -f
-rm -f ~/.machinaris*/machinaris/dbs/machinaris.db 
+rm -f ~/.machinaris*/machinaris/dbs/*.db 
 docker-compose pull
 docker-compose up -d --force-recreate
 ```
