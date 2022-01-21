@@ -47,14 +47,15 @@ On Unraid:
 
 ## Reset Chia Config/Wallet/Blockchain
 
-Sometimes, even after multiple restarts of the Chia (or fork) container, the farming and/or wallet services simply do not start correctly.  You may see repeated errors about "failing to connect" or "port not listening" in the logs outlined above.  If you are certain that `chia farm summary` and/or `chia wallet show` is not good and not correcting itself, you can first try to delete the current Chia config.yaml and restart.  The file is `~/.machinaris/mainnet/config/config.yaml`.   This will force a fresh (recent) configuration file to reset to the Chia defaults.  This can sometimes fix issues.
+Sometimes, even after multiple restarts of the Chia (or fork) container, the farming and/or wallet services simply do not start correctly.  You may see repeated errors about "failing to connect" or "port not listening" in the logs outlined above.  If you are certain that `chia farm summary` and/or `chia wallet show` is not good and not correcting itself, you can first try to delete the current Chia config.yaml and restart.  The file for Chia is: `~/.machinaris/mainnet/config/config.yaml`. The file for a Fork would be: `~/.machinaris-FORK/FORK/mainnet/config/config.yaml`.
+
+This will force a fresh (recent) configuration file to reset to the Chia/fork defaults.  This can sometimes fix issues.
 
 However, if after a restart, and waiting 20-30 minutes, the Chia farmer or wallet still will not work, you may need to stop the container and delete these databases:
-1. ~/.machinaris/mainnet/db/
-2. ~/.machinaris/mainnet/wallet/
+1. ~/.machinaris/mainnet/db/  (or ~/.machinaris-FORK/FORK/mainnet/db/ for a fork)
+2. ~/.machinaris/mainnet/wallet/ (or ~/.machinaris-FORK/FORK/mainnet/wallet/ for a fork)
 
 Then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.  Alternatively, you can skip the days of database sync by [downloading the blockchain DB directly](https://www.chia-database.com/).
-
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
