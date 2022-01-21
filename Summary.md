@@ -11,6 +11,6 @@ The Summary table shows a terse display of each blockchain being farmed.  Column
 * ETW: The estimated time to win a block, based on your plot count and the current netspace of the blockchain.  Emphasis on **estimated**.
 * Wallet: The sum of blockchain coins in your wallet plus any in your cold wallets.
 * EDV: Estimated daily value of coins farmed given your total plots size, the blockchain netspace, rewards per block, and blocks per day.
-* EDV$: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your EDV to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
+* EDV US: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your EDV to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
 
 Learn more about Machinaris on the [home page of the wiki](https://github.com/guydavis/machinaris/wiki).
