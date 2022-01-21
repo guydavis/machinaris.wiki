@@ -37,7 +37,7 @@ docker-compose pull
 docker-compose up -d --force-recreate
 ```
 
-On Windows, use Powershell from within your C:\Users\USERNAME\.machinaris folder.
+On Windows, use Powershell from within your C:/Users/USERNAME/.machinaris folder.
 
 On Unraid: 
 1. Stop the Machinaris container from Unraid Admin UI | Docker tab.
