@@ -122,9 +122,9 @@ With Unraid, go the Unraid Admin UI, click Docker tab, then select Machinaris fr
 
 ![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
-Finally, you need to configure both in-container paths in plotman.yaml similar to shown:
+*Bind Propogation*: If you choose to mount the same host path (such as a parent folder and also a child folder) as two different volume mounts, you are doing [bind propogation](https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation) and should append `:rslave` to the volume mount in the docker-compose.yml or Unraid Docker configuration.  NOTE: There is no need to actually add a second volume mount for a descendent child folder of a parent folder already mounted.  Just mount the parent folder and modify the `plots_dir` environment variable to point to each child-folder in the container.
 
-![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_double_plots_dir.png) 
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mount_parent_child_rslave.png) 
 
 ### Why are there no challenges shown on the main Machinaris page?
 
