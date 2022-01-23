@@ -122,15 +122,6 @@ With Unraid, go the Unraid Admin UI, click Docker tab, then select Machinaris fr
 
 ![Unraid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_double_plots_dir.png) 
 
-*RSlave Setting*: If you choose to mount the same host path (such as a parent folder and also a child folder) as two different volume mounts, you are doing [bind propogation](https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation) and should append `:rslave` to the volume mount in the docker-compose.yml or Unraid Docker configuration.  NOTE: There is no need to actually add a second volume mount for a descendent child folder of a parent folder already mounted.  Just mount the parent folder and modify the `plots_dir` environment variable to point to each child-folder in the container.
-
-In this example below, `/mnt/disks/HGST_8.0T1/ChiaPlots` is the parent path and volume mounted to `/plots2`.  There is no need to also volume mount the child folder `/mnt/disks/HGST_8.0T1/ChiaPlots/ChiaPools` as `/plots3` as the folder is already available in the container as `/plots2/ChiaPools`.  So you could just use the parent volume mount and have `plots_dir` include `/plots2:/plots2/ChiaPools` along with other in-container paths.
-
-![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mount_parent_child_rslave.png) 
-
-This is the recommended configuration generally in Unraid for disks mounted via Unassigned Devices.
-If you have Fix Common Problems plugin installed, it will give you a warning to change to the slave option.
-
 ### Why are there no challenges shown on the main Machinaris page?
 
 If you are farming successfully, every 10 secs or so, you should see a new challenge such as this:
