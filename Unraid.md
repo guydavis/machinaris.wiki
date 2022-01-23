@@ -151,3 +151,17 @@ Recent versions of the Unassigned Devices plugin and Common Problems plugin for 
 ### Madmax Plotter Missing
 
 If you get a message that the `chia_plot` plotter has not built and you have waited 15 minutes after launching Machinaris, then you are likely running an older version of Unraid than 6.9.2.  Please upgrade to the current release of Unraid.  
+
+### Unassigned Disks
+
+If you choose to mount the same host path (such as a parent folder and also a child folder) as two different volume mounts, you are doing [bind propogation](https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation) and should append `:rslave` to the volume mount in the docker-compose.yml or Unraid Docker configuration.  
+
+
+This is the recommended configuration generally in Unraid for disks mounted via Unassigned Devices.
+If you have Fix Common Problems plugin installed, it will give you a warning to change to the slave option.
+
+NOTE: There is no need to actually add a second volume mount for a descendent child folder of a parent folder already mounted.  Just mount the parent folder and modify the `plots_dir` environment variable to point to each child-folder in the container.
+
+![Plotman](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mount_parent_child_rslave.png) 
+
+
