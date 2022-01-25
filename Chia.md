@@ -2,6 +2,10 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 ## Farming
 
+### Plot Type
+
+On a new install of Machinaris, Plotman will plot **solo** plots.  If you want to *ever* pool using those plots, it is strongly recommend that you plot **portable** plots (aka NFT plots).  This requires a [few extra steps](https://github.com/guydavis/machinaris/wiki/Pooling#setup-and-config) so is not the default, but it is strongly recommended you do this for flexibility around pooling in the future!
+
 ### Validation
 
 To ensure you are farming successfully, see the Challenges being updated on the Summary page, multiple times a minute.  As well, if pooling, you should see Partial Proofs being sent to your pool as proof of space.
@@ -13,6 +17,8 @@ On the Farming page, each plot will be eventually Checked ('c' column) and Analy
 ### Analyze
 
 If the plot was made with Machinaris, then Plotman will have an Analyze result showing the time spent during plotting for it.  The absence of a stop-watch icon indicates the plot has either not been analyzed yet (too new) or, more likely, that the plot was created outside Machinaris by some other plotting software.  Such external plots are fine, they will be farmed, you just won't see the Plotman Analyze result showing plotting speed for them.
+
+![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plot_analyze.png)
 
 ### Config
 Visit the Settings | Farming page to view and edit the Chia configuration file via the Machinaris WebUI as shown here:
@@ -153,18 +159,6 @@ plotting:
                 no_numa: false        # Whether to disable NUMA memory support or not
 ```
 
-### Harvesting
+## Harvesting
 
 To launch Machinaris on another computer with plots, which will connect to your Machinaris fullnode, please see the [[Workers]] page.
-
-## Analyze
-
-Using Plotman, Machinaris is able to offer an analysis of the time spent in each plotting phase for completed plots.  This includes plots created on other Machinaris systems, such as a [worker](https://github.com/guydavis/machinaris/wiki/Workers) connected to the Machinaris controller.
-
-To view the stats, just click on the small stopwatch icon to the far right of the Plots table on Farming page.
-
-![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plot_analyze.png)
-
-Notes: Machinaris checks for the plot job log (by plot_id) on all connected and responding workers (including the fullnode if plotting).  If the plot_id appear in no completed plot job files (~/.machinaris/plotman/logs/), then you will see an error such as this:
-
-![Not Found](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plot_analyze_not_found.png)
