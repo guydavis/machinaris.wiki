@@ -8,6 +8,8 @@
 * => [Autoplot](#autoplot)
 * [Plotting View](#plotting-view)  
 
+**NOTE**: On a new install of Machinaris, Plotman will plot **solo** plots.  If you want to *ever* pool using those plots, it is strongly recommend that you plot **portable** plots (aka NFT plots).  This requires a [few extra steps](https://github.com/guydavis/machinaris/wiki/Pooling#setup-and-config) so is not the default, but it is strongly recommended you do this for flexibility around pooling in the future!
+
 # Plotman Config
 
 Visit the Settings | Plotting page to view and edit the Plotman configuration file via the Machinaris WebUI as shown here:
