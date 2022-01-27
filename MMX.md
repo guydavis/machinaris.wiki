@@ -60,7 +60,7 @@ Please post questions and issues in the #development channel of the Machinaris [
 
 ## Can I use my GPU?
 
-Maybe.  This needs to be investigated, tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
+Probably soon. This needs to be [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
 
 ## Where can I learn about MMX?
 
