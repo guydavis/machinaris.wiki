@@ -45,13 +45,14 @@ On Unraid:
 3. Start the Machinaris container from Unraid Admin UI | Docker tab.
 4. Wait 10-15 minutes for data to re-populate, then browse to http://UNRAID_TOWER_NAME:8296
 
-## Reset Chia Config/Wallet/Blockchain
+## Reset Blockchain Config
 
 Sometimes, even after multiple restarts of the Chia (or fork) container, the farming and/or wallet services simply do not start correctly.  You may see repeated errors about "failing to connect" or "port not listening" in the logs outlined above.  If you are certain that `chia farm summary` and/or `chia wallet show` is not good and not correcting itself, you can first try to delete the current Chia config.yaml and restart.  The file for Chia is: `~/.machinaris/mainnet/config/config.yaml`. The file for a Fork would be: `~/.machinaris-FORK/FORK/mainnet/config/config.yaml`.
 
 This will force a fresh (recent) configuration file to reset to the Chia/fork defaults.  This can sometimes fix issues.
 
-However, if after a restart, and waiting 20-30 minutes, the Chia farmer or wallet still will not work, you may need to stop the container and delete these databases:
+## Reset Blockchain Database
+If after a restart, and waiting 20-30 minutes, the Chia/fork farmer or wallet still will not work, you may need to stop the container and delete these databases:
 1. ~/.machinaris/mainnet/db/  (or ~/.machinaris-FORK/FORK/mainnet/db/ for a fork)
 2. ~/.machinaris/mainnet/wallet/ (or ~/.machinaris-FORK/FORK/mainnet/wallet/ for a fork)
 
