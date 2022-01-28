@@ -60,7 +60,7 @@ Please post questions and issues in the #development channel of the Machinaris [
 
 ## Can I use my GPU?
 
-Yes, you'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime). 
+Yes, you'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
 
 Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/):
 * add 3 variables to environment section, 
@@ -74,9 +74,12 @@ environment:
     - NVIDIA_DRIVER_CAPABILITIES=compute,utility 
 ```
 
-For Unraid, install the Nvidia Driver plugin, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
+OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
-Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, e.g. -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
+Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
+```
+-e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
+```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
 
 This is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
