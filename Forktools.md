@@ -1,4 +1,4 @@
-Machinaris includes the excellent [Forktools](https://github.com/Qwinn1/forktools) command-line tools inside each fork container.  To tune your blockchain, update the configuration per worker on the "Settings | Tools" page. 
+Machinaris includes the excellent [Forktools](https://github.com/Qwinn1/forktools) command-line tools inside each fork container.  To tune your blockchain, update the configuration per worker on the "Settings | Tools" page (v0.6.9 or later).  Earlier versions modify `~/.machinaris/forktools/ftconfigs/config.forkfixconfig` by hand.
 
 ## Target Peer Count
 
