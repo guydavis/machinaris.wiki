@@ -6,7 +6,7 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 The Machinaris home page will show two charts for Chia farming status:
 1. Challenges from Harvesters - This chart displays the result of parsing the mainnet/log/debug.log file of the blockchain and presents how quickly each harvester is responding to blockchain challenges from the fullnode.  Ideally you would like to see under 5 seconds.  Anything over 30 seconds means you are not successfully responding fast enough to possibly win a block reward.  That would indicate you need to tune your farm.  NOTE: There is about a 2 minute (+/- 30 seconds) window from current time for Machinaris to collect these recent challenges and present them.
-2. Partial Proofs for Pools - This chart displays the result of parsing the mainnet/log/debug.log file of the blockchain and presents partial proofs submitted to your selected [[Pooling|Pool]].  You should see a consistent stream of these each hour.  A gap indicates you are not successfully pooling and your farm requires correction and/or restart.
+2. Partial Proofs for Pools - This chart displays the result of parsing the mainnet/log/debug.log file of the blockchain and presents partial proofs submitted to your selected [[Pool|Pooling]].  You should see a consistent stream of these each hour.  A gap indicates you are not successfully pooling and your farm requires correction and/or restart.
 
 ### Plot Type
 
