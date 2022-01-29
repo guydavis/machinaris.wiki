@@ -52,7 +52,7 @@ then restart the Machinaris-MMX container.
 
 # Submitting Issue Reports
 
-Please post questions and issues in the #development channel of the Machinaris [Discord](https://discord.gg/mX4AtMTt87).  Thanks for testing this very early-stage blockchain!
+Please post questions and issues in the #development channel of the Machinaris [Discord](https://discord.gg/mX4AtMTt87).  Thanks for testing this early-stage blockchain!
 
 # Frequently Asked Questions
 
