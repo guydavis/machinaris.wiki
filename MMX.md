@@ -1,8 +1,6 @@
 [MMX](https://github.com/madMAx43v3r/mmx-node) is Proof of Space and Time (PoST) crypto. MMX is **NOT** simply a [fork](https://github.com/guydavis/machinaris/wiki/Forks) of Chia however, being a fresh codebase on a new blockchain.  They **DO NOT** share the same plot files.
 
-MMX support in Machinaris is at an early stage and requires you run `:develop` images on all your Machinaris containers.  Expect things to break as you upgrade frequently.  If this does not sound fun to you, then stick with the last official release (aka `:latest` images), waiting a few weeks for this integration to stabilize.
-
-That said, I welcome feedback from those brave enough to test.  MMX looks like a very promising blockchain and Machinaris will be there to provide a useful WebUI, with monitoring and control of farming and plotting, as MMX progresses.
+MMX support in Machinaris is at an early stage and requires you run `:develop` images on all your Machinaris containers.  Expect to upgrade frequently as the upstream blockchain project is very active. I welcome feedback from those keen to test.  MMX looks like a very promising blockchain and Machinaris will be there to provide a useful WebUI, with monitoring and control of farming and plotting, as MMX progresses.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_summary.png)
 
@@ -83,6 +81,12 @@ Ideally you can target the device by position or GUID, which you can later overr
 -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+
+## Are MMX Workers Supported?
+
+Yes, a Machinaris [[Worker|Workers]] can be configured by visiting the Workers page of the Machinaris WebUI.  Click the 'New Worker' button to create a `docker-compose.yml` to run on your worker system.  This worker can perform either MMX harvester, MMX plotting, or both!
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_new_worker.png)
 
 ## Where can I learn about MMX?
 
