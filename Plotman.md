@@ -1,4 +1,4 @@
-##### Table of Contents  
+**Table of Contents**
 * [Plotman Config](#plotman-config)  
 * => [Temporary Storage](#temporary-storage) 
 * => [Destination Storage](#destination-storage)  
