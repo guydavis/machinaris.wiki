@@ -62,18 +62,17 @@ Yes, this is being [investigated](https://github.com/guydavis/machinaris/issues/
 
 You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
 
-Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/):
-* add 3 variables to environment section, 
-* place `runtime` on a separate line:
-
+Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
+Extend the existing `environment` section and add the new `device_requests` section.
 ```
-runtime: nvidia
-environment:
-    - OPENCL_GPU=nvidia
-    - NVIDIA_VISIBLE_DEVICES=0
-    - NVIDIA_DRIVER_CAPABILITIES=compute,utility 
+    environment:
+        - OPENCL_GPU=nvidia
+        - NVIDIA_VISIBLE_DEVICES=0
+        - NVIDIA_DRIVER_CAPABILITIES=compute,utility 
+    device_requests:
+        - capabilities:
+            - "gpu"
 ```
-
 OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
 Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
