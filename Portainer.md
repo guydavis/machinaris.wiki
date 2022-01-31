@@ -10,6 +10,8 @@ Most users will want to run a full-node with all services started and full-funct
 
 If you do forget and leave the `mnemonic.txt` lines in place, you MUST launch only the main `machinaris` container first on initial setup.  Do not allow Portainer to randomly launch any container in an unordered fashion.  This means leaving the [[forks]] containers off on initial setup.
 
+Due to this failing of Portainer, please manually copy the `mnemonic.txt` file that is created for the Machinaris-Chia container over to the Machinaris-[FORK] containers, in the root of their appdata folder.
+
 Check out this great video from [Digital Spaceport](https://www.youtube.com/channel/UCiaQzXI5528Il6r2NNkrkJA) for installing Machinaris in Portainer on Ubuntu:
 
 [![Digital Spaceport](https://img.youtube.com/vi/737WNlNRDXE/0.jpg)](https://www.youtube.com/watch?v=737WNlNRDXE)
