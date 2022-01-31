@@ -73,7 +73,7 @@ Extend the existing `environment` section and add the new `device_requests` sect
         - capabilities:
             - "gpu"
 ```
-(alternatively, some versions of `docker-compose` prefer just `runtime: nvidia`)
+(alternatively, some versions of `docker-compose` prefer just `runtime: nvidia` instead of `device_requests`)
 
 OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
