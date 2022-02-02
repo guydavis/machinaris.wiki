@@ -140,4 +140,4 @@ WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_m
 
 ## Disable Building
 
-Bladebit is built when the container launches, so you want to disable plotter build for fullnodes  & plotters (not happening on harvesters regardless of blockchain), then you can set env var: `bladebit_skip_build` with value `true`.  
+Bladebit is built when the container launches, so if you want to disable plotter build for fullnodes  & plotters (not happening on harvesters regardless of blockchain), then you can set env var: `bladebit_skip_build` with value `true`.  
