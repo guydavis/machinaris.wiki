@@ -18,7 +18,9 @@ To ensure you are farming successfully, see the Challenges being updated on the 
 
 ### Check
 
-On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The absence of an icon in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. 
+On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be sorted and/or filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The absence of an icon in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. 
+
+![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plots_check.png)
 
 ### Analyze
 
