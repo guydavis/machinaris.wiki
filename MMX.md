@@ -58,22 +58,28 @@ Please post questions and issues in the #development channel of the Machinaris [
 
 ## Can I use my GPU?
 
-Yes, this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share.
+Yes, probably on Linux and Unraid, probably not on Windows.  However this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
+
+### Nvidia
 
 You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
 
 Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
-Extend the existing `environment` section and add the new `device_requests` section.
+Extend the existing `environment` section  
 ```
     environment:
         - OPENCL_GPU=nvidia
         - NVIDIA_VISIBLE_DEVICES=0
-        - NVIDIA_DRIVER_CAPABILITIES=compute,utility 
+        - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+```
+
+Then add either a new `device_requests` section (at same level as `environment`)
+```
     device_requests:
         - capabilities:
             - "gpu"
 ```
-(alternatively, some versions of `docker-compose` prefer just `runtime: nvidia` instead of `device_requests`)
+Alternatively, some versions of `docker-compose` prefer just `runtime: nvidia` instead of `device_requests:`)
 
 OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
@@ -82,6 +88,17 @@ Ideally you can target the device by position or GUID, which you can later overr
 -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+
+### AMD 
+
+For AMD GPUs, please follow this [driver guide](https://linuxhandbook.com/setup-opencl-linux-docker/) (AMD section part-way down) to install the driver on your Host system.  
+
+Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
+Extend the existing `environment` section  
+```
+    environment:
+        - OPENCL_GPU=amd
+```
 
 ## Are MMX Workers Supported?
 
