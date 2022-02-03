@@ -91,13 +91,17 @@ Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/contain
 
 ### AMD 
 
-For AMD GPUs, please follow this [driver guide](https://linuxhandbook.com/setup-opencl-linux-docker/) (AMD section part-way down) to install the driver on your Host system.  
-
-Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
-Extend the existing `environment` section  
+For AMD GPUs, as per this [tutorial](https://linuxhandbook.com/setup-opencl-linux-docker/) (AMD section part-way down), please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/). Extend the existing `environment` section  
 ```
     environment:
         - OPENCL_GPU=amd
+```
+and add the following `devices` section at the same level as `environment`:
+
+```
+    devices:
+        - "/dev/kfd:/dev/kfd"
+        - "/dev/dri/:/dev/dri/"
 ```
 
 ## Are MMX Workers Supported?
