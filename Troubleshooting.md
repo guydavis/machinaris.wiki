@@ -118,5 +118,6 @@ If you run out of memory on the host when farming multiple blockchains, I recomm
 * --memory=4GB caps memory usage, if swap is available the same amount is made available (as a maximum), swapiness is same as host.
 * --memory=4GB --memory-swap=10GB allows you to specify combined memory + swap (this example would give 6GB swap limit), swapiness is same as host.
 * --memory=4GB --memory-swap=10GB --memory-swappiness=10 swapiness value can be set for the container, allowing you to be more or less aggressive with swap that host settings
+
 For Unraid, these args go in Extra Parameters of the template)
 NOTE: being too aggressive with memory limits can lead to OOM kills of farming process 
