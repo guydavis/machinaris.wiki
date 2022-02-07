@@ -170,3 +170,17 @@ plotting:
 ## Harvesting
 
 To launch Machinaris on another computer with plots, which will connect to your Machinaris fullnode, please see the [[Workers]] page.
+
+### Troubleshooting
+
+To troubleshoot harvesting issues such as slow/low pool partial submissions:
+1) On the index page, watch for abnormally long challenge response times (5+ secs) on the "Chia - Challenges from Harvesters"
+2) On the index page, watch that you are submitting pool partials regularly in the "Chia - Partial Proofs for Pools" chart.
+
+If above charts indicate problems, then you can delve deeper, looking for stale submissions.  Try this on the Chia fullnode system:
+```
+docker exec -it machinaris bash
+cd /root/.chia/mainnet/log
+grep -i "The partial is too late" debug.log
+```
+Ideally you have no, or very few, of these late submission log entries.  If you have many, then its possible one or more of your harvester systems is simply responding too slowly to challenges.  See #1 above.
