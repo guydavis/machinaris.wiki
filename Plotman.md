@@ -121,6 +121,7 @@ archiving:
                 host: SERVERNAME
                 rsync_port: 12000
                 site: disks
+                options: --preallocate --bwlimit=100000 --remove-source-files --skip-compress plot --whole-file
  ...
 ```
 
