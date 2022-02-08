@@ -36,12 +36,20 @@ Then don't forget to hit the Save button!
 
 # Grafana
 
-*Note: This was a user-contributed solution provided in May 2021.  It has not be validated with more recent versions of Machinaris.*
+The Grafana dashboard platform can be used to build beautiful reporting of your Chia farming and plotting.  Here are some great pre-built dashboards to try.
 
-The Grafana dashboard platform can be used to build beautiful reporting of your Chia farming and plotting.  Here are some great pre-built dashboards to try:
+## Chia-Monitor
+
+![](https://github.com/philippnormann/chia-monitor/raw/main/.readme/grafana.png)
+
+[Chia-Monitor](https://github.com/philippnormann/chia-monitor) requires you run an external Grafana and Prometheus service.  
 
 ## ChiaMon
+
+*Note: This was a user-contributed solution provided in May 2021.  It has not be validated with more recent versions of Machinaris.*
+
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chiamon_machinaris_01.png)
+
 ### Unraid
 **Prerequirements**
 * in a normal Unraid Setup the appdata is located in `/mnt/user/appdata`  
