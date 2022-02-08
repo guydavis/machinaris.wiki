@@ -51,7 +51,7 @@ The Grafana dashboard platform can be used to build beautiful reporting of your 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chiamon_machinaris_01.png)
 
 ### Unraid
-**Prerequirements**
+**Prerequisites:**
 * in a normal Unraid Setup the appdata is located in `/mnt/user/appdata`  
 * Setup Machinaris from the 'Community Applications' Page
 * check that `git` is installed (verify with `git --version`)
