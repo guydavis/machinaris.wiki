@@ -6,7 +6,8 @@
 * => [Plotting](#plotting) 
 * => [Archiving](#archiving) 
 * => [Autoplot](#autoplot)
-* [Plotting View](#plotting-view)  
+* [Plotting View](#plotting-view)
+* [Troubleshooting](#troubleshooting)  
 
 **NOTE**: On a new install of Machinaris, Plotman will plot **solo** plots.  If you want to *ever* pool using those plots, it is strongly recommended that you plot **portable** plots (aka NFT plots).  This requires a [few extra steps](https://github.com/guydavis/machinaris/wiki/Pooling#setup-and-config) so is not the default, but you should do this for flexibility around pooling in the future!
 
@@ -172,3 +173,27 @@ The Plotting page shows the `plotman status` output including the following colu
 * user: [Time spent](https://stackoverflow.com/a/556411/3072265) by process executing its own code.
 * sys: [Time spent](https://stackoverflow.com/a/556411/3072265) by the process executing OS kernel code.
 * io: Time spent by the process waiting on disk input/output.
+
+# Troubleshooting
+
+If, upon staring the `plotman` monitor from the Plotting page, you do not see a running plot job (chia, madmax, or bladebit) after a minute or so, then it is possible the plotter is immediately erroring out on launch.  Reasons are varied and include: 
+* Failure to write to either the `tmp`, `tmp2` (optional), or `dst` (optional) paths.
+* Lack of memory resources
+* Invalid plotting configuration, such as missing `farmer_pk`.  Or leaving both `pool_pk` and `pool_contract_address` enabled at same time... pick one. Or invalid configuration format, etc...  See Settings | Plotting page and pay attention to error message when you click save.
+* Failure to contact the remote plotting system.  See Workers page for status.
+
+To find issues on the plotter system, please try manual plotting on your plotter system (not on the fullnode):
+```
+docker exec -it machinaris bash
+plotman status
+plotman plot
+```
+
+In another shell on the same system, monitor the Plotman job log for the most recent plotting:
+```
+docker exec -it machinaris bash
+cd /root/.chia/plotman/logs
+tail -n 200 -f $(ls -1tr | tail -n 1)
+```
+
+This approach completely removes the Machinaris WebUI from the mix, leaving only Plotman invoking your plotter.  Hopefully the Plotman log will make clear the issue you are encountering.  When you know the cause, you can correct it.  If not clear how to address, please ask for [help in the Discord](https://discord.gg/mX4AtMTt87).
