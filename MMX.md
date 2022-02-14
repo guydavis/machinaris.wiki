@@ -101,6 +101,51 @@ and add the following `devices` section at the same level as `environment`:
         - "/dev/dri/:/dev/dri/"
 ```
 
+### Intel iGPU
+
+For intel GPU support do the following:
+1. Install the intel drivers
+1. sudo apt install clinfo
+1. sudo apt install intel-opencl-icd
+
+Add "device mapping" and a flag so the the machinaris installation scripts know they should install the intel driver (you have to do this, like you did for AMD)
+```
+        environment:
+            (...)
+            - worker_api_port=8940 
+            - plots_dir=/plots-farm-001:/plots-farm-002:/plots-farm-003
+            - blockchains=mmx 
+            - bladebit_skip_build=true
+            - madmax_skip_build=true
+            - farmr_skip_launch=true
+-->         - OPENCL_GPU=intel
+        devices:
+==>         - /dev/dri:/dev/dri # For intel GPU access
+        ports:
+            - 8940:8940
+            - 12334:12334
+            - 11330:11330
+```
+
+On the host machine do no forget to add the user that runs the container to the "video" and "render" groups.
+sudo adduser $USER video
+sudo adduser $USER render
+
+To see if it worked, after the container starts, connect to it and type "clinfo"
+docker exec -it machinaris-mmx bash
+clinfo
+
+You should see something like
+root@localhost:/chia-blockchain# clinfo 
+Number of platforms                               1
+  Platform Name                                   Intel(R) OpenCL HD Graphics
+  Platform Vendor                                 Intel(R) Corporation
+  Platform Version                                OpenCL 3.0 
+  Platform Profile                                FULL_PROFILE
+ (edited)
+
+I've an intel J4125. 
+
 ## Are MMX Workers Supported?
 
 Yes, a Machinaris [[Worker|Workers]] can be configured by visiting the Workers page of the Machinaris WebUI.  Click the 'New Worker' button to create a `docker-compose.yml` to run on your worker system.  This worker can perform either MMX harvester, MMX plotting, or both!
