@@ -66,3 +66,10 @@ docker-compose up -d --force-recreate
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
 
+# Troubleshooting
+
+Some solutions for problems encountered by Machinaris users.
+
+## High Memory Usage with ZFS
+
+One Machinaris user encountered very high memory usage when holding a **lot** of plots on ZFS.  He pointed to the possible cause being the background `plots check` Machinaris requests of the Chia CLI.  Combined with this [known issue of ZFS+Ubuntu](https://askubuntu.com/questions/1230150/is-zfs-on-ubuntu-20-04-using-a-ton-of-memory), a lot of memory was being used.
