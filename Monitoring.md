@@ -44,6 +44,8 @@ The Grafana dashboard platform can be used to build beautiful reporting of your 
 
 [Chia-Monitor](https://github.com/philippnormann/chia-monitor) requires you run an external Grafana and Prometheus service.  
 
+*NOTE*: Integration with Machinaris needs help!  Please contribute your experience using them together.
+
 ## ChiaMon
 
 *Note: This was a user-contributed solution provided in May 2021.  It has not be validated with more recent versions of Machinaris.*
