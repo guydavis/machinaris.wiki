@@ -7,11 +7,16 @@ Machinaris in v0.7+ supports internationalization (i18n) through the efforts of 
 
 # Translations
 
-Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browsers requested language and the supported locales (above). The fallback default is `en` (English).
+Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browsers requested language and the supported locales (above). The fallback default is `en` (English).  For those interested, Machinaris uses [Flask-Babel](https://pythonhosted.org/Flask-BabelEx/) for i10n.
 
 ## Contributing
 
+First, check if your locale is listed above.  If not, let me know in via an [Issue](https://github.com/guydavis/machinaris/issues), [Discussion](https://github.com/guydavis/machinaris/discussions), or [Discord](https://discord.gg/mX4AtMTt87).  I'll generate a set of `messages.po` files for your locale, which you can then translate.  The translation files are found here:
 
+* [Web messages](https://github.com/guydavis/machinaris/tree/develop/web/translations)
+* [API messages](https://github.com/guydavis/machinaris/tree/develop/api/translations)
+
+Following the [contribution guidelines](https://github.com/guydavis/machinaris/blob/main/.github/CONTRIBUTING.md#submitting-a-pull-request), please fork the Machinaris repository, edit the `messages.po` files for your locale, then commit them and send me a Merge Request.
 
 # Number Formats
 
