@@ -5,6 +5,8 @@ Machinaris in v0.7+ supports internationalization (i18n) through the efforts of 
 * it: Italian
 * zh: Chinese
 
+More locales are coming... please [request yours](https://github.com/guydavis/machinaris/issues).
+
 # Translations
 
 Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browsers requested language and the supported locales (above). The fallback default is `en` (English).  For those interested, Machinaris uses [Flask-Babel](https://pythonhosted.org/Flask-BabelEx/) for i18n.
