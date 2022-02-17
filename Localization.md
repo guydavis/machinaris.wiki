@@ -1,13 +1,13 @@
 Machinaris in v0.7+ supports internationalization (i18n) through the efforts of volunteers bring localization (l10n) translations to the application.  The following locales are currently supported, though additional translations may be needed.  Please <a href="https://github.com/guydavis/machinaris/wiki/Localization#contributing">contribute</a>!
-* de
-* en
-* fr
-* it
-* zh
+* de: German
+* en: English
+* fr: French
+* it: Italian
+* zh: Chinese
 
 # Translations
 
-Each browser request sends an 'Accept-Language' weighted 
+Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browsers requested language and the supported locales (above). The fallback default is `en` (English).
 
 ## Contributing
 
