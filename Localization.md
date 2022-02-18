@@ -24,7 +24,7 @@ Following the [contribution guidelines](https://github.com/guydavis/machinaris/b
 
 **Work in Progress**
 
-Machinaris uses [Babel] to support locale-dependent [number and currency formatting](https://babel.pocoo.org/en/latest/api/numbers.html).  
+Machinaris uses [Babel](https://babel.pocoo.org/en/latest/index.html) to support locale-dependent [number and currency formatting](https://babel.pocoo.org/en/latest/api/numbers.html).  
 
 # Date Formats
 
