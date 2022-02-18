@@ -30,4 +30,6 @@ Machinaris uses [Babel](https://babel.pocoo.org/en/latest/index.html) to support
 
 There is only one true date format: <a href="https://www.reddit.com/r/ISO860">ISO8601</a>.  Seriously though, this allows easy sorting in tables by date column.
 
+<a href="https://xkcd.com/1179/">
 <img src="https://imgs.xkcd.com/comics/iso_8601.png"/>
+</a>
