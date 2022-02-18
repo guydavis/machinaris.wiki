@@ -22,6 +22,10 @@ Following the [contribution guidelines](https://github.com/guydavis/machinaris/b
 
 # Number Formats
 
+**Work in Progress**
+
+Machinaris uses [Babel] to support locale-dependent [number and currency formatting](https://babel.pocoo.org/en/latest/api/numbers.html).  
+
 # Date Formats
 
 There is only one true date format: <a href="https://www.reddit.com/r/ISO860">ISO8601</a>.  Seriously though, this allows easy sorting in tables by date column.
