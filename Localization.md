@@ -9,6 +9,8 @@ More locales are coming... please [request yours](https://github.com/guydavis/ma
 
 # Translations
 
+**Work in Progress**
+
 Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browser's requested language and the supported locales (above). The fallback default is `en` (English).  For those interested, Machinaris uses [Flask-Babel](https://pythonhosted.org/Flask-BabelEx/) for i18n.
 
 ## Contributing
