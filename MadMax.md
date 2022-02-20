@@ -142,7 +142,7 @@ Here are some advanced settings for Madmax.
 
 ## Disable Building
 
-Madmax is built when the container launches, so you want to disable plotter build for fullnodes  & plotters (only in Chia, Chives, and MMX, also not happening on harvesters regardless of blockchain), then you can set env var: `madmax_skip_build` with value `true`.  
+Madmax is built when the container launches, so if you want to disable plotter build for fullnodes  & plotters (only in Chia, Chives, and MMX, also not happening on harvesters regardless of blockchain), then you can set env var: `madmax_skip_build` with value `true`.  
 
 ## N-plots
 
