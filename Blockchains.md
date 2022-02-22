@@ -41,9 +41,9 @@ Then also watch the `~/.machinaris-maize/maize/mainnet/log/debug.log` file as th
 
 ## Blockchain Download
 
-**NOTE**: Requires version v0.6.9+ of Machinaris (currently `:test` images as of 2022-01-12)
+A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automtaically download from [https://www.chia-database.com/](https://www.chia-database.com/).
 
-A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach.   Download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: Cactus, Chia, Chives, Flax, Flora, HDDCoin, Staicoin, Stor
+Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: Cactus, Chia, Chives, Flax, Flora, HDDCoin, Staicoin, Stor
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download_progress.png)
 
