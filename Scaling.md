@@ -21,9 +21,6 @@ Restart the full-node container after changing these settings.
 
 # Harvesters
 
-By default, status is gathered and sent to the controller roughly every 2 minutes.  This works well for smaller farms, but very large farms need a slower pace to avoid overloading the controller.  Edit the config file at: 
-* `~/.machinaris[-FORK]/machinaris/config/api.cfg` to hold `STATUS_EVERY_X_MINUTES = 10`
-
 The default Chia setting to check for new plots appearing on disks is once every two minutes.  For harvester (and full-node) systems with many drives and many plots, this can mean challenges do not get responded to in a timely fashion.  Machinaris, thru the Forktools utility, increases this refresh rate to once every 30 minutes.  However, on systems which are "fully-plotted", not regularly gaining new plot files, this can be increased even further to once every 5 hours or more.
 
 To change this setting, visit the Settings | Farming page of the Machinaris WebUI, find the `plots_refresh_parameter: interval_seconds:` and increase beyond 1800 seconds.  Note: for some older blockchains such as Chives and Staicoin, this value is held in `plot_loading_frequency_seconds`.  Restart the container after saving this settings change.
