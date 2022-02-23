@@ -14,7 +14,7 @@ The following are some settings to tune as your farm gets very large, to ensure 
 By default, status is gathered roughly every 2 minutes.  This works well for smaller farms, but very large farms need a slower pace.  Edit the config file at: 
 * `~/.machinaris[-FORK]/machinaris/config/api.cfg` to hold `STATUS_EVERY_X_MINUTES = 10`
 
-By default, challenges are shown for the last 15 minutes.  For a large number of harvesters, this can slow the Summary page chart down.  To narrow the time range: 
+On the Chia fullnode (aka Machinaris controller), by default, challenges are shown for the last 15 minutes.  For a large number of harvesters, this can slow the Summary page chart down.  To narrow the time range: 
 * `~/.machinaris/machinaris/config/web.cfg` to hold `MAX_CHART_CHALLENGES_MINS = 5`
 
 Restart the full-node container after changing these settings.
