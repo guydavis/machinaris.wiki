@@ -1,6 +1,8 @@
-Each blockchain's fullnode participates in multiple peer connections.
+Each blockchain's fullnode participates in multiple peer connections.  Machinaris will optionally geolocate your peer connections if you enable this feature.
 
 # Geolocation Map
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/geolocation.png)
 
 ## Map Settings
 
