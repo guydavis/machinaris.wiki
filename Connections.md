@@ -2,11 +2,13 @@ Each blockchain's fullnode participates in multiple peer connections.  Machinari
 
 # Geolocation Map
 
-![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/geolocation.png)
+![Map](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/geolocation.png)
 
 ## Map Settings
 
 To enable the mapping of peer connections, click the Settings button (gear icon) on the top-right of the Connections page in the Machinaris WebUI.  Then enter your own access credentials for Maxmind (required) and Mapbox (optional).
+
+![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/geolocation_settings.png)
 
 ### Maxmind
 
