@@ -3,6 +3,7 @@ Machinaris in v0.7+ supports internationalization (i18n) through the efforts of 
 * en: English
 * fr: French
 * it: Italian
+* pt: Portuguese
 * zh: Chinese
 
 More locales are coming... please [request yours](https://github.com/guydavis/machinaris/issues).
