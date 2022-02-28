@@ -1,9 +1,9 @@
 Machinaris in v0.7+ supports internationalization (i18n) through the efforts of volunteers contributing their local translations to the application.  The following locales are currently supported, though additional translations will be needed.  Please <a href="https://github.com/guydavis/machinaris/wiki/Localization#contributing">contribute</a>!
-* de: German
+* de-DE: German
 * en: English
-* fr: French
-* it: Italian
-* pt: Portuguese
+* fr-FR: French
+* it-IT: Italian
+* pt-PT: Portuguese
 * zh: Chinese
 
 More locales are coming... please [request yours](https://github.com/guydavis/machinaris/issues).
