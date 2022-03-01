@@ -45,6 +45,32 @@ You can now make changes to the code you checked out.  A simple Control-C in eit
 
 Once you have some changes you would like to propose as a pull request, please follow the [Github giude](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) and see below.
 
+### Updating Translations
+
+For [[Localization]], if you would like to update the translation files:
+
+```
+docker exec -it machinaris bash
+cd /code/machinaris
+./scripts/i18n/extract.sh
+... edit the messages.po files in /code/machinaris/web/translations (for example)...
+./scripts/i18n/extract.sh
+```
+Then restart the WebUI in another shell with:
+```
+docker exec -it machinaris bash
+cd /machinaris/
+./scripts/stop_machinaris.sh
+./scripts/dev/start-web.sh
+```
+At same time, run the API server too in another shell:
+```
+docker exec -it machinaris bash
+cd /machinaris/
+./scripts/dev/start-api.sh
+```
+Then browse to the WebUI and you should see your updated translations.
+
 ## Submitting a pull request
 
 If you've decided to fix a bug, even something as small as a single-letter typo then great! Anything that improves the code/documentation for all future users is warmly welcomed.
