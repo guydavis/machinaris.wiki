@@ -4,7 +4,7 @@ The [Chives Network](https://gitee.com/ext9/ext9-blockchain) is a forked clone o
 
 ## Keys
 
-Chives is unique among Chia forks in that it can use a different key/mnemonic than your Chia farm as Chives has its own plots.  To simplify and ease initial setup of the Machinaris-Chives containers (and all other forks), Machinaris will use the Chia mnemonic key with this line in the `docker-compose.yml` which mounts the Chia mnemonic read-only inside the Chives container.  This is automatic and easy.
+Chives is unique among Chia forks in that it can use a different key/mnemonic than your Chia farm as Chives has its own plots.  To simplify and ease initial setup of the Machinaris-Chives containers (and all other forks), Machinaris will use the Chia mnemonic key with this line in the `docker-compose.yml` which mounts the Chia mnemonic read-only inside the Chives container.  This is automatic and easy *for new users*.
 
 ```
         volumes: 
