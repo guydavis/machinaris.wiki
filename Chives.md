@@ -2,6 +2,25 @@
 
 The [Chives Network](https://gitee.com/ext9/ext9-blockchain) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  Chives uses it's own plots, distinct from Chia and other blockchains.  Chives operates on a different network port too, so be sure to port-forward tcp/9699 at your router.
 
+## Keys
+
+Chives is unique among Chia forks in that it can use a different key/mnemonic than your Chia farm as Chives has its own plots.  To simplify and ease initial setup of the Machinaris-Chives containers (and all other forks), Machinaris will use the Chia mnemonic key with this line in the `docker-compose.yml` which mounts the Chia mnemonic read-only inside the Chives container.  This is automatic and easy.
+
+```
+        volumes: 
+            - ~/.machinaris-chives:/root/.chia 
+            - ~/.machinaris/mnemonic.txt:/root/.chia/mnemonic.txt:ro
+```
+
+However, if you are coming from an existing Chives farm where you already have your own Chives key (and plots), then you may as an advanced user, simply delete this line from your `docker-compose.yml` under the `machinais-chives` section:  
+```
+            - ~/.machinaris/mnemonic.txt:/root/.chia/mnemonic.txt:ro
+```
+With this line removed, you must manually place your **Chives key** (mnemonic phrase) into this file on your host system instead:
+```
+~/.machinaris-chives/mnemonic.txt
+```
+
 ## Summary Page
 
 When Chives farming is enabled, the Summary will include a display of Chives Total Farmed, Chives Netspace Size, and Chives Estimated Time to Win.
