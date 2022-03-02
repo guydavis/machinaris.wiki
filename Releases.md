@@ -27,7 +27,7 @@ docker-compose up -d --force-recreate
 
 ### Downgrading
 
-NOTE: Sometimes a downgrade is not advised.  For example, if the version of Chia is newer in `:develop` images than in `:latest`, then results may be as you expect.  You're better to wait on `:develop` for a full release, then switch `:latest` when all streams are identical.
+NOTE: Sometimes a downgrade is not advised.  For example, if the version of Chia is newer in `:develop` images than in `:latest`, then results may **not** be as you expect.  You're better to wait on `:develop` for a full release, then switch `:latest` when all streams are identical.
 
 To downgrade to a different stream of Machinaris, simply change the image tag (end of the `image` line in your `docker-compose.yml`) from `:test` to `:latest` (for example), then:
 ```
