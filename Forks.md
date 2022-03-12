@@ -17,6 +17,7 @@ The Chia network port is tcp/8444, but each fork has its own:
 * [[Maize]] - port-forward: tcp/8644
 * [[NChain]] - port-forward: tcp/58445
 * [[SHIBGreen]] - port-forward: tcp/7442
+* [[Silicoin]] - port-forward: tcp/22222
 * [[Staicoin]] - port-forward: tcp/1999
 * [[Stor]] - port-forward: tcp/8668  
 
