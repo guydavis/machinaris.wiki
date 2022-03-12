@@ -22,6 +22,14 @@ On the Farming page, each plot will be eventually Checked ('c' column) and Analy
 
 ![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plots_check.png)
 
+NOTE: If your farmer hardware is insufficient to execute `chia plots check`, then you can disable this automated checking by setting this environment variable on container launch:
+
+```
+environment:
+    - plots_check_analyze_skip: true
+    ... 
+``` 
+
 ### Analyze
 
 If the plot was made with Machinaris, then Plotman will have an Analyze result showing the time spent during plotting for it.  The absence of a stop-watch icon indicates the plot has either not been analyzed yet (too new) or, more likely, that the plot was created outside Machinaris by some other plotting software.  Such external plots are fine, they will be farmed, you just won't see the Plotman Analyze result showing plotting speed for them.
