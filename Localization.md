@@ -10,8 +10,6 @@ More locales are coming... please [request yours](https://github.com/guydavis/ma
 
 # Translations
 
-**Work in Progress**
-
 Each browser request sends an 'Accept-Language' weighted list of accepted languages.  Machinaris will find the best match between the browser's requested language and the supported locales (above). The fallback default is `en` (English).  For those interested, Machinaris uses [Flask-Babel](https://pythonhosted.org/Flask-BabelEx/) for i18n.
 
 ## Contributing
@@ -25,8 +23,6 @@ First, check if your locale is listed above.  If not, let me know in via an [Iss
 Following the [contribution guidelines](https://github.com/guydavis/machinaris/blob/main/.github/CONTRIBUTING.md#submitting-a-pull-request), please fork the Machinaris repository, edit the `messages.po` files for your locale, then commit them and send me a [Pull Request](https://github.com/guydavis/machinaris/pulls).
 
 # Number Formats
-
-**Work in Progress**
 
 Machinaris uses [Babel](https://babel.pocoo.org/en/latest/index.html) to support locale-dependent [number and currency formatting](https://babel.pocoo.org/en/latest/api/numbers.html).  
 
