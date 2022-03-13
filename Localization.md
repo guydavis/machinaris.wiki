@@ -3,6 +3,7 @@ Machinaris in v0.7+ supports internationalization (i18n) through the efforts of 
 * en: English
 * fr-FR: French
 * it-IT: Italian
+* nl-NL: Dutch
 * pt-PT: Portuguese
 * zh: Chinese
 
@@ -20,7 +21,7 @@ First, check if your locale is listed above.  If not, let me know in via an [Iss
 * [Landings](https://github.com/guydavis/machinaris/tree/develop/web/static/landings)
 * [API messages](https://github.com/guydavis/machinaris/tree/develop/api/translations)
 
-Following the [contribution guidelines](https://github.com/guydavis/machinaris/blob/main/.github/CONTRIBUTING.md#submitting-a-pull-request), please fork the Machinaris repository, edit the `messages.po` files for your locale, then commit them and send me a [Pull Request](https://github.com/guydavis/machinaris/pulls).
+Following the [contribution guidelines](https://github.com/guydavis/machinaris/blob/main/.github/CONTRIBUTING.md#submitting-a-pull-request), please fork the Machinaris repository, switch to the `development` branch, then edit the `messages.po` files for your locale, then commit them and send me a [Pull Request](https://github.com/guydavis/machinaris/pulls).
 
 # Number Formats
 
