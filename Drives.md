@@ -1,6 +1,6 @@
 Hardware monitoring with Smartctl
 
-Work in-progress, see #494
+Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494)...
 
 Example for Unraid "Extra Parameters" field:
 
