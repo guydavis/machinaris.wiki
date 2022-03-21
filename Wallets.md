@@ -24,6 +24,36 @@ All Chia users, including all Machinaris users, are strongly encouraged to creat
 
 Note: To display all your wallet balances (both hot and cold), you can add your Cold Wallet Address to the Wallets page of the Machinaris WebUI.  This will ensure your cold wallet balance is included in the "Wallet Balance" amount on the Summary page.
 
+## Fork Cold Wallets
+
+Here's a handy script from @nold360 that can be used to generate cold wallet addresses for the forks you choose.
+
+```
+#!/bin/bash
+
+FORKS="chives hddcoin flax flora staicoin maize nchain stor"
+touch mnemonic.txt
+touch wallets.txt
+
+if [ "$(cat mnemonic.txt | wc -l)" == "0" ] ; then
+    docker run -ti \
+      -v $(pwd)/mnemonic.txt:/mnemonic.txt \
+      -v $(pwd)/wallets.txt:/wallets.txt \
+        --entrypoint /bin/bash \
+      ghcr.io/guydavis/machinaris \
+      -c "chia init && echo CHIA: >> /wallets.txt && chia keys generate && chia keys show >> /wallets.txt && chia keys show --show-mnemonic-seed | tail -n1 > /mnemonic.txt"
+fi
+
+for fork in ${FORKS}; do
+    docker run -ti \
+      -v $(pwd)/mnemonic.txt:/mnemonic.txt \
+      -v $(pwd)/wallets.txt:/wallets.txt \
+        --entrypoint /bin/bash \
+      ghcr.io/guydavis/machinaris-${fork} \
+      -c "chia init && echo -e '\n\n$fork:' >> /wallets.txt && chia keys add -f /mnemonic.txt && chia keys show  >> /wallets.txt"
+done
+```
+
 # Other Wallets
 While Machinaris does a good job of providing a read-only display of your current wallets status, please use the following for interactive usage of wallets, including creating transactions:
 * [Nucle](https://wallet.nucle.io/) - in a web browser
