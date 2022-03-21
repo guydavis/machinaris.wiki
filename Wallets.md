@@ -26,7 +26,7 @@ Note: To display all your wallet balances (both hot and cold), you can add your 
 
 ## Fork Cold Wallets
 
-Here's a handy script from @nold360 that can be used to generate cold wallet addresses for the forks you choose.
+Here's a handy script from [Nold360](https://github.com/Nold360) that can be used to generate cold wallet addresses for the forks you choose.
 
 ```
 #!/bin/bash
