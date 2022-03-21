@@ -63,7 +63,7 @@ To obtain the values needed for the manual configuration below, visit the Worker
 
 ### Harvester
 
-If you wish to run as a Harvester worker by modifying the default Fullnode template from Unraid Community Apps, please ensure you add/edit the following in the Docker configuration:
+If you wish to run as a Harvester worker, please use the blockchain's harvester template from Unraid Community Apps. Please ensure you add/edit the following in the Docker configuration:
 
 * VARIABLE: mode: must be 'harvester' all lower-case
 * VARIABLE: farmer_address: must be the IP of your fullnode farming system
