@@ -36,5 +36,6 @@ For Unraid, add the new capability and devices using this example for Unraid "Ex
 
 ## Alerting
 
+Plan is to send an alert via Chiadog notification settings when SMART indicates a problem with a drive. 
 Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494)...
 
