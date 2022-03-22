@@ -39,3 +39,12 @@ For Unraid, add the new capability and devices using this example for Unraid "Ex
 Plan is to send an alert via Chiadog notification settings when SMART indicates a problem with a drive. 
 Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494)...
 
+### Temperature
+
+Currently, a rough color-coded system of temperature alerts is:
+* Less than 40 deg. Celsius is green (good).
+* Between than 40 and 50 deg. Celsius is yellow (warning).
+* More than 50 deg. Celsius is red (danger).
+
+Please provide feedback in the [Discord](https://discord.gg/mX4AtMTt87) about these levels. I plan to make these temperature ranges as configurable settings as everyone will have their own comfort level.
+
