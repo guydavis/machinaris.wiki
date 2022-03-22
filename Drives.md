@@ -2,14 +2,39 @@ Machinaris supports optional drive monitoring with `smartctl` from inside the Do
 
 ![Grid](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/drives_grid.png)
 
-The grid view above is good for small farms, however a filterable table-view is available for those with many drives on many [Workers].
+The grid view above is good for small farms, however a filterable table-view is available for those with many drives on many [[Workers]].
 
 ![Table](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/drives_table.png)
 
-Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494)...
+## Configuration
 
-Example for Unraid "Extra Parameters" field:
+You'll need to enable the RAWIO capability for the Machinaris containers (Chia blockchain only, one per host machine), that will be monitoring the hosts drives.  Please add a device mapping for each raw drive device to be monitored.
+
+### Docker-Compose
+
+Extend the `docker-compose.yml` generated at using the [Machinaris setup wizard](https://www.machinaris.app) by adding the new `cap_add` and `devices` sections below.
+
+```
+
+    cap_add:
+      - SYS_RAWIO
+    devices:
+      - /dev/sda:/dev/sda
+      - /dev/sdb:/dev/sdb
+      - /dev/sdb:/dev/sdb
+
+      ...
+```
+
+### Unraid
+
+For Unraid, add the new capability and devices using this example for Unraid "Extra Parameters" field, available when editing the Docker configuration for the Machinaris container (Chia blockchain only) in the Unraid Admin UI.
 
 ```
 -h $HOSTNAME -v /run/udev:/run/udev:ro --cap-add SYS_RAWIO --device=/dev/sda --device=/dev/sdb --device=/dev/sdd --device=/dev/sde --device=/dev/sdg --device=/dev/sdh --device=/dev/sdi --device=/dev/sdo --device=/dev/sdq
 ``` 
+
+## Alerting
+
+Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494)...
+
