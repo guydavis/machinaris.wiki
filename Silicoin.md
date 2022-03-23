@@ -1,4 +1,4 @@
-*NOTE: Given the large number of issues reported against this particular blockchain, far more than any other, I can't recommend anyone bother with it. Please direct complaints about Silicoin to their Discord.*
+*NOTE: Given the large number of issues reported against this particular blockchain, far more than any other, I can't recommend anyone bother with it. Please direct complaints about Silicoin to [their Discord](https://discord.gg/p7GYjnUJdz).*
 
 The [Silicoin Network](https://github.com/silicoin-network/silicoin-blockchain) is a fork of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Silicoin farmer.  Silicoin operates on a different network port though, so be sure to port-forward tcp/22222 at your router.
 
