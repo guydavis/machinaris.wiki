@@ -155,3 +155,15 @@ ChiaDog is able to communicate with MQTT / Internet of Things Integrations, it s
 ```
 _Don't delete the ' marks_
 
+# Troubleshooting
+
+## Reset Blockchain Logs
+
+If Chiadog is spamming multiple repeated alerts, it may be chewing on corrupted logs.  Here's how to remove the blockchain and chiadog logs
+```
+1) Stop Machinaris-Flax container.
+2) Delete ~/.machinaris-flax/flax/mainnet/log/*
+3) Delete ~/.machinaris-flax/chiadog/logs/*
+4) Start Machinaris-Flax container up again.
+```
+Change to the particular container name like .machinaris, .machinaris-flora, etc
