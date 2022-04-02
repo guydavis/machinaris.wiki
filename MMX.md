@@ -12,7 +12,7 @@ To start trying out MMX:
 
 ## Ports: 
 * Machinaris API Port: 8940  (LAN communication, do **NOT** port-forward on your router)
-* MMX Network Peer Port: 12334  (`testnet4` network communication, **DO** port-forward on your router)
+* MMX Network Peer Port: 12335  (`testnet5` network communication, **DO** port-forward on your router)
 
 # Configuration
 
