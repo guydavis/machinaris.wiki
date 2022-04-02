@@ -48,3 +48,9 @@ Currently, a rough color-coded system of temperature alerts is:
 
 Please provide feedback in the [Discord](https://discord.gg/mX4AtMTt87) about these levels. I plan to make these temperature ranges as configurable settings as everyone will have their own comfort level.
 
+
+# Known Issues
+
+## Windows Support
+
+Unfortunately, it seem that Docker on a Windows host is [not able to expose native devices](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/hardware-devices-in-containers#run-a-container-with-a-device), like drives, into a Linux container such as Machinaris.  Please let us know if you are aware of a workaround!
