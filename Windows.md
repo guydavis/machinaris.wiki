@@ -94,3 +94,7 @@ C:\Mounts\DriveC
 Unfortunately, Docker on Windows does not seem to allow Volume Mounting paths like this, at least not in a way that allows a process in the container to list the plot files they contain, making your plots invisible to Machinaris.  
 
 WORKAROUND: Share the drives on your network and [mount them within the Machinaris container](https://github.com/guydavis/machinaris/wiki/Windows#network-share-access) as CIFS shares.
+
+## Drive Monitoring
+
+Machinaris is able to to use `smartctl` to [monitor hard drive status](https://github.com/guydavis/machinaris/wiki/Drives) across your farm. Unfortunately, it seems that Docker on a Windows host is not able to expose native devices, like drives, into a Linux container such as Machinaris. Please let us know if you are aware of a workaround!
