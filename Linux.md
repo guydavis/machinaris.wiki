@@ -8,7 +8,7 @@ Machinaris runs well inside Docker on Linux systems such as Ubuntu and others. T
 
 Machinaris also supports monitoring and controlling [multiple workers](https://github.com/guydavis/machinaris/wiki/Workers) on your local-area-network.
 
-### Pre-requisites
+## Pre-requisites
 
 * You'll need a recent [Docker](https://docs.docker.com/engine/install/ubuntu/) and `docker-compose` installed. I don't recommend using Snap on Ubuntu to install Docker.
 * Recommend a minimum of 16 GB for a Machinaris controller (full-node).  May need 32 GB+ if you add many [[forks]]. Machinaris harvesters will use less memory than full-nodes, even 4-8GB can work on some hardware.
