@@ -2,17 +2,15 @@
 
 NOTE: Machinaris provides a full WebUI with fork farming, plotting management, monitoring and remote control.  If you only want the official Chia binaries (CLI-only) in a Docker container, checkout the [great template by PartitionPixel](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/) instead.
 
-# Unraid Installation
-
 ## Pre-requisites
 
 * Recommend a minimum of 16 GB for a Machinaris controller (full-node).  May need 32 GB+ if you add many [[forks]]. Machinaris harvesters will use less memory than full-nodes, even 4-8GB can work on some hardware.
 * Ensure you have at least 40 GB of free space to hold the Chia blockchain... more required for [[forks]].  
 * Use a SSD to hold the Machinaris appdata (including blockchains) as a HDD will be too slow.  HDDs are great to hold plots though!
 
-[Unraid](https://unraid.net/) is a great solution to serve up both storage and applications throughout your house 24/7.  This combination makes it a particularly good choice to run the CHIA™ cryptocurrency network, both for farming and plotting.
+# Unraid Installation
 
-## Community Applications Install
+[Unraid](https://unraid.net/) is a great solution to serve up both storage and applications throughout your house 24/7.  This combination makes it a particularly good choice to run the CHIA™ cryptocurrency network, both for farming and plotting.
 
 The application is listed in the Unraid Community Applications (aka 'Apps' tab) on Unraid.  Just search for Machinaris (or Chia™):
 
