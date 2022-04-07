@@ -22,6 +22,14 @@ On the Farming page, each plot will be eventually Checked ('c' column) and Analy
 
 ![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plots_check.png)
 
+NOTE: If you wish to reset the state of plots checked, requiring another automated check pass, please delete the check cache:
+
+```
+docker exec -it machinaris bash
+cd /root/.chia/plotman
+rm -rf status.json checks analyze
+```
+
 NOTE: If your farmer hardware is insufficient to execute `chia plots check`, then you can disable this automated checking by setting this environment variable on container launch:
 
 ```
@@ -29,6 +37,8 @@ environment:
     - plots_check_analyze_skip: true
     ... 
 ``` 
+
+
 
 ### Analyze
 
