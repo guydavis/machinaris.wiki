@@ -12,7 +12,7 @@ You'll need to enable the RAWIO capability for the Machinaris containers (Chia b
 
 ### Docker-Compose
 
-Extend the `docker-compose.yml` generated at using the [Machinaris setup wizard](https://www.machinaris.app) by adding the new `cap_add` and `devices` sections below under your 'machinaris' container section, at the same level as 'environment', 'ports', and 'volumes':
+Extend the `docker-compose.yml` generated using the [Machinaris setup wizard](https://www.machinaris.app) by adding the new `cap_add` and `devices` sections below under your 'machinaris' container section, at the same level as 'environment', 'ports', and 'volumes':
 
 ```
 
