@@ -53,3 +53,7 @@ These temperature levels can be modified by clicking the Settings (gear icon) in
 ### Windows Support
 
 Unfortunately, it seems that Docker on a Windows host is [not able to expose native devices](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/hardware-devices-in-containers#run-a-container-with-a-device), like drives, into a Linux container such as Machinaris.  Please let us know if you are aware of a workaround!
+
+### Override Command
+
+Certain drive hardware does not automatically get handled well by the general `smartctl -a /dev/sdX` command that is run for reach device, such as `/dev/sde`, `/dev/sdf`, etc.  In the cases, where you wish to override the smartctl command to: `smartctl -a -d scsi /dev/sdX` (example), you can enter [additional parameters](https://linux.die.net/man/8/smartctl) per device.
