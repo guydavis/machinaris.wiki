@@ -41,13 +41,12 @@ Work in-progress, see [#494](https://github.com/guydavis/machinaris/issues/494).
 
 ### Temperature
 
-Currently, a rough color-coded system of temperature alerts is:
+Currently, the default color-coded system of temperature alerts is:
 * Less than 40 deg. Celsius is green (good).
 * Between than 40 and 50 deg. Celsius is yellow (warning).
-* More than 50 deg. Celsius is red (danger).
+* More than 50 deg. Celsius is red (alert).
 
-Please provide feedback in the [Discord](https://discord.gg/mX4AtMTt87) about these levels. I plan to make these temperature ranges as configurable settings as everyone will have their own comfort level.
-
+These temperature levels can be modified by clicking the Settings (gear icon) in the top-right of the Drives page.
 
 ## Known Issues
 
