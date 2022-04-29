@@ -123,3 +123,9 @@ You can even use a separate read-only volume to mount just your mnemonic.txt at 
 ## Persistent Keys
 
 As an advanced user, if you would prefer to not provide a mnemonic phrase, then you are welcome to manage keys yourself.  This could include importing a keyring or performing other actions at the CLI.  To have Machinaris skip over any key management, simply set the `keys` environment variable to `persistent` and restart the container.
+
+# FAQ
+
+## Chia v1.3 changed my first wallet address!
+
+Yes, this change of the 'First wallet address' when one upgrades to Chia v1.3 (Machinaris v0.7.0+) confused many users.  Nothing nefarious has happened.  Please see [details here](https://chiaforum.com/t/chia-1-3-1-changed-my-first-wallet-address-not-cool-why/16056/2?u=guy.davis).
