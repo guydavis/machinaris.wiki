@@ -187,9 +187,9 @@ If you want to join ignore clauses together, use a [json-logic](https://jsonlogi
 
 The vars available are `priority`, `service`, `type`, and `message`. The `compound` statement syntax of json-logic can be a little tricky so [test it out](https://jsonlogic.com/play.html) first.  
 
-Example Rule: `{"or": [ { "==": [ {"var": "priority"}, "low" ] }, { "==": [ {"var": "priority"}, "normal" ]} ]}`
-Example Data: `{ "type" : "userx", "priority" : "low", "service" : "full_node", "message" : "Hello World" }`
-Example Result: true  -> Indicates that the alert *would* be ignored for a notifier as matches "priority==low".
+* Example Rule: `{"or": [ { "==": [ {"var": "priority"}, "low" ] }, { "==": [ {"var": "priority"}, "normal" ]} ]}`
+* Example Data: `{ "type" : "userx", "priority" : "low", "service" : "full_node", "message" : "Hello World" }`
+* Example Result: true  -> Indicates that the alert *would* be ignored for a notifier as matches "priority==low".
 
 # Troubleshooting
 
