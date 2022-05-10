@@ -170,7 +170,9 @@ Getting too many alerts from Chiadog? This enhanced version allows for a "ignore
       priority: 'low'
 ``` 
 
-More complicated [json logic](https://jsonlogic.com/) is supported using the `compound` keyword.  Example:
+The standard ignore clause should have one of `priority` (low, normal, high), `service` (full_node, harvester, farmer, daily, wallet), `type` (user, daily_stats, plotincrease, plotdecrease), or `message` which is a substring search on the alert text itself.
+
+If you want to join ignore clauses together, use a [json-logic](https://jsonlogic.com/) rule as value (in single quotes) to the `compound` keyword.  Example:
 
 ```
   discord:
@@ -182,6 +184,12 @@ More complicated [json logic](https://jsonlogic.com/) is supported using the `co
     ignore:
       compound: '{"or": [ { "==": [ {"var": "priority"}, "low" ] }, { "==": [ {"var": "priority"}, "normal" ]} ]}'
 ``` 
+
+The vars available are `priority`, `service`, `type`, and `message`. The `compound` statement syntax of json-logic can be a little tricky so [test it out](https://jsonlogic.com/play.html) first.  
+
+Example Rule: `{"or": [ { "==": [ {"var": "priority"}, "low" ] }, { "==": [ {"var": "priority"}, "normal" ]} ]}`
+Example Data: `{ "type" : "userx", "priority" : "low", "service" : "full_node", "message" : "Hello World" }`
+Example Result: true  -> Indicates that the alert *would* be ignored for a notifier as matches "priority==low".
 
 # Troubleshooting
 
