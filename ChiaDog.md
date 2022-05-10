@@ -155,6 +155,34 @@ ChiaDog is able to communicate with MQTT / Internet of Things Integrations, it s
 ```
 _Don't delete the ' marks_
 
+## Ignore Alerts
+
+Getting too many alerts from Chiadog? This enhanced version allows for a "ignore" setting to cause particular alerts to NOT be sent out, to particular notifiers.  For example, to only skip LOW priority alerts spamming Discord, you could edit the Settings | Alert page for a specific worker & blockchain as follows:
+
+```
+  discord:
+    enable: false
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      webhook_url: 'https://discord.com/api/webhooks/...'
+    ignore:
+      priority: 'low'
+``` 
+
+More complicated [json logic](https://jsonlogic.com/) is supported using the `compound` keyword.  Example:
+
+```
+  discord:
+    enable: false
+    daily_stats: true
+    wallet_events: true
+    credentials:
+      webhook_url: 'https://discord.com/api/webhooks/...'
+    ignore:
+      compound: '{"or": [ { "==": [ {"var": "priority"}, "low" ] }, { "==": [ {"var": "priority"}, "normal" ]} ]}'
+``` 
+
 # Troubleshooting
 
 ## Reset Blockchain Logs
