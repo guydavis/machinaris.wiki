@@ -4,8 +4,6 @@ Releases of Machinaris can be found on:
 * [GitHub](https://github.com/guydavis/machinaris/releases) - [Packages](https://github.com/guydavis/machinaris/pkgs/container/machinaris)
 * [Dockerhub](https://hub.docker.com/r/guydavis/machinaris) - [Tags](https://hub.docker.com/r/guydavis/machinaris/tags)
 
-The most recent [ChangeLog](https://github.com/guydavi/machinaris/blob/main/CHANGELOG.md) is found on Github.
-
 ## Release Streams
 
 The following image tags will be available:
