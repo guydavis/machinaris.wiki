@@ -14,7 +14,7 @@ First, you'll need a Machinaris controller/full-node running.  Then you can laun
 
 ## Controller
 
-As with standalone, one full-node instance of Machinaris should be running as controller for your network. This controller will be the Chia full-node as well.  Use the [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) to create a Docker Run or Docker Compose command for your system. 
+As with standalone, one full-node instance of Machinaris should be running as controller for your network. This controller will be the Chia full-node as well.  Use the [Launch Wizard](https://www.machinaris.app/#h.3oaykgilw1fh) to create a Docker Compose command for your system. 
 
 By default, a Machinaris full-node includes the ability to plot as an out-of-the-box all-in-one solution.  However, if you only plot on other systems, you can specifically **disable** the Madmax and Bladebit plotters by passing these environment variables:
 * bladebit_skip_build=true 
@@ -22,19 +22,19 @@ By default, a Machinaris full-node includes the ability to plot as an out-of-the
 
 ## Plotter
 
-There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  
+There may be multiple plotters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Compose for your system.  
 
 ![Plotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_plotter.png)
 
 ## Harvester
 
-There may be multiple harvesters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  
+There may be multiple harvesters running on the LAN. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Compose for your system.  
 
 ![Harvester](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester.png)
 
 ## Harvester+Plotter
 
-It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Run or Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. 
+It's also possible to combine both harvesting and plotting duties in a single Machinaris container launch. Visit the Workers page of your Machinaris controller (above), and click the New Worker button to generate a Docker Compose for your system.  You can check both the 'Harvester' and 'Plotter' mode buttons at the same time. 
 
 ![HarvesterPlotter](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/worker_launch_harvester_plotter.png)
 
