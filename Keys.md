@@ -77,13 +77,21 @@ To manually add your file, with an existing mnemonic-seed (24 words, space-separ
 
 ### Multiple Keys
 
-For farming multiple plots from different sources, you can specify multiple mnemonic key path files (default is just `~/.machinaris/mnemonic.txt`).
+For farming multiple plots from different sources, you can specify multiple mnemonic key path files (default is just `~/.machinaris/mnemonic.txt`) on your fullnodes (not harvesters and/or plotters).
 
-If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths for example: 
+If you want to use more than one mnemonic key file, you can pass them as a colon-separated list of in-container paths in an environment variable of you docker-compose.yml: 
 ```
--e keys="/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt"
+machinaris:
+        image: ghcr.io/guydavis/machinaris:latest
+        ...
+        volumes:
+            ...
+        environment:
+            ...
+            - keys=/root/.chia/mnemonic1.txt:/root/.chia/mnemonic2.txt
+        ports:
+            ...
 ```
-
 However, be warned that 2nd (and higher) keys/wallets will not sync and thus show as "behind" in the Machinaris WebUI.  This is due to the fact that the Chia CLI (just like the GUI) can only sync a single wallet/key at a time!  Just the act of calling `chia wallet show` and to see details of a wallet by number, actually stops syncing other wallet/keys. Machinaris does not yet have support for time-rotating thru wallet syncing.   
 
 ## Docker Secrets
