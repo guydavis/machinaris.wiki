@@ -20,7 +20,7 @@ cp /path/to/your/mainnet  ~/.machinaris/
 ```
 Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
 
-NOTE: This often works, but is *not* guaranteed to work.  In particular, your database may not be cleanly copied or imported.  If errors are encountered, please delete the ~/.machinaris/mainnet folder and perform a standard sync upon restarting Machinaris.
+NOTE: This often works, but is *not* guaranteed to work.  In particular, your database may not be cleanly copied or imported.  If errors are encountered, please delete the ~/.machinaris/mainnet folder and perform a standard sync upon restarting Machinaris.  You may also need to copy your old config.yaml file from the `mainnet/config` folder across, or at least the pool settings within it.
 
 ### Detailed Example
 
@@ -31,8 +31,7 @@ docker-compose stop machinaris-maize
 docker-compose rm -f machinaris-maize
 rm -rf ~/.machinaris-maize
 mkdir -p ~/.machinaris-maize/maize/mainet/db 
-mv /PATH/TO/blockchain_v1_mainnet.sqlite ~/.machinaris-maize/maize/mainnet/db/
-mv /PATH/TO/peer_table_node.sqlite ~/.machinaris-maize/maize/mainnet/db/
+mv /PATH/TO/blockchain_v2_mainnet.sqlite ~/.machinaris-maize/maize/mainnet/db/
 docker-compose up -d machinaris-maize
 docker logs -f machinaris-maize
 ```
