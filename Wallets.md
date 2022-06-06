@@ -1,6 +1,6 @@
 # Hot Wallet
 
-The standard wallet running within the Machinaris container is used by the Chia full-node services.  Details are available on the [[Keys]] and Wallets pages of the Machinaris WebUI.  This wallet is tied to your mnenomic phrase.
+The standard wallet running within the Machinaris container is used by the Chia full-node services.  Details are available on the [[Keys]] and Wallets pages of the Machinaris WebUI.  This wallet is tied to your mnenomic phrase.  The Machinaris index page contains a chart showing your wallet balance, along with farmed coins, from your blockchain wallet(s).
 
 ## Wallets Page
 
