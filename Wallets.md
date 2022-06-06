@@ -22,6 +22,8 @@ All Chia users, including all Machinaris users, are strongly encouraged to creat
 - [Chia - Official Cold Wallet Guidance](https://github.com/Chia-Network/chia-blockchain/wiki/Chia-Keys-Management#2-keys-farming-key--cold-storage-key)
 - [Some steps to test a Cold Wallet](https://chiaforum.com/t/incident-cold-wallet-self-pooling/9959/16)
 
+Most importantly, once you create your cold wallet, be sure to set the `xch_target_address` value to your new 'First Wallet Address' on the Settings | Farming page (2 locations in the config.yaml file), then click Save to restart the blockchain.
+
 Note: To display all your wallet balances (both hot and cold), you can add your Cold Wallet Address to the Wallets page of the Machinaris WebUI.  This will ensure your cold wallet balance is included in the "Wallet Balance" amount on the Summary page.
 
 ## Fork Cold Wallets
