@@ -157,7 +157,9 @@ _Don't delete the ' marks_
 
 ## Ignore Alerts
 
-Getting too many alerts from Chiadog? This enhanced version allows for a "ignore" setting to cause particular alerts to NOT be sent out, to particular notifiers.  For example, to only skip LOW priority alerts spamming Discord, you could edit the Settings | Alert page for a specific worker & blockchain as follows:
+Getting too many alerts from Chiadog? This enhanced version offers a setting to either an **allow** (to selectively include)  or **ignore** (to selectively exclude). This `allow` or `ignore` are optionally applied to a particular notifier, as set in the Chiadog config file, available from the Settings | Alerts page of the Machinaris WebUI, for each [[Workers|worker]]. 
+
+For example, to only skip LOW priority alerts spamming Discord, you could edit the Settings | Alert page for a specific worker & blockchain as follows:
 
 ```
   discord:
