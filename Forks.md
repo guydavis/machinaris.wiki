@@ -49,3 +49,12 @@ Each Machinaris fullnode container for a given blockchain fork will need between
 Based on your available compute resources, you should pick only the forks (above) you want to run. 
 
 Please note that one can deploy the Machinaris fullnode for forks such as Flax, Flora, Cactus, etc. on machines other than the main Machinaris controller (aka Chia fullnode).  It's *not* necessary for the fullnode containers to all run on the same machine. Just set the `controller_host` env var of the fullnode fork container to point to the main Machinaris controller.
+
+## Database Upgrade
+
+Some, but not all, Chia forks also offer the newer blockchain database format named `v2`, which replaces the older `v1` format.  The newer format takes less space on disk, so is recommended.  To upgrade, first ensure you have at least double the current drive space available as is being used by the `~/.machinaris/` folder.  Then open a shell into the Machinaris container with `docker exec -it machinaris-FORK bash` or equivalent.  Then:
+```
+FORK db upgrade
+FORK start farmer -r
+```
+The upgrade command will run for an hour or more.  When it successfully completes, restart the farming services on your fullnode with the second command.  Once you verify that everything is running fine with a `chia farm summary`, you can delete the old v1 database files found in `~/.machinaris/FORK/mainnet/db/` folder.  (Replace 'FORK' with the blockchain name such as 'flax')
