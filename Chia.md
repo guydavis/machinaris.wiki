@@ -202,3 +202,12 @@ cd /root/.chia/mainnet/log
 grep -i "The partial is too late" debug.log
 ```
 Ideally you have no, or very few, of these late submission log entries.  If you have many, then its possible one or more of your harvester systems is simply responding too slowly to challenges.  See #1 above.
+
+## Database Upgrade
+
+Chia fullnodes now offer a newer blockchain database format named `v2`, which replaces the older `v1` format.  The newer format takes less space on disk, so is recommended.  To upgrade, first ensure you have at least double the current drive space available as is being used by the `~/.machinaris/` folder.  Then open a shell into the Machinaris container with `docker exec -it machinaris bash` or equivalent.  Then:
+```
+chia db upgrade
+chia start farmer -r
+```
+The upgrade command will run for an hour or more.  When it successfully completes, restart the farming services on your fullnode with the second command.  Once you verify that everything is running fine with a `chia farm summary`, you can delete the old v1 database files found in `~/.machinaris/mainnet/db/` folder.
