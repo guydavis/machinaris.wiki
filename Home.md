@@ -25,7 +25,7 @@ Installation instructions are available for many platforms:
 1. [Farming](https://github.com/guydavis/machinaris/wiki/Chia#farming) - Farming your plots, validating with both Challenges and Partial Proofs.
 1. [Monitoring](https://github.com/guydavis/machinaris/wiki/ChiaDog) - Tracking your farm's daily progress. Receiving alerts and notifications of events.
 
-Questions? Read the [[FAQ]] and [[Troubleshooting]] pages. Then *start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support.*
+*Questions? Read the [[FAQ]] and [[Troubleshooting]] pages. Then start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support.*
 
 # Advanced Configuration
 
