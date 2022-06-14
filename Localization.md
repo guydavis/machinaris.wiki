@@ -2,13 +2,13 @@ Machinaris in v0.7+ supports internationalization (i18n) through the efforts of 
 
 * en: English
 * fr-FR: French  -> Please help improve it!
+* de-DE: German
 * it-IT: Italian
 * nl-NL: Dutch
 * pt-PT: Portuguese
 
 More locales are coming... please [request yours](https://github.com/guydavis/machinaris/issues). Top-priorities include:
 
-* de-DE: German
 * zh: Chinese
 
 # Translations
