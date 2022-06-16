@@ -9,6 +9,7 @@ The Summary table shows a terse display of each blockchain being farmed.  Column
 * Max Resp.: The maximum harvester response time to a blockchain challenge in seconds in **recent** challenges (past minutes).  See Alerts page for longer time periods.
 * Partials: The number of partial proof submissions to your pools in the past day, on a per hour basis.
 * ETW: The estimated time to win a block, based on your plot count and the current netspace of the blockchain.  Emphasis on **estimated**.
+* Effort: The current effort spent to farm a block.  Time since last block (else oldest plot) over the current "Estimated Time to Win" as a percentage.
 * Wallet: The sum of blockchain coins in your wallet plus any in your cold wallets.
 * EDV: Estimated daily value of coins farmed given your total plots size, the blockchain netspace, rewards per block, and blocks per day.
 * EDV US: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your EDV to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
