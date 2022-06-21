@@ -13,6 +13,10 @@ The Wallets summary table shows a terse display of each blockchain being farmed.
 * USD*: Using recent coin price in US dollars from [AllTheBlocks](https://alltheblocks.net) if available, converts your coins to **ESTIMATED** USD.  This is not a guaranteed value and depends on various exchanges.
 * Updated At: Date the `wallet show` command last gathered wallet info at the command-line. Indicates if data is recent or stale.
 
+## Transactions
+
+Linked from the Wallets page, a read-only viewer of Transactions, listed from newest to oldest is available for each wallet of each blockchain. To view transactions, either click the blockchain name (Chia, Flax, etc) from the Wallets summary page.  A separate browser window will open to display transactions in a dynamic table.  This transaction view can be searched, sorted, and in-future exported.  As well, you can view a particular wallet's transactions directly by clicking on the linked wallet name from the text of the Wallet Details section below.  
+
 # Cold Wallet
 
 All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
