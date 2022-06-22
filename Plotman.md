@@ -174,6 +174,10 @@ The Plotting page shows the `plotman status` output including the following colu
 * sys: [Time spent](https://stackoverflow.com/a/556411/3072265) by the process executing OS kernel code.
 * io: Time spent by the process waiting on disk input/output.
 
+![Speed](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotting_speed_chart.png)
+
+Machinaris will also track the time taken for each plot, charting your historical progress and allowing you to easily see the impact of fine-tuning your plotting efforts.  Charts are shown for each k-size you plot (31, 32, etc)
+
 # Troubleshooting
 
 If, upon staring the `plotman` monitor from the Plotting page, you do not see a running plot job (chia, madmax, or bladebit) after a minute or so, then it is possible the plotter is immediately erroring out on launch.  Reasons are varied and include: 
