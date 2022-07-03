@@ -1,4 +1,4 @@
-Plotman provides the background loop that launches plotting jobs using your preferred plotter (Madmax, Bladebit, or Chia).  Machinaris uses a [fork of Plotman](https://github.com/guydavis/plotman) with enhancements.
+Plotman provides the background loop that launches plotting jobs using your preferred plotter (Madmax, Bladebit, or Chia).  Machinaris uses a [fork of Plotman](https://github.com/guydavis/plotman/tree/development) with enhancements.
 
 **Table of Contents**
 * [Plotman Config](#plotman-config)  
