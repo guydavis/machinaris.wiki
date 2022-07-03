@@ -1,4 +1,4 @@
-Machinaris uses [ChiaDog](https://github.com/martomi/chiadog) as the primary backbone for Alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs. Machinaris uses a [fork of Chiadog](https://github.com/guydavis/chiadog) with enhancements.
+[ChiaDog](https://github.com/martomi/chiadog) provides farm monitoring and alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs. Machinaris uses a [fork of Chiadog](https://github.com/guydavis/chiadog) with enhancements.
 
 ![Example](https://github.com/guydavis/machinaris-unraid/blob/master/docs/img/ChiaDog-1-Example.png?raw=true)
 
