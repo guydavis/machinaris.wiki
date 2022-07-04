@@ -85,6 +85,9 @@ Plotman supports optional archiving of completed plots either
 To simply distribute completed plots to final folders attached directly to the local machine, you first need to map each drive into the container:
 
 ```
+        environment:
+            ...
+            - plots_dir=/mnt/plots1:/mnt/plots2:/mnt/plots3
         volumes: 
             ...
             - "/mnt/drives/disk1:/mnt/plots1" 
@@ -92,7 +95,7 @@ To simply distribute completed plots to final folders attached directly to the l
             - "/mnt/drives/disk3:/mnt/plots3" 
 
 ```
-This moves your plot storage into the `/mnt` folder **inside** the container.  This requires that you also modify the `plots_dir` environment variable and also the defaults on the Machinaris "Settings | Plotting" page which are looking for `/plots1`, not `/mnt/plots1`.
+This moves your plot storage into the `/mnt` folder **inside** the container.  This requires that you also modify the `plots_dir` environment variable and also the defaults for `dst` on the Machinaris "Settings | Plotting" page which are looking for `/plots1`, not `/mnt/plots1`.  
 
 However, by moving your final plots volume mount points into the `/mnt` folder within the Machinaris container, you can tell Plotman running there to Archive locally as follows:
 
