@@ -85,15 +85,25 @@ Plotman supports optional archiving of completed plots either
 To simply distribute completed plots to final folders attached directly to the local machine, you first need to map each drive into the container:
 
 ```
+        volumes: 
+            ...
+            - "/mnt/drives/disk1:/mnt/plots1" 
+            - "/mnt/drives/disk2:/mnt/plots2" 
+            - "/mnt/drives/disk3:/mnt/plots3" 
 
-This can be used to 
+```
+This moves your plot storage into the `/mnt` folder **inside** the container.  This requires that you also modify the `plots_dir` environment variable and also the defaults on the Machinaris "Settings | Plotting" page which are looking for `/plots1`, not `/mnt/plots1`.
 
+However, by moving your final plots volume mount points into the `/mnt` folder within the Machinaris container, you can tell Plotman running there to Archive locally as follows:
+
+```
 archiving:
   target: local_rsync
   env:
-    site_root: /mnt/farm
+    site_root: /mnt
+```
 
-This selects the builtin target definition named local_rsync and configures its site_root parameter to refer to /mnt/farm. In this configuration, candidate drives would be mounted inside the specified directory such as at /mnt/farm/plots1 and /mnt/farm/plots2. Since all drives in that directory are considered, it is generally best to not use /mnt itself or /media/username since they are general use mount points that will often contain other mounted drives. rsync will be used to transfer the completed plots to their final resting places using local paths. No rsyncd server is required and any configured will not be used.
+To validate this configuration, save the Settings | Plotting page, then enter the Machinaris console with `docker exec -it machinaris bash` and run `plotman interactive`.  This should show you that Plotman sees all drive volumes mounted underneath the `/mnt` folder in-container and will distribute completed plots there.
 
 For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
 
