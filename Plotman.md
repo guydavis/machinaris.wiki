@@ -82,7 +82,20 @@ Plotman supports optional archiving of completed plots either
 
 ### Local Archiving
 
-See the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
+To simply distribute completed plots to final folders attached directly to the local machine, you first need to map each drive into the container:
+
+```
+
+This can be used to 
+
+archiving:
+  target: local_rsync
+  env:
+    site_root: /mnt/farm
+
+This selects the builtin target definition named local_rsync and configures its site_root parameter to refer to /mnt/farm. In this configuration, candidate drives would be mounted inside the specified directory such as at /mnt/farm/plots1 and /mnt/farm/plots2. Since all drives in that directory are considered, it is generally best to not use /mnt itself or /media/username since they are general use mount points that will often contain other mounted drives. rsync will be used to transfer the completed plots to their final resting places using local paths. No rsyncd server is required and any configured will not be used.
+
+For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
 
 ### Remote Archiving
 
