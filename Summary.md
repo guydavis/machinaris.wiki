@@ -24,7 +24,7 @@ Machinaris currently pulls **cold** wallet balances from [AllTheBlocks](https://
 ```
 https://alltheblocks.net/BLOCKCHAIN/address/YOUR_ADDRESS
 ```
-Replace 'BLOCKCHAIN` with lowercase name such as 'chia', 'flax', etc.  Then replace 'YOUR_ADDRESS' with your cold wallet address such as `xch1234...`
+Replace 'BLOCKCHAIN' with lowercase name such as `chia`, `flax`, etc.  Then replace 'YOUR_ADDRESS' with your cold wallet address such as `xch1234...`
 
 Generally, ATB site sorts such issues out within a few hours, sometimes days.  Please understand this is simply a reporting issue and your actual balance is likely unchanged.  Sorry for any inconvenience!
 
