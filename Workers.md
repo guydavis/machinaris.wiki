@@ -101,7 +101,7 @@ If you don't get a `Pong!` back, then the worker is unable to reach the controll
 
 ## Harvester Problems
 
-If a Harvester worker is listed on the Workers page, but does not appear in the "Blockchain Challenges" chart on the Summary page, showing timely responses, then please ensure that certificates were automatically pulled on startup (first launch only).  You *must click New Worker button* on the Machinaris WebUI, then you can delete any old `~/.machinaris*` folders on the harvester, and re-launch Machinaris worker on the harvester.  Follow the log output with `docker logs -f machinaris` to see the certificates come over in a zip bundle, be inflated and imported to Chia.
+If a Harvester worker is listed on the Workers page, but does not appear in the "Blockchain Challenges" chart on the Summary page, showing timely responses, then please ensure that certificates were automatically pulled on startup (first launch only). Please delete any old `~/.machinaris*` folders on the harvester, and re-launch Machinaris worker on the harvester.  Follow the log output with `docker logs -f machinaris` to see the certificates come over in a zip bundle, be inflated and imported to Chia.
 
 As well, ensure you have the correct Timezone set for each worker.  If you worker thinks it is hours behind the rest of your farm, then its blockchain challenges will not appear on the Summary page chart.  To check this, browse to Workers page of Machinaris WebUI. Click into the particular worker by name and check `Time on Worker` field.  Is it in the same timezone as rest of your farm?  If not, you have overridden the default `TZ` environment variable automatically provided when using the New Worker wizard.
 
