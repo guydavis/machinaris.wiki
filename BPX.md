@@ -15,7 +15,7 @@ Blockchain challenges from both networks are shown as well.
 Plots are farmed to both the original Chia blockchain and the BPX blockchain fork. From the Farming page listing these common plots, it's also possible to view the debug.log from each farmer/harvester for each blockchain.
 
 ## Alerts Page
-a
+
 When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com/martomi/chiadog).
 
 ![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/bpxdog.png)
