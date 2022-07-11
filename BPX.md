@@ -8,7 +8,7 @@ When BPX farming is enabled,  will include a display of BPX Total Farmed, BPX Ne
 
 ![Overview](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/BPX_summary.png)
 
-Blockchain challenges from both networks are shown as well.
+Blockchain challenges from the network are shown as well.
 
 ## Farming Page
 
