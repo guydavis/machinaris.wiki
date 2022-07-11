@@ -24,4 +24,4 @@ When enabled, Machinaris tracks farming alerts from [Chiadog](https://github.com
 
 When enabled, Machinaris maps your BPX network peers from around the globe.
 
-![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/geolocation.png)a
+![Alerts](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/bpx_connections.png)
