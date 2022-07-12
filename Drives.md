@@ -55,7 +55,16 @@ Unfortunately, it seems that Docker on a Windows host is [not able to expose nat
 
 ### Override Command
 
-Certain drive hardware does not automatically get handled well by the general `smartctl -a /dev/sdX` command that is run for reach device, such as `/dev/sde`, `/dev/sdf`, etc.  In the cases, where you wish to override the smartctl command to: `smartctl -a -d scsi /dev/sdX` (example), you can enter [additional parameters](https://linux.die.net/man/8/smartctl) per device.  To specify the device type, place the following JSON config file at path:
+Certain drive hardware does not automatically get handled well by the general `smartctl -a /dev/sdX` command that is run for reach device, such as `/dev/sde`, `/dev/sdf`, etc.  In some cases, the `smartcl --scan` that Machinaris runs in-container does not report the device you mapped.  In that case, place the following JSON config file at path `~/.machinaris/machinaris/config/drives_overrides.json`:
+
+```
+{ 
+  "/dev/sdf": { }
+}
+```
+This ensures that Machinaris will check that drive with a `smartcl -a /dev/sdf` call.
+
+In other cases, where you wish to override the smartctl command to specify the device type: `smartctl -a -d scsi /dev/sdX` (example), you can enter [additional parameters](https://linux.die.net/man/8/smartctl) per device.  place the following JSON config file at path
 `~/.machinaris/machinaris/config/drives_overrides.json`:
 
 ```
@@ -64,4 +73,4 @@ Certain drive hardware does not automatically get handled well by the general `s
   "/dev/sde": { "device_type": "scsi" }
 }
 ```
-In this example, just the two specified devices will have an override device type (aka `-d TYPE`) parameter passed to smartctl. 
+In this example, just the two specified devices will have an override device type (aka `-d TYPE`) parameter passed to smartctl.
