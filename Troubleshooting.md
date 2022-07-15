@@ -12,7 +12,7 @@ The simplest way to get the logs is via the Machinaris WebUI:
 3. Alerts page, choose Worker by menu, click on blockchain such as Chia to see the Chiadog log.
 
 ### Log Disk Locations
-If you have launched Machinaris and you've mounted an appdata folder like `/home/USER/.machinaris`, `C:\Users\USER\.machinaris`, `/mnt/user/appdata/machinaris`, etc, then look in that folder for logs.  In particular, look in the `machinaris/logs` folder for files named `webui.log` and `apisrv.log`.  These can have useful info.  There are also logs at `plotman/logs`, `mainnet/log`, and `chiadog/logs`.
+If you have launched Machinaris and you've mounted an appdata folder like `/home/USER/.machinaris`, `C:\Users\USER\.machinaris`, `/mnt/user/appdata/machinaris`, etc, then look in that folder for logs.  In particular, look in the `machinaris/logs` folder for files named `webui.log`, `apisrv.log`, and `migration.log`.  These can have useful info.  There are also logs at `plotman/logs`, `mainnet/log`, and `chiadog/logs`.
 
 Finally, you can also view the main Docker output itself via:
 ```
