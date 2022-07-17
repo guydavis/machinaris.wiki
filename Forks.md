@@ -2,6 +2,8 @@ The Chia blockchain is the largest by netspace-size, but there are many other [b
 
 Most support farming the [same plot files](#farm-chia-plots) as the main Chia blockchain, in which case the same mnemonic key is required by each blockchain's fullnode container to farm those plots.  A smaller group of blockchains use their [own plot files](#farm-own-plots) and are independent of the Chia blockchain entirely.
 
+Which should you farm?  That's up to you of course.  Check out current prices on [AllTheBlocks](https://alltheblocks.net).  Also be mindful, some blockchains are lagging months behind Chia now, so are less efficient, requiring more CPU and/or memory.  Examples include: Cryptodoge, Flora, Stor, Silicoin, Ecostake, Profit, Petroleum, and Maize.
+
 # Farm Chia Plots
 
 These forks all can farm the same plots (k32, k33, k34, etc) that you are farming on the main Chia blockchain.  As such, by default they are configured to same plot directories as the main Machinaris container (with Chia).  
