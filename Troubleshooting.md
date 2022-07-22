@@ -8,7 +8,8 @@ Here are some common issues encountered by Machinaris users.  Solutions provided
 
 The simplest way to get the logs is via the Machinaris WebUI:
 1. Workers page, right-hand side, click on Server Log icon.
-2. Farming page, choose Worker by menu, click on blockchain such as Chia to see `debug.log`
+2. Blockchains page, choose your blockchain row (example: Chia), click View Log icon on right-side to see `debug.log` 
+3. Farming page, choose Worker by menu, click on blockchain such as Chia to see `debug.log`
 3. Alerts page, choose Worker by menu, click on blockchain such as Chia to see the Chiadog log.
 
 ### Log Disk Locations
