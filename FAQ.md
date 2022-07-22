@@ -159,6 +159,16 @@ This led me to create [Machinaris project](https://github.com/guydavis/machinari
 
 If you have any concerns, please feel to raise them in our [Discord group](https://discord.gg/mX4AtMTt87), [Github Issues](https://github.com/guydavis/machinaris/issues), [Unraid Support thread](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/#comments), or [Machinaris sub-reddit](https://www.reddit.com/r/Machinaris/).
 
+### Do you review every blockchain? 
+
+Do I skim each new blockchain repository?  Yes.  Do I personally vet all commits for a blockchain, both now and in the future?  No, not enough time in the day.
+
+As such, running any Chia fork is an exercise in trust with the blockchain developers.  Farming to a cold wallet address helps to minimize impacts, but not completely mitigate.
+
+For example, I've encountered a number of users in the Chia ecosystem that complain about the Chia GUI or CLI, but when offered an alternative (tool or fork), they prefer to live with their complaints, trusting only the Chia first-party application.  Totally understandable decision for some.
+
+Everyone has a different risk tolerance, and only they can decide what they are comfortable investing their time and hardware towards.
+
 ## Donations
 
 ### How can I donate?
