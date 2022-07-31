@@ -27,6 +27,38 @@ Personally, I use Stacks on Portainer and these are my steps:
 1. Remove existing Machinaris images.
 1. Update the Stack with the new docker-compose content, and start the Stack.
 
+## Mounting Remote Windows Shares
+
+From user ProfDD on the Discord:
+
+Found a [sample](https://forums.docker.com/t/how-to-map-lan-network-share-to-docker-volume/97276/2) about adding a remote share as volume on Docker Compose / Portainer Stack editor:
+
+My sample for connect windows share is, add at beginning :
+
+```
+volumes:
+  NAME_OF_VOLUME:
+    driver_opts:
+      type: cifs
+      o: username={smbuser},password={smbpass},vers=3.0,domain=WORKGROUP
+      device: //192.168.xxx.xxx/SHARE_NAME
+```
+
+**How to map LAN network share to Docker volume?**
+To not bloat the required capabilities unnecessarily, the recommended approach is to use volumes instead (pointing to your CIFS shares) and map them into a folder inside the container, then use them in your containerized app as you would use any local folder. Either create your volume first and then use it in docker run commands: docker volume...
+
+then add this NAME_OF_VOLUME  to Machinaris:
+
+```
+        volumes: 
+           {original code from Machinaris}
+            - /mnt/plots1:/plots1
+            - NAME_OF_VOLUME:/plots2
+        environment:
+           {original code from Machinaris}
+            - plots_dir=/plots1:/plots2:
+```
+
 
 If you want to reduce the downtime, this is an alternative approach, replacing step #3 above.
 1. Go to the "machinaris" Stack and open up each Machinaris container's image in a new tab.
