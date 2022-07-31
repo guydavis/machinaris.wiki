@@ -27,6 +27,14 @@ Personally, I use Stacks on Portainer and these are my steps:
 1. Remove existing Machinaris images.
 1. Update the Stack with the new docker-compose content, and start the Stack.
 
+If you want to reduce the downtime, this is an alternative approach, replacing step #3 above.
+1. Go to the "machinaris" Stack and open up each Machinaris container's image in a new tab.
+1. At each "Image details" tab, click on "Pull from registry" (download button).
+1. Check under "Images" that you now have unused "latest" images.
+1. Update the Stack with the new docker-compose content, and click on "Update the stack".
+
+Another approach is to [recreate the container](https://www.wundertech.net/how-to-update-a-docker-container-using-portainer/).  Of course [upgrading](https://github.com/guydavis/machinaris/wiki/Releases#upgrading) is much simpler with `docker-compose` as Portainer introduces a needlessly complex GUI for very little benefit.
+
 ## Mounting Remote Windows Shares
 
 From user ProfDD on the Discord:
@@ -58,12 +66,3 @@ then add this NAME_OF_VOLUME  to Machinaris:
            {original code from Machinaris}
             - plots_dir=/plots1:/plots2:
 ```
-
-
-If you want to reduce the downtime, this is an alternative approach, replacing step #3 above.
-1. Go to the "machinaris" Stack and open up each Machinaris container's image in a new tab.
-1. At each "Image details" tab, click on "Pull from registry" (download button).
-1. Check under "Images" that you now have unused "latest" images.
-1. Update the Stack with the new docker-compose content, and click on "Update the stack".
-
-Another approach is to [recreate the container](https://www.wundertech.net/how-to-update-a-docker-container-using-portainer/).  Of course [upgrading](https://github.com/guydavis/machinaris/wiki/Releases#upgrading) is much simpler with `docker-compose` as Portainer introduces a needlessly complex GUI for very little benefit.
