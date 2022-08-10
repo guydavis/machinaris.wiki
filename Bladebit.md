@@ -131,10 +131,14 @@ plotting:
                 n_rmulti2: 1          # Default is 1 
 
         bladebit:
-                # BladeBit plotter: https://github.com/harold-b/bladebit
+                # BladeBit plotter: https://github.com/Chia-Network/bladebit/
                 threads: 2            # Threads per job
                 no_numa: false        # Whether to disable NUMA memory support or not
+                diskplot: False       # Whether to plot to tmp1 (and tmp2) disks or only RAM (false)
+                diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
 ```
+
+As seen above, the `diskplot` setting is off by default, however it can be enabled (True) to allow plotting to the `tmp`, optionally the `tmp2` disk paths.  As well, you can optionally enable the RAM cache to direct more of the plotting I/O to memory. Anything helps, up to about 192 GB at most.
 
 WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter unless you have more memory than the NSA!
 
