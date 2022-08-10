@@ -138,6 +138,8 @@ plotting:
                 diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
 ```
 
+### diskplot
+
 As seen above, the `diskplot` setting is off by default, however it can be enabled (True) to allow plotting to the `tmp`, optionally the `tmp2` disk paths.  As well, you can optionally enable the RAM cache to direct more of the plotting I/O to memory. Anything helps, up to about 192 GB at most.
 
 WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter unless you have more memory than the NSA!
