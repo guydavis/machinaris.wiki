@@ -22,7 +22,9 @@ docker logs machinaris
 
 ## Internal Server Error
 
-Please take a look in the webui.log and apisrv.log for an error and cause.  Details above.  
+First, check the Web log for the error.  If you can browse to `/workers` page, then find the Chia fullnode row, click on Web Log icon which pops open a log window. Then go to the page showing the Internal Server Error. Copy the error you find over to the [Discord](https://discord.gg/mX4AtMTt87) for support.
+
+If the entire WebUI is not responding, then look in the webui.log and apisrv.log files on disk for an error and cause.  Details above.  
 
 It's possible to restart the web server without restarting the entire Machinaris container, for example if you're actively plotting.  To do so try:
 
