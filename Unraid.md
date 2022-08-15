@@ -1,8 +1,8 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.  Also, check out the [Unraid Support](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui) forum.* 
 
-NOTE: Machinaris provides a full WebUI with fork farming, plotting management, monitoring and remote control.  If you only want the official Chia binaries (CLI-only) in a Docker container, checkout the [great template by PartitionPixel](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/) instead.
-
 # Install
+
+Machinaris provides a full WebUI with fork farming, plotting management, monitoring and remote control.  
 
 ## Pre-requisites
 
@@ -116,6 +116,8 @@ DON'T's:
 * Don't store your plots on the main Array, with Parity.  Parity is wasted space for plots.  You can always re-plot, don't back them up.
 
 # Upgrade
+
+Upgrading Machinaris on Unraid is the same process as for other Docker container.  In the Unraid Admin UI, click on the Docker tab.  At the bottom of the page, click 'Check for Updates'.  If updates are available for the [[Releases|latest stream of Machinaris]], then you can choose to apply them. 
 
 # Frequently Asked Questions
 
