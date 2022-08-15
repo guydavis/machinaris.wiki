@@ -2,6 +2,8 @@
 
 NOTE: Machinaris provides a full WebUI with fork farming, plotting management, monitoring and remote control.  If you only want the official Chia binaries (CLI-only) in a Docker container, checkout the [great template by PartitionPixel](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/) instead.
 
+# Install
+
 ## Pre-requisites
 
 * A recent version of Unraid such as 6.10.  Machinaris will not run on old Unraid versions like 6.7 and 6.8 from way back.
@@ -9,7 +11,7 @@ NOTE: Machinaris provides a full WebUI with fork farming, plotting management, m
 * Ensure you have at least 60 GB of free space to hold the Chia blockchain... more required for [[forks]].  
 * Use a SSD to hold the Machinaris appdata (including blockchains) as a HDD will be too slow.  HDDs are great to hold plots though!
 
-# Unraid Installation
+## Install Process
 
 [Unraid](https://unraid.net/) is a great solution to serve up both storage and applications throughout your house 24/7.  This combination makes it a particularly good choice to run the CHIA™ cryptocurrency network, both for farming and plotting.
 
@@ -96,7 +98,7 @@ A worker can be both a harvester and plotter at the same time, combining all Var
 
 * VARIABLE: mode: should be 'harvester,plotter' all lower-case
 
-# Post-Install Configuration
+# Post-Install
 
 Once you have Machinaris installed on your Unraid server, you should follow these [generic post-install setup](https://github.com/guydavis/machinaris/wiki/Docker#post-install-configuration) steps.
 
@@ -113,16 +115,18 @@ DON'T's:
 * Don't use the Unraid HDD array for temporary plotting space.  This is super slow!
 * Don't store your plots on the main Array, with Parity.  Parity is wasted space for plots.  You can always re-plot, don't back them up.
 
-## Frequently Asked Questions
+# Upgrade
 
-### Can I migrate from the official Chia Docker image?
+# Frequently Asked Questions
+
+## Can I migrate from the official Chia Docker image?
 
 You can definitely perform a fresh-install of Machinaris as above, but *if you're already running* the [official Docker](https://forums.unraid.net/topic/108203-support-partition-pixel-chia/), there is a quick way to copy the configuration over to Machinaris:
 `mkdir -p /mnt/user/appdata/machinaris && cp -r /mnt/user/appdata/chia/* /mnt/user/appdata/machinaris/` This has the benefit of copying both your existing `mnemonic.txt` and also all the GBs of blockchain you have probably already downloaded.
 
 Be sure to set your `mainnet/config/config.yaml` to have `logging -> log_stdout: false` and `logging -> log_level: INFO` as both Chiadog and Machinaris need detailed logging to go to the `mainnet/log/debug.log` file from Chia.
 
-### Get ``docker-compose`` in Unraid  
+## Get ``docker-compose`` in Unraid  
   
 type in your Unraid-Terminal    
 `curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
@@ -149,20 +153,19 @@ cat /boot/config/bash_extra.cfg >> /root/.bash_profile
   
 this will make an alias when you are booting up and if you need `docker-compose` it will download it...
 
-### Unassigned Devices - Slave Mode
+## Unassigned Devices - Slave Mode
 
 Recent versions of the Unassigned Devices plugin and Common Problems plugin for Unraid suggest that you choose "Read/Write - Slave" mode for your particular volume mount points.  If you want to use this setting, go ahead.
 
 ![Img](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid_rw_slave.png)
 
-### Madmax Plotter Missing
+## Madmax Plotter Missing
 
 If you get a message that the `chia_plot` plotter has not built and you have waited 15 minutes after launching Machinaris, then you are likely running an older version of Unraid than 6.9.2.  Please upgrade to the current release of Unraid.  
 
-### Unassigned Disks
+## Unassigned Disks
 
 If you choose to mount the same host path (such as a parent folder and also a child folder) as two different volume mounts, you are doing [bind propogation](https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation) and should append `:rslave` to the volume mount in the docker-compose.yml or Unraid Docker configuration.  
-
 
 This is the recommended configuration generally in Unraid for disks mounted via Unassigned Devices.
 If you have Fix Common Problems plugin installed, it will give you a warning to change to the slave option.
