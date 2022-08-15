@@ -117,7 +117,7 @@ DON'T's:
 
 # Upgrade
 
-Upgrading Machinaris on Unraid is the same process as for other Docker container.  In the Unraid Admin UI, click on the Docker tab.  At the bottom of the page, click 'Check for Updates'.  If updates are available for the [[Releases|latest stream of Machinaris]], then you can choose to apply them. 
+Upgrading Machinaris on Unraid is the same process as for other Docker container.  In the Unraid Admin UI, click on the Docker tab.  At the bottom of the page, click 'Check for Updates'.  If updates are available for the [[latest stream of Machinaris|Releases]], then you can choose to apply them. 
 
 # Frequently Asked Questions
 
