@@ -51,3 +51,9 @@ Other download sources can be found in [each launch script](https://github.com/g
 NOTE: By choosing 'Download New' for the 'Initial Blockchain' choice, you are acknowledging you understand and accept these risks.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download.png)
+
+## Blockchains Page
+
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download.png)
+
+The Blockchains page of the Machinaris WebUI shows the synchronization state of each blockchain you are farming.  You can view the blockchain log by clicking the icon on the far right.  As well, if your blockchain's fullnode is having problems staying synced, you can see if others on the network are as well, by checking the blockchain status from [AllTheBlocks](https://alltheblocks.net/tools/status), green means synced, white is unable to reach ATB, while yellow means no-sync.
