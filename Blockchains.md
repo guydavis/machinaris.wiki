@@ -13,6 +13,10 @@ Regular price quotes are pulled from the following sources/exchanges.  The recen
 
 **NOTE**: Inclusion in the list above is not an endorsement by the author of Machinaris in these sources/exchanges.  They are simply a sampling of data points to gather an estimated price for each blockchain's coin.  You **must** be diligent in selecting exchanges when trading coins.
 
+## Fiat Conversion
+
+Sources above provide an estimate of blockchain pricing in USD$.  To convert to your preferred local currency from USD$, Machinaris uses [CoinGecko exchange rates](https://www.coingecko.com/).  As always, these values are simply estimates.
+
 # Blockchain Locations
 
 The blockchain (and wallet) databases for each fork are held in the appdata folder for each Machinaris container, when run as `mode=fullnode` (default).  Some examples on disk:
