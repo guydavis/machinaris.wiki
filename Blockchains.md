@@ -54,6 +54,15 @@ NOTE: By choosing 'Download New' for the 'Initial Blockchain' choice, you are ac
 
 ## Blockchains Page
 
-![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download.png)
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_blockchains.png)
 
 The Blockchains page of the Machinaris WebUI shows the synchronization state of each blockchain you are farming.  You can view the blockchain log by clicking the icon on the far right.  As well, if your blockchain's fullnode is having problems staying synced, you can see if others on the network are as well, by checking the blockchain status from [AllTheBlocks](https://alltheblocks.net/tools/status), green means synced, white is unable to reach ATB, while yellow means no-sync.
+
+### Blockchain Pricing
+
+Regular price quotes are pulled from the following sources/exchanges.  The recent price of a blockchain is the averaged value of those results.  Roll your mouse over an averaged price to see a tooltip showing which sources and values were used to compute the average.  Sources include:
+* [AllTheBlocks](https://alltheblocks.net/)
+* [Vayamos](https://vayamos.cc/)
+* [Posat](https://mrkt.posat.io/)
+
+**NOTE**: Inclusion in the list above is not an endorsement by the author of Machinaris in these sources/exchanges.  They are simply a sampling of data points to gather an estimated price for each blockchain's coin.  You **must** be diligent in selecting exchanges when trading coins.
