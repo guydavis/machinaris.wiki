@@ -21,11 +21,11 @@ The Chia network port is tcp/8444, but each fork has its own:
 * [[Flora]] - port-forward: tcp/18644
 * [[HDDCoin]] - port-forward: tcp/28444
 * [[Maize]] - port-forward: tcp/8644
-* [[NChain]] - port-forward: tcp/58445
+* [[NChain]] - port-forward: tcp/58445 - dead?
 * [[Petroleum]] - port-forward: tcp/33344
 * [[Profit]] - port-forward: tcp/48444
 * [[SHIBGreen]] - port-forward: tcp/7442
-* [[Silicoin]] - port-forward: tcp/22222
+* [[Silicoin]] - port-forward: tcp/22222 - dead?
 * [[Staicoin]] - port-forward: tcp/1999
 * [[Stor]] - port-forward: tcp/8668  
 
