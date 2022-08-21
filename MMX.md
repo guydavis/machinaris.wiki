@@ -56,6 +56,10 @@ Please post questions and issues in the #development channel of the Machinaris [
 
 # Frequently Asked Questions
 
+## Can I use my CPU?
+
+Yes, the blockchain verification can run on only your CPU.  However, it requires a recent CPU with AVX2 extensions so many old systems that happily run Chia (and fork) blockchains won't run MMX.  As well, the verification is quite CPU-intensive, chewing a lot of power so really you should be using a GPU with MMX (see below).
+
 ## Can I use my GPU?
 
 Yes, probably on Linux and Unraid, probably not on Windows.  However this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
