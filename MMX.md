@@ -8,7 +8,7 @@ MMX is still in their beta (aka `testnet`) stages, however I welcome feedback fr
 
 To start trying out MMX:
 1. On Linux, Windows, MacOS, etc: Just create a new `docker-compose.yml` from [Machinaris launch wizard](https://www.machinaris.app), selecting "MMX" as an enabled blockchain.
-2. On Unraid, install this [test template](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/machinaris-mmx.xml.off).  Save it to `/boot/config/plugins/dockerMan/templates-user/my-machinaris-mmx.xml` on your Unraid filesystem.  Then go to Unraid Docker UI, click 'Add Container' and choose: Machinaris-MMX from the list.  Complete form and deploy.  NOTE: You also need to update all your other Machinaris containers to `:develop` image tag as well. Please **at least 15 minutes** for a complete launch of the Machinaris-MMX container!
+2. In Unraid Admin UI, select Apps tab, search for `machinaris mmx`, select 'Machinaris MMX' then complete the form and deploy.  Please **at least 15 minutes** for a complete launch of the Machinaris-MMX container!
 
 ## Ports: 
 * Machinaris API Port: 8940  (LAN communication, do **NOT** port-forward on your router)
