@@ -1,4 +1,4 @@
-UPDATE 2022-08-10: *An early-preview of [Bladebit v2.0](https://www.chia.net/2022/08/08/announcing-bladebit-2.en.html) is now available in Machinaris, offering a "diskplot"-mode allowing the plotter to use temporary SSD disk for storage, along with an optional RAM-cache (1 GB up to 192 GB).  For details, see below.*
+UPDATE 2022-08-10: *An early-preview of [Bladebit v2.0](https://www.chia.net/2022/08/08/announcing-bladebit-2.en.html) is now available in Machinaris, offering a "diskplot"-mode allowing the plotter to use temporary SSD disk for storage, along with an optional RAM-cache (1 GB up to 192 GB).  To try this new diskplot mode, please use the [[Releases|Machinaris test images]].  To use the old RAM-only Bladebit plotter, use the released version of Machinaris.*
 
 The [Bladebit plotter](https://github.com/harold-b/bladebit) is a fast RAM-only, k32-only, Chia plotter that is very fast at sequential plot creation. 416 GiB of RAM are required to run it, plus a few more megabytes for stack space and small allocations.
 
