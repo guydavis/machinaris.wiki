@@ -47,25 +47,25 @@ NOTE: This often works, but is *not* guaranteed to work.  In particular, your da
 
 ## Detailed Example
 
-Here's an even more detailed example than above.  In this case, the Maize DB must be [downloaded via web-browser](https://chiaforksblockchain.com/) first:
+Here's an even more detailed example for the Gold blockchain.  In this case, the Gold DB must be [downloaded via web-browser](https://chiaforksblockchain.com/) first:
 
 ```
-docker-compose stop machinaris-maize
-docker-compose rm -f machinaris-maize
-rm -rf ~/.machinaris-maize
-mkdir -p ~/.machinaris-maize/maize/mainet/db 
-mv /PATH/TO/blockchain_v2_mainnet.sqlite ~/.machinaris-maize/maize/mainnet/db/
-docker-compose up -d machinaris-maize
-docker logs -f machinaris-maize
+docker-compose stop machinaris-gold
+docker-compose rm -f machinaris-gold
+rm -rf ~/.machinaris-gold
+mkdir -p ~/.machinaris-gold/gold/mainet/db 
+mv /PATH/TO/blockchain_v1_mainnet.sqlite ~/.machinaris-gold/gold/mainnet/db/
+docker-compose up -d machinaris-gold
+docker logs -f machinaris-gold
 ```
 
-Then also watch the `~/.machinaris-maize/maize/mainnet/log/debug.log` file as the blockchain starts.  Add connections via Machinaris WebUI from https://alltheblocks.net/maize to get over the missing connections issue some blockchains face.
+Then also watch the `~/.machinaris-gold/gold/mainnet/log/debug.log` file as the blockchain starts.  Add node peers via Machinaris WebUI (Connections page) to get over the missing connections issue some blockchains face.
 
 # Blockchain Download
 
 A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download from [https://sweetchia.com](https://sweetchia.com).
 
-Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: Cactus, Chia, Chives, Flax, Flora, HDDCoin, Staicoin, Stor
+Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: BPX, Cactus, Chia, Chives, Cryptodoge, Ecostake, Flax, HDDCoin, Littlelambocoin, Profit, Staicoin, Stor, and Tad.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download_progress.png)
 
