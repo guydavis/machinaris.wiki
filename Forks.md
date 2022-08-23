@@ -52,11 +52,11 @@ You can use the Machinaris WebUI - Connections page, select the fork's tab, then
 
 ## How do I add connections?
 
-To speed up your initial sync of a fork, you can use the Machinaris WebUI - Connections page, select the fork's tab, then enter an IP:PORT and click 'Add Connection' button.  You can find nodes on a network to connect to on the fork's Discord server or on the fork's page at [XchForks.com](https://xchforks.com/)
+To speed up your initial sync of a fork, you can use the Machinaris WebUI - Connections page, select the fork's tab and click 'Add Node Peers' button at the bottom.  This will automatically connect your fullnode with about 10 peers, pulled from [AllTheBlocks](https://alltheblocks.net).
 
 ## How much memory is required?
 
-Each Machinaris fullnode container for a given blockchain fork will need between 2-4 GB of memory to participate in that blockchain's network.  Please see [this discussion](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1054045). Forks still running the older v1 Chia database format seem to require more memory as they are at least 6 months behind improvements in recent versions of Chia.  Run old code forks such as Flora, HDDCoin, NChain, Silicoin, and Stor with their above average memory requirements in mind.
+Each Machinaris fullnode container for a given blockchain fork will need between 3-4 GB of memory to participate in that blockchain's network.  Please see [this discussion](https://forums.unraid.net/topic/108896-support-machinaris-chia-cryptocurrency-farming-plotman-plotting-unraid-webui/?do=findComment&comment=1054045). Forks still running the older v1 Chia database format seem to require more memory as they are at least 6 months behind improvements in recent versions of Chia.  Run old code forks such as Flora, HDDCoin, NChain, Silicoin, and Stor with their above average memory requirements in mind.
 
 Based on your available compute resources, you should pick only the forks (above) you want to run. 
 
