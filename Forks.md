@@ -12,7 +12,7 @@ Even Chia portable plots (aka NFT) can be farmed on these blockchains.  Keep in 
 
 The Chia network port is tcp/8444, but each fork has its own:
 
-* [[Apple]] - port-forward: tcp/26667
+* [[Apple]] - port-forward: tcp/26666
 * [[BPX]] - port-forward: tcp/27911
 * [[BTCGreen]] - port-forward: tcp/9282
 * [[Cactus]] - port-forward: tcp/11444
