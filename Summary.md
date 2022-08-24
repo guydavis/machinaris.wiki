@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-Summary Table
+# Summary Table
 
 The Summary table shows a terse display of each blockchain being farmed.  Columns include:
 * Blockchain: The name of the blockchain such as 'chia', 'flax', etc.
