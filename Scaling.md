@@ -9,7 +9,7 @@ Eventually, they may scale up their operation to be a deployment on hundreds wor
 
 The following are some settings to tune as your farm gets very large, to ensure it's smooth running.  Settings are grouped by mode of worker (full-node, harvester, plotter).
 
-# Full-Nodes:
+# Full-Nodes
 
 By default, status is gathered roughly every 2 minutes.  This works well for smaller farms, but very large farms need a slower pace.  Edit the config file at: 
 * `~/.machinaris[-FORK]/machinaris/config/api.cfg` to hold `STATUS_EVERY_X_MINUTES = 10`
