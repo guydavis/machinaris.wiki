@@ -22,13 +22,11 @@ Learn more about Machinaris on the [home page of the wiki](https://github.com/gu
 
 ## My Balance Just Dropped!
 
-Machinaris currently pulls **cold** wallet balances from [AllTheBlocks](https://alltheblocks.net).  Sometimes this site either goes down, or erroneously reports zero, for wallet balances.  You can see for yourself, by refreshing this page:
+Machinaris currently pulls **cold** wallet balances from [AllTheBlocks](https://alltheblocks.net).  Sometimes this site either goes down, or erroneously reports zero, for wallet balances. This also applies to a random doubling of your balance which is sometimes reported by AllTheBlocks. You can see for yourself, by refreshing this page:
 ```
 https://alltheblocks.net/BLOCKCHAIN/address/YOUR_ADDRESS
 ```
 Replace 'BLOCKCHAIN' with lowercase name such as `chia`, `flax`, etc.  Then replace 'YOUR_ADDRESS' with your cold wallet address such as `xch1234...`
 
 Generally, ATB site sorts such issues out within a few hours, sometimes days.  Please understand this is simply a reporting issue and your actual balance is likely unchanged.  Sorry for any inconvenience!
-
-
-This is a temporary 
+ 
