@@ -34,7 +34,7 @@ NOTE: This is the safest way to sync your blockchain. However, it can *take days
 
 # Blockchain Import
 
-For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  An alternative to download the blockchain manually would be: [https://chiadownload.net/](https://chiadownload.net/). 
+For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  An alternative to download the blockchain manually would be: [https://sweetchia.com/](https://sweetchia.com/) at bottom of the page. 
 
 After initially launching Machinaris the first time, just stop the `machinaris` container and then:
 ```
