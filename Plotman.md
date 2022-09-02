@@ -214,7 +214,7 @@ If, upon staring the `plotman` monitor from the Plotting page, you do not see a 
 * Invalid plotting configuration, such as missing `farmer_pk`.  Or leaving both `pool_pk` and `pool_contract_address` enabled at same time... pick one. Or invalid configuration format, etc...  See Settings | Plotting page and pay attention to error message when you click save.
 * Failure to contact the remote plotting system.  See Workers page for status.
 
-To find issues on the plotter system, please try manual plotting on your plotter system (not on the fullnode):
+To find issues on the plotter system, please try manual plotting on your plotter system (might be your fullnode):
 ```
 docker exec -it machinaris bash
 plotman status
