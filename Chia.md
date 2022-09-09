@@ -38,7 +38,7 @@ environment:
     ... 
 ``` 
 
-
+This will prevent a check of a few plots, every few minutes, from being run in the background.
 
 ### Analyze
 
