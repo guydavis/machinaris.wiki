@@ -19,6 +19,8 @@ On the Chia fullnode (aka Machinaris controller), by default, challenges are sho
 
 Restart the full-node container after changing these settings.
 
+As well, the automatic [Plots Check and Plots Analyze feature](https://github.com/guydavis/machinaris/wiki/Chia#check) is nice to have, but not be what you want if you have a huge number of plots.  You can optionally disable this checking to lessen resource usage.
+
 # Harvesters
 
 The default Chia setting to check for new plots appearing on disks is once every two minutes.  For harvester (and full-node) systems with many drives and many plots, this can mean challenges do not get responded to in a timely fashion.  Machinaris, thru the [[Forktools]] utility, increases this refresh rate to once every 30 minutes.  However, on systems which are "fully-plotted", not regularly gaining new plot files, this can be increased even further to once every 5 hours or more.
