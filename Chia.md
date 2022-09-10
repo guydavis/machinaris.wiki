@@ -34,7 +34,7 @@ NOTE: If your farmer hardware is insufficient to execute `chia plots check`, the
 
 ```
 environment:
-    - plots_check_analyze_skip: true
+    - plots_check_analyze_skip=true
     ... 
 ``` 
 
