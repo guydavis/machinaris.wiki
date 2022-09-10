@@ -13,6 +13,22 @@ The Wallets summary table shows a terse display of each blockchain being farmed.
 * USD*: Using recent coin price in US dollars from [online exchanges](https://github.com/guydavis/machinaris/wiki/Blockchains#blockchain-pricing), converts your coins to **ESTIMATED** USD.  This is not a guaranteed value so exercise due-diligence in selecting your preferred exchanges.
 * Updated At: Date the `wallet show` command last gathered wallet info at the command-line. Indicates if data is recent or stale.
 
+## Settings
+
+The gear icon in the top-right of the page allows one to change the Local Currency for display/calculation purposes.  Currency exchange is pulled from CoinGecko's API and is for example only.  Check with your local exchange for real values.
+
+Visit the Wallets page and click the Settings icon.  As before, by default the wallet runs Always.  However, it is now possible to set a wallet sync frequency, including Never.  
+
+![image](https://user-images.githubusercontent.com/12936/189499642-85a82072-6e0f-42f8-bddc-1155a255c33d.png)
+
+When an infrequent time such as "Once a Day" is choosen, Machinaris will spread out the start/pause time for each blockchain's wallet in an attempt to minimize the maximum memory usage of all Machinaris containers on the system.  Goal for a small farmer with limited memory is to allow for more blockchains to be farmed concurrently, with their wallets mostly (but not always paused).
+
+NOTE: Each time the Sync Wallet setting is Saved, all running Fullnodes will have that choice set, and it will be immediately honored, as well on next container launch.  So it should be possible to slowly increase number of running fullnodes,  setting each one to sync infrequently.
+
+Finally, one can now, from the Machinaris WebUI:
+- Restart the entire blockchain (farmer, harvester, wallet (if enabled), and fullnode)... all from the Blockchains page, Status column.
+- Start/Pause just the blockchain wallet on demand... all from Wallets page, Status column.
+
 ## Transactions
 
 Linked from the Wallets page, a read-only viewer of Transactions, listed from newest to oldest is available for each wallet of each blockchain. To view transactions, either click the blockchain name (Chia, Flax, etc) from the Wallets summary page.  A separate browser window will open to display transactions in a dynamic table.  This transaction view can be searched, sorted, and in-future exported.  As well, you can view a particular wallet's transactions directly by clicking on the linked wallet name from the text of the Wallet Details section below.  
