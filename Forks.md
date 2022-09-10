@@ -2,7 +2,7 @@ The Chia blockchain is the largest by netspace-size, but there are many other [b
 
 Most support farming the [same plot files](#farm-chia-plots) as the main Chia blockchain, in which case the same mnemonic key is required by each blockchain's fullnode container to farm those plots.  A smaller group of blockchains use their [own plot files](#farm-own-plots) and are independent of the Chia blockchain entirely.
 
-Which should you farm?  That's up to you of course.  Check out current prices on [AllTheBlocks](https://alltheblocks.net).  Also be mindful, some blockchains are lagging months behind Chia now, so are less efficient, requiring **a lot more CPU and/or memory**.  Examples of such old forks include: Cryptodoge, Ecostake, Flora, Gold, HDDCoin, Mint, N-Chain, Profit, Petroleum, Staicoin, Stor, and Silicoin.
+Which should you farm?  That's up to you of course.  Check out [current prices](https://alltheblocks.net) and run some [calculations](https://chiaforkscalculator.com/).  Also be mindful, some blockchains are lagging months behind Chia now, so are less efficient, requiring **a lot more CPU and/or memory**.  Examples of such old forks include: Cryptodoge, Ecostake, Flora, Gold, HDDCoin, Mint, N-Chain, Profit, Petroleum, Staicoin, Stor, and Silicoin.
 
 # Farm Chia Plots
 
