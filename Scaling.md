@@ -1,7 +1,8 @@
 Machinaris' primary goal is to be an all-one-solution that allows easy farming and plotting through control and monitoring of your entire farm.  
 * For many, their entire farm may be a single [[Docker]] container running just the Chia blockchain on a bit of spare drive space.  
-* Others may add workers farming the same plots to additional [[forks]] such as [[Flax]] and [[HDDCoin]].  
-* They may increase their plotting speed by controlling other [[workers]] on their LAN.
+* Others may add workers farming the same plots to additional [[forks]] such as [[Flax]] and [[HDDCoin]]. 
+* They add additional [machines](https://github.com/guydavis/machinaris/wiki/Workers#harvester) harvesting more plots.
+* They may increase their overall plotting speed adding dedicated [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter) systems, controlled via the same single WebUI.
 
 Eventually, they may scale up their operation to be a deployment on hundreds workers (forks), harvesting many tens of thousands of plots, totaling many petabytes of storage.  Not all of us will grow our farms this much, but Machinaris is fully able to scale alongside your farm if you do.
 
