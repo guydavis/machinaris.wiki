@@ -15,11 +15,11 @@ The Wallets summary table shows a terse display of each blockchain being farmed.
 
 ## Settings
 
-![image](https://user-images.githubusercontent.com/12936/189499642-85a82072-6e0f-42f8-bddc-1155a255c33d.png)
-
 The gear icon in the top-right of the page allows one to change the Local Currency for display/calculation purposes.  Currency exchange is pulled from CoinGecko's API and is for example only.  Check with your local exchange for real values.
 
-Visit the Wallets page and click the Settings icon.  As before, by default the wallet runs Always.  However, it is now possible to set a wallet sync frequency, including Never.  
+![image](https://user-images.githubusercontent.com/12936/189499642-85a82072-6e0f-42f8-bddc-1155a255c33d.png)
+
+By default the wallet sync runs Always.  However, it is now possible to set a wallet sync frequency, including Never.  This can free up some memory, leaving only farming/harvesting services running.
 
 When an infrequent time such as "Once a Day" is choosen, Machinaris will spread out the start/pause time for each blockchain's wallet in an attempt to minimize the maximum memory usage of all Machinaris containers on the system.  Goal for a small farmer with limited memory is to allow for more blockchains to be farmed concurrently, with their wallets mostly (but not always paused).
 
