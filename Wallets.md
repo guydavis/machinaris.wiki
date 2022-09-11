@@ -46,6 +46,8 @@ Most importantly, once you create your cold wallet, be sure to set the `xch_targ
 
 Note: To display all your wallet balances (both hot and cold), you can add your Cold Wallet Address to the Wallets page of the Machinaris WebUI.  This will ensure your cold wallet balance is included in the "Wallet Balance" amount on the Summary page.
 
+**DON'T FORGET*** If you are pooling, be sure to change your pool payout address to your cold wallet address.  This is usually done at your [particular pool's website](https://chiapool.directory/).
+
 ## Fork Cold Wallets
 
 Here's a handy script from [Nold360](https://github.com/Nold360) that can be used to generate cold wallet addresses for the forks you choose.
