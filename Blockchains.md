@@ -34,14 +34,20 @@ NOTE: This is the safest way to sync your blockchain. However, it can *take days
 
 # Blockchain Import
 
-For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  An alternative to download the blockchain manually would be: [https://sweetchia.com/](https://sweetchia.com/) at bottom of the page. 
-
-After initially launching Machinaris the first time, just stop the `machinaris` container and then:
+For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  After initially launching Machinaris the first time, just stop the `machinaris` container and then:
 ```
 rm -rf ~/.machinaris/mainnet/
 cp /path/to/your/mainnet  ~/.machinaris/
 ```
 Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
+
+An alternative to your own backup would be to download the blockchain database manually from [https://sweetchia.com/](https://sweetchia.com/) at bottom of their page.  Then:
+
+```
+rm -f ~/.machinaris/mainnet/db/*
+cp ~/Downloads/blockchain_v2_mainnet.sqlite  ~/.machinaris/mainnet/db/chia/blockchain_v2_mainnet.sqlite
+```
+and restart the container to begin syncing near current time, not from 2021.
 
 NOTE: This often works, but is *not* guaranteed to work.  In particular, your database may not be cleanly copied or imported.  If errors are encountered, please delete the ~/.machinaris/mainnet folder and perform a standard sync upon restarting Machinaris.  You may also need to copy your old config.yaml file from the `mainnet/config` folder across, or at least the pool settings within it.
 
