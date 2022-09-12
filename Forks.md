@@ -64,7 +64,11 @@ Please note that one can deploy the Machinaris fullnode for forks such as Flax, 
 
 ## Database Upgrade
 
-Some, but not all, Chia forks also offer the newer blockchain database format named `v2`, which replaces the older `v1` format.  The newer format takes less space on disk, so is recommended.  To upgrade, first ensure you have at least double the current drive space available as is being used by the `~/.machinaris/` folder.  Then open a shell into the Machinaris container with `docker exec -it machinaris-FORK bash` or equivalent.  Then:
+Some, but not all, Chia forks also offer the newer blockchain database format named `v2`, which replaces the older `v1` format.  The newer format takes less space on disk, so is recommended.  
+
+For a particular blockchain, visit the Warnings pane of the individual fullnode, by clicking into the worker from the table on main Workers page.  If a v1 database is present and a v2 database is *probably* supported, a warning will be shown there. 
+
+To upgrade, first ensure you have at least double the current drive space available as is being used by the `~/.machinaris/` folder.  Then open a shell into the Machinaris container with `docker exec -it machinaris-FORK bash` or equivalent.  Then:
 ```
 FORK db upgrade
 FORK start farmer -r
