@@ -63,6 +63,7 @@ Scheduling settings tell Plotman when to start additional concurrent plotting jo
 
 For example, if you had 2 temp drives of 1 TB each, you would increase `global_max_jobs` to 8 and leave `tmpdir_max_jobs` at 4.
 
+As well, you can set a `global_stagger_m` which is the minimum time in minutes to wait after starting one plot, before starting the next.
 
 ## Plotting
 
