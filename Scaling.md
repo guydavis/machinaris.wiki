@@ -20,7 +20,9 @@ On the Chia fullnode (aka Machinaris controller), by default, challenges are sho
 
 Restart the full-node container after changing these settings.
 
-As well, the automatic [Plots Check and Plots Analyze feature](https://github.com/guydavis/machinaris/wiki/Chia#check) is nice to have, but not be what you want if you have a huge number of plots.  You can optionally disable this checking to lessen resource usage.
+As well, the automatic [Plots Check and Plots Analyze feature](https://github.com/guydavis/machinaris/wiki/Chia#check) is nice to have, but not be what you want if you have a huge number of plots.  You can optionally disable this checking to lessen resource usage.  
+
+As well, optionally [optionally disabling Forktools](https://github.com/guydavis/machinaris/wiki/Forktools#skip-forktools), can prevent a double farm reload by harvester.  Likely only an issue for extremely large farms.
 
 # Harvesters
 
