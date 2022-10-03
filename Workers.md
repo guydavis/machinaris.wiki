@@ -4,9 +4,9 @@ While the default installation of Machinaris is [standalone](https://github.com/
 
 ![Workers](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
-The Machinaris Controller also provides the Chia blockchain full-node.  To farm your Chia plots to blockchain [[forks]], you can launch those separate containers as full-nodes/harvesters.  They will register with the Machinaris controller for remote management and monitoring.
+The Machinaris Controller also provides the Chia blockchain full-node.  To farm your Chia plots to blockchain [[forks]], you can launch those separate containers as full-nodes/harvesters.  They will register with the Machinaris controller for remote management and monitoring. Generally, all blockchain fullnodes (one per container) will run on the same computer, however you can run some on a different machine.
 
-NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 8926 or 8927 at your router.  **Ports 8447, 8926 and 8927 should NOT be available to the public Internet!**
+NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 8926 or 8927 at your router.  **Ports 8447 (Chia farmer), 8926 (Machinaris WebUI) and 8927 (Machinaris API) should NOT be available to the public Internet!**
 
 # Launching
 
@@ -63,6 +63,12 @@ While the Workers design was primarily for a home LAN with a shared local DNS re
 All controllers and workers are running a REST-API server on port tcp/8927. To allow multiple fork containers on a single worker, this default port in incremented for each container.  Flax is 8928, N-Chain is 8929, etc.  All of this is generated for you on the Workers page when you click the New Worker button.
 
 In general, workers submit their own status (farm/plotting/plots/etc) to their controller's API endpoint.  As well, the controller can send commands to a worker at their API endpoint, to start/stop plotting, view logs, etc.  Currently, there is no authentication of these endpoints as it is intended for ease-of-use on a home LAN.  As such, you mustn't expose these ports outside your LAN or VLAN, particularly not to the public Internet.
+
+## Can I run blockchain fullnodes on different machines?
+
+Yes, normally all fullnode containers run on a single machine, however you may run out of memory on that primary system.  In that case, leave the `machinaris` container (Chia) running on your primary system and deploy new blockchain fullnodes (Flax, BPX, HDDCoin, etc) to a secondary computer.  Basically, you are taking a `docker-compose.yml` generated at [https://www.machinaris.app/](https://www.machinaris.app/) and splitting it up.
+
+On the secondary fullnode system, be sure to manually create the `~/.machinaris` folder and place a copy of your `mnemonic.txt` from your primary fullnode system.  Then ensure the `controller_host` environment variable in the `docker-compose.yml` of your secondary system must be the IP address of your primary fullnode system (where Machinaris controller is running).  This will allow the blockchain fullnodes on the secondary system to contact the Machinaris controller (primary system).
 
 # Troubleshooting
 
