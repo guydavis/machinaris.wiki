@@ -4,7 +4,7 @@ While the default installation of Machinaris is [standalone](https://github.com/
 
 ![Workers](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
-The Machinaris Controller also provides the Chia blockchain full-node.  To farm your Chia plots to blockchain [[forks]], you can launch those separate containers as full-nodes/harvesters.  They will register with the Machinaris controller for remote management and monitoring. Generally, all blockchain fullnodes (one per container) will run on the same computer, however you can run some on a different machine.
+The Machinaris Controller also provides the Chia blockchain full-node.  To farm your Chia plots to blockchain [[forks]], you can launch those separate containers as full-nodes/harvesters.  They will register with the Machinaris controller for remote management and monitoring. Generally, all blockchain fullnodes (one per container) will run on the same computer, however you can [run some on a different machine](https://github.com/guydavis/machinaris/wiki/Workers#can-i-run-blockchain-fullnodes-on-different-machines).
 
 NOTE: This is NOT intended for management of multiple instances at different geographic sites over a wide area network (WAN).  Please investigate usage of VPN tunneling and/or [secured web-proxy](https://github.com/guydavis/machinaris/wiki/Nginx) in that case.  DO NOT simply port-forward ports 8447, 8926 or 8927 at your router.  **Ports 8447 (Chia farmer), 8926 (Machinaris WebUI) and 8927 (Machinaris API) should NOT be available to the public Internet!**
 
