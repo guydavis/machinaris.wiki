@@ -66,9 +66,18 @@ In general, workers submit their own status (farm/plotting/plots/etc) to their c
 
 ## Can I run blockchain fullnodes on different machines?
 
-Yes, normally all fullnode containers run on a single machine, however you may run out of memory on that primary system.  In that case, leave the `machinaris` container (Chia) running on your primary system and deploy new blockchain fullnodes (Flax, BPX, HDDCoin, etc) to a secondary computer.  Basically, you are taking a `docker-compose.yml` generated at [https://www.machinaris.app/](https://www.machinaris.app/) and splitting it up.
+Yes, normally all fullnode containers run on a single machine, however you may run out of memory on that primary system with too many blockchains.  In that case, leave the `machinaris` container (Chia) running on your primary system, along with original blockchains, and deploy new blockchain fullnodes (Flax, BPX, HDDCoin, etc) to a secondary computer.  Basically, you are taking a `docker-compose.yml` generated at [https://www.machinaris.app/](https://www.machinaris.app/) and splitting it up.
 
 On the secondary fullnode system, be sure to manually create the `~/.machinaris` folder and place a copy of your `mnemonic.txt` from your primary fullnode system.  Then ensure the `controller_host` environment variable in the `docker-compose.yml` of your secondary system must be the IP address of your primary fullnode system (where Machinaris controller is running).  This will allow the blockchain fullnodes on the secondary system to contact the Machinaris controller (primary system).
+
+To "move" a blockchain fullnode for FORK:
+1. On primary system: `docker-compose stop machinaris-FORK && docker-compose rm -f machinaris-FORK`
+1. On primary system: cut that blockchain's section from `docker-compose.yml`
+1. Copy `~/.machinaris-FORK` folder from primary system to secondary system.
+1. On secondary system: add that blockcchain's sectinon to `docker-compose.yml`.  Change all IPs to secondary machine **except** `controller_host` which must still be IP of primary system.
+1. On secondary system: ensure `~/.machinaris/mnemonic.txt` exists.
+1. On secondary system: ensure plots from primary system are remote mounted to secondary system via NFS/SMB.  Edit Volume lines in `docker-compose.yml` to map them correctly.
+1. On secondary system: `docker-compose up -d machinaris-FORK  && docker logs -f machinaris-FORK`
 
 # Troubleshooting
 
