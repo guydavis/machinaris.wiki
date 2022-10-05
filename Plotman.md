@@ -113,7 +113,11 @@ For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/A
 
 ### Remote Archiving
 
-To use remote archivng, first, configure your final plot storage server to run an rsync daemon.
+To use remote archivng, first, configure your final plot storage server to run an rsync daemon, accessed via SSH.  On the Linux system holding plots:
+
+```
+sudo apt install openssh-server
+```
 
 Example rsyncd.conf for a system with different disks mounted at /mnt/disks as /mnt/disks/plots1, /mnt/disks/plots2, etc.
 ```
