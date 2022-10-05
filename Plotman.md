@@ -113,7 +113,7 @@ For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/A
 
 ### Remote Archiving
 
-To transfer completed plots from your plotter to your farmer/harvester, first configure your target server to run an rsync daemon, accessed via SSH.  On the Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`).
+To transfer completed plots from your plotter to your farmer/harvester, first configure your farmer/harvester host to run an rsync daemon, accessed via SSH.  On this Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`), ideally for `root` but regular users can work with correct permissions.
 
 Use this `/etc/rsyncd.conf` for a system with different disks mounted at under /media/USERNAME, such as /media/USERNAME/disk1, /media/USERNAME/disk2.
 ```
@@ -129,6 +129,13 @@ port            = 12000
     path = /media/USERNAME
     comment = disks
     read only = FALSE
+```
+
+Once configured, start the rsync daemon: 
+
+```
+systemctl start rsync
+systemctl enable rsync
 ```
 
 2. When launching Machinaris on your plotter system, import the SSH private key for your plot storage server above. 
@@ -151,10 +158,16 @@ On Macintosh:
 
 Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server, for the purpose of transferring new plots.
 
-3. Then configure Plotman for archiving on the Plotting | Settings page:
+To verify that you can SSH from inside the plotter's container to your farmer/harvester host, try this from the plotter:
 
 ```
-...
+docker exec -it machinaris bash
+ssh root@IP_OF_FARMER 'df -aBK | grep /media'
+```
+
+3. Then configure Plotman for archiving on the Plotting | Settings page, by replacing the default `archiving` setting:
+
+```
 archiving:
         target: rsyncd
         env:
@@ -164,7 +177,23 @@ archiving:
                 rsync_port: 12000
                 site: media
                 options: --preallocate --bwlimit=100000 --remove-source-files --skip-compress plot --whole-file
- ...
+```
+
+To verify that Plotman on the plotter can see the target disks, via `rsync`, on the farmer/harvester, try this from the plotter:
+```
+docker exec -it machinaris bash
+plotman dirs
+```
+
+Here is some example output, showing a single remote drive to hold plots:
+```
+root@aragorn:~# plotman dirs
+   tmp      ready   phases
+/plotting      OK         
+   dst      plots   GBfree   inbnd phases   pri
+/plotting   0       476                     57 
+archive dirs free space:
+/media/davis/wd500:  466G |  |  |  | 
 ```
 
 4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting page, select the drop-down for your Worker, and choose 'Start Archiving'.
