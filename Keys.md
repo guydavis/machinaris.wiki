@@ -55,7 +55,7 @@ Note: To display all your wallet balances (both hot and cold), you can add your 
 
 ## Import SSH Private Key
 
-Plotman supports an optional [Archive feature](https://github.com/ericaltendorf/plotman/wiki/Archiving) that will copy completed plots to an archive disk via rsync.  It relies upon the `plotman` process in-container to be able to ssh as the configured archive user into your rsync server.  To add the required SSH private at start-up of the machinaris container, add the following to your `docker run`:
+Plotman supports an optional [Archive feature](https://github.com/guydavis/machinaris/wiki/Plotman#remote-archiving) that will copy completed plots to an archive disk via rsync.  It relies upon the `plotman` process in-container to be able to ssh as the configured archive user into your rsync server.  To add the required SSH private at start-up of the machinaris container, add the following to your `docker run`:
 
 On Windows:
 ```
