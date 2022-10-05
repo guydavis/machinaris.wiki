@@ -76,7 +76,7 @@ Under the `plotting` section in the Settings | Plotting page, the `type` attribu
 
 ## Archiving 
 
-Plotman supports optional archiving of completed plots either
+Plotman supports optional archiving (transfer of plot to final destination) of completed plots either
 
 1. To a set of locally mounted drives on the same machine OR
 2. Transfered to a set of drives on another machine running rsync server. 
@@ -113,7 +113,7 @@ For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/A
 
 ### Remote Archiving
 
-To use remote archivng, first configure your final plot storage server to run an rsync daemon, accessed via SSH.  On the Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`).
+To transfer completed plots from your plotter to your farmer/harvester, first configure your target server to run an rsync daemon, accessed via SSH.  On the Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`).
 
 Use this `/etc/rsyncd.conf` for a system with different disks mounted at /mnt/disks as /mnt/disks/plots1, /mnt/disks/plots2, etc.
 ```
