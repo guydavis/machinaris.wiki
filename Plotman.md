@@ -131,7 +131,7 @@ port            = 12000
     read only = FALSE
 ```
 
-2. When launching Machinaris, [import the SSH private key](https://github.com/guydavis/machinaris/wiki/Keys) for your plot storage server above. 
+2. When launching Machinaris, [import the SSH private key](https://github.com/guydavis/machinaris/wiki/Keys#import-ssh-private-key) for your plot storage server above. 
 
 For example, you could run Machinaris pointing to your id_rsa private key as follows:
 
