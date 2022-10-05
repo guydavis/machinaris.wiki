@@ -53,24 +53,6 @@ Note: To display all your wallet balances (both hot and cold), you can add your 
 
 # Advanced Configuration
 
-## Import SSH Private Key
-
-Plotman supports an optional [Archive feature](https://github.com/guydavis/machinaris/wiki/Plotman#remote-archiving) that will copy completed plots to an archive disk via rsync.  It relies upon the `plotman` process in-container to be able to ssh as the configured archive user into your rsync server.  To add the required SSH private at start-up of the machinaris container, add the following to your `docker run`:
-
-On Windows:
-```
-C:\Users\USER\.ssh\id_rsa:/id_rsa:ro
-```
-
-On Linux:
-```
-/Users/USER/.ssh/id_rsa:/id_rsa:ro
-```
-
-Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server.
-
-Then you'll need to run `plotman archive` from the in-container CLI which will send plots when completed.  For details on configuring the destination rsync server, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving).
-
 ## File Mnemonic Import
 
 To manually add your file, with an existing mnemonic-seed (24 words, space-separated, single-line) to use, place the single line into a text file named `mnemonic.txt` in above `/home/user/.machinaris` or similar (`/mnt/user/appdata/machinaris` on Unraid) host volume.  In-container, this will be found at `/root/.chia/mnemonic.txt`. 
