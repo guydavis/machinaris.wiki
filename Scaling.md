@@ -4,6 +4,8 @@ Machinaris' primary goal is to be an all-one-solution that allows easy farming a
 * They add additional [machines](https://github.com/guydavis/machinaris/wiki/Workers#harvester) harvesting more plots.
 * They may increase their overall plotting speed adding dedicated [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter) systems, controlled via the same single WebUI.
 
+# Scaling Up
+
 Eventually, they may scale up their operation to be a deployment on hundreds workers (forks), harvesting many tens of thousands of plots, totaling many petabytes of storage.  Not all of us will grow our farms this much, but Machinaris is fully able to scale alongside your farm if you do.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/scaling_workers.png)
