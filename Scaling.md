@@ -1,5 +1,5 @@
 Machinaris' primary goal is to be an all-one-solution that allows easy farming and plotting through control and monitoring of your entire farm.  
-* For many, their entire farm may be a single [[Docker]] container running just the Chia blockchain on a bit of spare drive space.  
+* For many, their entire farm may be a single [[Docker]] container running just the Chia blockchain on a bit of spare drive space.  Check out [scaling down]() below. 
 * Others may add workers farming the same plots to additional [[forks]] such as [[Flax]] and [[HDDCoin]]. 
 * They add additional [machines](https://github.com/guydavis/machinaris/wiki/Workers#harvester) harvesting more plots.
 * They may increase their overall plotting speed adding dedicated [plotter](https://github.com/guydavis/machinaris/wiki/Workers#plotter) systems, controlled via the same single WebUI.
@@ -10,7 +10,7 @@ Eventually, they may scale up their operation to be a deployment on hundreds wor
 
 The following are some settings to tune as your farm gets very large, to ensure it's smooth running.  Settings are grouped by mode of worker (full-node, harvester, plotter).
 
-# Full-Nodes
+## Full-Nodes
 
 By default, status is gathered roughly every 2 minutes.  This works well for smaller farms, but very large farms need a slower pace.  Edit the config file at: 
 * `~/.machinaris[-FORK]/machinaris/config/api.cfg` to hold `STATUS_EVERY_X_MINUTES = 10`
@@ -24,12 +24,16 @@ As well, the automatic [Plots Check and Plots Analyze feature](https://github.co
 
 As well, one may [optionally disabling Forktools](https://github.com/guydavis/machinaris/wiki/Forktools#skip-forktools), which can prevent plot loading issues, in first 15 minutes of container launch, by the Chia harvester on extremely large farms.
 
-# Harvesters
+## Harvesters
 
 The default Chia setting to check for new plots appearing on disks is once every two minutes.  For harvester (and full-node) systems with many drives and many plots, this can mean challenges do not get responded to in a timely fashion.  Machinaris, thru the [[Forktools]] utility, increases this refresh rate to once every 30 minutes.  However, on systems which are "fully-plotted", not regularly gaining new plot files, this can be increased even further to once every 5 hours or more.
 
 To change this setting, visit the Settings | Tools page of the Machinaris WebUI, and increase the `SETPLOTLOADFREQUENCY` value. The blockchain services are restarted when you save. This change is persisted across container restarts.
 
-# Plotters
+## Plotters
 
 A common choice is to make a worker both a harvester and a plotter, in case you might one day wish to plot with it.  However, if you have a large number (10+) of workers who are 100% harvesters and never plot on them, but you chose `mode=harvester,plotter` then each of these workers must continually report into the controller that no plotting jobs are happening.  This is unnecessary database load on the controller.  In this case, I strongly recommend setting the worker mode to just `harvester`.  Only set mode to `harvester,plotter` if you are actually plotting with the worker.
+
+# Scaling Down
+
+The Chia blockchain (and forks) default to assuming they each have full rights to all resources on the system.  For example, when running many (20+) blockchain fullnodes on a machine with 24 cores and 48 GB memory, each blockchain will launch numerous `full_node_worker` processes, wasting memory.  In that case, be sure to set the [[Forktools]] setting `SETFNRESERVEDCORES`.
