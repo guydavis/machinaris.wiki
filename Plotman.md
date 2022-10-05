@@ -115,7 +115,7 @@ For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/A
 
 To transfer completed plots from your plotter to your farmer/harvester, first configure your target server to run an rsync daemon, accessed via SSH.  On the Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`).
 
-Use this `/etc/rsyncd.conf` for a system with different disks mounted at /mnt/disks as /mnt/disks/plots1, /mnt/disks/plots2, etc.
+Use this `/etc/rsyncd.conf` for a system with different disks mounted at under /media/USERNAME, such as /media/USERNAME/disk1, /media/USERNAME/disk2.
 ```
 uid             = root
 gid             = root
@@ -125,8 +125,8 @@ pid file        = /var/run/rsyncd.pid
 timeout         = 600
 port            = 12000
 
-[disks]
-    path = /mnt/disks
+[media]
+    path = /media/USERNAME
     comment = disks
     read only = FALSE
 ```
@@ -158,11 +158,11 @@ Be sure to change the `USER` name. This will mount your `id_rsa` private key fil
 archiving:
         target: rsyncd
         env:
-                site_root: /mnt/disks
+                site_root: /media
                 user: root
                 host: SERVERNAME
                 rsync_port: 12000
-                site: disks
+                site: media
                 options: --preallocate --bwlimit=100000 --remove-source-files --skip-compress plot --whole-file
  ...
 ```
