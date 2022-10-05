@@ -131,13 +131,25 @@ port            = 12000
     read only = FALSE
 ```
 
-2. When launching Machinaris, [import the SSH private key](https://github.com/guydavis/machinaris/wiki/Keys#import-ssh-private-key) for your plot storage server above. 
+2. When launching Machinaris on your plotter system, import the SSH private key for your plot storage server above. 
 
 For example, you could run Machinaris pointing to your id_rsa private key as follows:
 
 ```
+/home/USER/.ssh/id_rsa:/id_rsa:ro
+```
+
+On Windows:
+```
+C:\Users\USER\.ssh\id_rsa:/id_rsa:ro
+```
+
+On Macintosh:
+```
 /Users/USER/.ssh/id_rsa:/id_rsa:ro
 ```
+
+Be sure to change the `USER` name. This will mount your `id_rsa` private key file in the container read-only, configuring the local SSH to use it when connecting out to your rsync server, for the purpose of transferring new plots.
 
 3. Then configure Plotman for archiving on the Plotting | Settings page:
 
