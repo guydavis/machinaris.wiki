@@ -126,7 +126,7 @@ timeout         = 600
 port            = 12000
 
 [media]
-    path = /media/USERNAME
+    path = /media
     comment = disks
     read only = FALSE
 ```
