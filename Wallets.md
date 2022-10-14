@@ -13,6 +13,12 @@ The Wallets summary table shows a terse display of each blockchain being farmed.
 * USD*: Using recent coin price in US dollars from [online exchanges](https://github.com/guydavis/machinaris/wiki/Blockchains#blockchain-pricing), converts your coins to **ESTIMATED** USD.  This is not a guaranteed value so exercise due-diligence in selecting your preferred exchanges.
 * Updated At: Date the `wallet show` command last gathered wallet info at the command-line. Indicates if data is recent or stale.
 
+## Claim Rewards
+
+As Chia bolted-on their pooling protocol months after their launch, many users had to create new portable plots (aka NFT plots).  These portable plots can be farmed without pooling, particularly against Chia forks, but when you win a block, you'll receive only 1/8 of the reward initially, the other 7/8ths of the reward takes a week to become available and then must be "recovered".  While there are [online tools](https://alltheblocks.net/nft-recovery) that offer this recovery, Machinaris offers it directly.  To claim your NFT rewards, click the 'Claim Rewards' button on the top of the Wallets page.
+
+The dialog shown will present a recently (last hour) generated list of all recoverable coins that can be claimed.  Due to the PlotNFT contract, a full week must pass before such 7/8ths rewards become recoverable.  To claim your rewards, click the 'Recover' button to begin the recovery process. Machinaris will then request reward recovery for each blockchain using the [fd-cli recovery tool](https://github.com/guydavis/flora-dev-cli).  This process is not instanenous, so be patient and check back later, keeping an eye on your Wallet chart to watch for increases overtime.
+
 ## Settings
 
 The gear icon in the top-right of the page allows one to change the Local Currency for display/calculation purposes.  Currency exchange is pulled from CoinGecko's API and is for example only.  Check with your local exchange for real values.
