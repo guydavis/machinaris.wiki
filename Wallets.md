@@ -15,7 +15,7 @@ The Wallets summary table shows a terse display of each blockchain being farmed.
 
 ## Claim Rewards
 
-As Chia bolted-on their pooling protocol months after their launch, many users had to create new portable plots (aka NFT plots).  These portable plots can be farmed without pooling, particularly against Chia forks, but when you win a block, you'll receive only 1/8 of the reward initially, the other 7/8ths of the reward takes a week to become available and then must be "recovered".  While there are [online tools](https://alltheblocks.net/nft-recovery) that offer this recovery, Machinaris offers it within the blockchain's Docker container.  To claim your NFT rewards, click the 'Claim Rewards' button on the top of the Wallets page.
+As Chia bolted-on their pooling protocol months after their launch, many users had to create new portable plots (aka NFT plots).  These portable plots can be farmed without pooling, particularly against Chia forks, but when you win a block, you'll receive only 1/8 of the reward initially, the other 7/8ths of the reward takes a week to become available and then must be "recovered".  While there are [online tools](https://alltheblocks.net/nft-recovery) that offer this recovery, Machinaris offers it [within the blockchain's Docker container](https://github.com/guydavis/flora-dev-cli).  To claim your NFT rewards, click the 'Claim Rewards' button on the top of the Wallets page.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/wallets_claim_rewards.png)
 
