@@ -40,7 +40,7 @@ It's also possible to combine both harvesting and plotting duties in a single Ma
 
 # Monitoring
 
-When running, browsing to Machinaris on your Controller instance will show status for all connected workers:
+When running, browsing to Machinaris on your Controller instance will show status for all connected workers.  The memory usage chart at the top shows **ALL** memory usage by all processes including the operating system on the host machine.  This chart **DOES NOT** show only memory usage by Machinaris.  To see, per-container memory usage by Machinaris, check the 'Memory' column in the table of workers below, and click to see a chart.
 
 ![Status](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers_view.png)
 
