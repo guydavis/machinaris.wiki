@@ -71,7 +71,7 @@ Then also watch the `~/.machinaris-gold/gold/mainnet/log/debug.log` file as the 
 
 A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download from [https://sweetchia.com](https://sweetchia.com).
 
-Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: BPX, Cactus, Chia, Chives, Cryptodoge, Ecostake, Flax, HDDCoin, Littlelambocoin, Profit, Staicoin, Stor, and Tad.
+Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: BPX, Btcgreen, Cactus, Chia, Cryptodoge, Flax, HDDCoin, Littlelambocoin, Shibgreen, Staicoin, Stor, and Tad.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/blockchain_download_progress.png)
 
