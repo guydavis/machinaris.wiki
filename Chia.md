@@ -40,6 +40,8 @@ environment:
 
 This will prevent a check of a few plots, every few minutes, from being run in the background.
 
+Finally, while normal operation of a Chia Harvester does not require the mnemonic key be present on the system, if you do wish to see valid output from `chia plots check` on a harvester, you do need to place your mnemonic key at `~/.machinaris/mnemonic.txt` on the host OS. This is completely optional and only for the purpose of `chia plots check` on harvesters.
+
 ### Analyze
 
 If the plot was made with Machinaris, then Plotman will have an Analyze result showing the time spent during plotting for it.  The absence of a stop-watch icon indicates the plot has either not been analyzed yet (too new) or, more likely, that the plot was created outside Machinaris by some other plotting software.  Such external plots are fine, they will be farmed, you just won't see the Plotman Analyze result showing plotting speed for them.
