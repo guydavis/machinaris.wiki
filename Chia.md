@@ -58,7 +58,7 @@ There are many settings in this file.  Here are some of the more important ones:
 
 ## Plotting
 
-Machinaris can use the official Chia™ binaries for plotting.  The official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  This is not the default as it is slow and pointless compared to [[Madmax]] or [[Bladebit]].
+Machinaris can use the official Chia™ binaries for plotting, by setting 'plotting: -> type: chia' on the Settings | Plotting page.  This official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  This old Chia plotter is not the default as it is slow and pointless compared to plotting with either [[Madmax]] or [[Bladebit]], both bundled within Machinaris.
 
 ### Config
 
