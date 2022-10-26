@@ -49,15 +49,15 @@ directories:
         # so writes (plot jobs) and reads (archivals) can be scheduled
         # to minimize IO contention.
         # REMEMBER ALL PATHS ARE IN-CONTAINER, THEY MAP TO HOST PATHS
-        #dst:
-                #- /plots1
+        dst:
+                - /plots1
 
 # See: https://github.com/guydavis/machinaris/wiki/Plotman#archiving
-archiving:
-        target: local_rsync
-        env:
-                 site_root: /
-                 site_path_filter: plots
+#archiving:
+        #target: local_rsync
+        #env:
+                #site_root: /
+                #site_path_filter: plots
 
 # Plotting scheduling parameters
 scheduling:
