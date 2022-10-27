@@ -168,23 +168,13 @@ plotting:
         # If you enable 'madmax', plot in *sequence* with very low tmpdir_max_jobs and global_max_jobs
         type: chia
 
-        # The chia plotter: https://github.com/Chia-Network/chia-blockchain
         chia:
+                # The stock plotter; see https://github.com/guydavis/machinaris/wiki/Chia#plotting
                 k: 32                # k-size of plot, leave at 32 most of the time
                 e: False             # Disable bitfield back sorting (default is True) 
                 n_threads: 2         # Threads per job
                 n_buckets: 128       # Number of buckets to split data into
                 job_buffer: 3389     # Per job memory
-
-        # The madmax plotter: https://github.com/madMAx43v3r/chia-plotter
-        madmax:
-                n_threads: 4          # Default is 4, crank up if you have many cores
-                n_buckets: 256        # Default is 256
-
-        bladebit:
-                # BladeBit plotter: https://github.com/harold-b/bladebit
-                threads: 2            # Threads per job
-                no_numa: false        # Whether to disable NUMA memory support or not
 ```
 
 ## Harvesting
