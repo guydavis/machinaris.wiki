@@ -112,27 +112,13 @@ plotting:
         # If you enable 'bladebit' or 'madmax', plot in *sequence* with very low tmpdir_max_jobs and global_max_jobs
         type: bladebit
 
-        # The chia plotter: https://github.com/Chia-Network/chia-blockchain
-        chia:
-                k: 32                # k-size of plot, leave at 32 most of the time
-                e: False             # Disable bitfield back sorting (default is True) 
-                n_threads: 2         # Threads per job
-                n_buckets: 128       # Number of buckets to split data into
-                job_buffer: 3389     # Per job memory
-
-        # The madmax plotter: https://github.com/madMAx43v3r/chia-plotter
-        madmax:
-                n_threads: 4          # Default is 4, SLOWLY crank up if you have many cores
-                n_buckets: 256        # Default is 256
-                n_buckets3: 256       # Default is 256
-                n_rmulti2: 1          # Default is 1 
-
         bladebit:
-                # BladeBit plotter: https://github.com/Chia-Network/bladebit/
+                # BladeBit plotter; see https://github.com/guydavis/machinaris/wiki/Bladebit
                 threads: 2            # Threads per job
-                no_numa: false        # Whether to disable NUMA memory support or not
-                diskplot: False       # Whether to plot to tmp1 (and tmp2) disks or only RAM (false)
+                no_numa: true         # Whether to disable NUMA memory support or not
+                diskplot: true        # Whether to plot to tmp1 (and tmp2) disks or only RAM (false)
                 diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
+
 ```
 
 ### diskplot
