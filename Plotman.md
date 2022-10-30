@@ -79,6 +79,8 @@ Plotman supports optional archiving (transfer of plot to final destination) of c
 1. To a set of locally mounted drives on the same machine OR
 2. Transfered to a set of drives on another machine running rsync server. 
 
+After configuring archiving, you can Plotman Archiving within Machinaris, visit the Plotting | Workers page, select the drop-down for your Worker, and choose 'Start Archiving'.
+
 ### Local Archiving
 
 To simply distribute completed plots to final folders attached directly to the local machine, you first need to map each drive into the container:
