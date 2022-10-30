@@ -121,7 +121,7 @@ For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/A
 
 To transfer completed plots from your plotter to your farmer/harvester, first configure your farmer/harvester host to run an rsync daemon, accessed via SSH.  On this Linux system holding plots, [install SSH daemon](https://linuxhint.com/configure-authorized-keys-ssh-ubuntu/) and grant passwordless login (`authorized_keys`), ideally for `root` but regular users can work with correct permissions.
 
-Use this `/etc/rsyncd.conf` for a system with different disks mounted at under /media/USERNAME, such as /media/USERNAME/disk1, /media/USERNAME/disk2.
+Use this `/etc/rsyncd.conf` for a system with different disks mounted at under /mnt, such as /mnt/plots1, /mnt/plots2, etc...
 ```
 uid             = root
 gid             = root
@@ -131,8 +131,8 @@ pid file        = /var/run/rsyncd.pid
 timeout         = 600
 port            = 12000
 
-[media]
-    path = /media
+[plots]
+    path = /mnt
     comment = disks
     read only = FALSE
 ```
@@ -168,7 +168,7 @@ To verify that you can SSH from inside the plotter's container to your farmer/ha
 
 ```
 docker exec -it machinaris bash
-ssh root@IP_OF_FARMER 'df -aBK | grep /media'
+ssh root@IP_OF_FARMER 'df -aBK | grep /mnt'
 ```
 
 3. Then configure Plotman for archiving on the Plotting | Settings page, by replacing the default `archiving` setting:
@@ -187,9 +187,11 @@ archiving:
 
 To verify that Plotman on the plotter can see the target disks, via `rsync`, on the farmer/harvester, view the displayed directories on the Settings | Plotting page.  Here's an example:
 
+![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_remote_archiving.png)
 
-4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting page, select the drop-down for your Worker, and choose 'Start Archiving'.
+4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Workers page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
+At the command-line, the 'Start Archiving' web action is equivalent to:
 ```
 docker exec -it machinaris bash
 plotman archive
