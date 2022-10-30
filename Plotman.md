@@ -115,7 +115,9 @@ To validate this configuration, save the Settings | Plotting page, and view the 
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_local_archive.png)
 
-For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
+Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Workers page, select the drop-down for your Worker, and choose 'Start Archiving'.
+
+For more background, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving).
 
 ### Remote Archiving
 
@@ -177,11 +179,11 @@ ssh root@IP_OF_FARMER 'df -aBK | grep /mnt'
 archiving:
         target: rsyncd
         env:
-                site_root: /media
+                site_root: /mnt
                 user: root
                 host: SERVERNAME
                 rsync_port: 12000
-                site: media
+                site: plots
                 options: --preallocate --bwlimit=100000 --remove-source-files --skip-compress plot --whole-file
 ```
 
