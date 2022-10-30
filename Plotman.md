@@ -92,7 +92,7 @@ To simply distribute completed plots to final folders attached directly to the l
 ```
         environment:
             ...
-            - plots_dir=/mnt/plots1:/mnt/plots2:/mnt/plots3
+            - plots_dir=/plots1:/plots2:/plots3
         volumes: 
             ...
             - "/mnt/drives/disk1:/plots1" 
