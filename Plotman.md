@@ -55,15 +55,6 @@ Example configuration page view:
 
 For more than one completed plots folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots).
 
-## Scheduling
-
-Scheduling settings tell Plotman when to start additional concurrent plotting jobs. This used to be important for concurrent plotting jobs run by the stock Chia plotter.  Nobody uses the stock Chia plotter anymore though as [Bladebit] and [Madmax] are much better options.  Here are the defaults for Madmax:
-
-        tmpdir_stagger_phase_major: 5
-        tmpdir_stagger_phase_minor: 0
-        # Optional: default is 1
-        tmpdir_stagger_phase_limit: 1
-
 * tmpdir_stagger_phase_major: 5  -> Major phase # to wait before starting next set of plots.  5th phase is at completion of last plot.
 * tmpdir_stagger_phase_minor: 0  -> Minor phase # to wait before starting next set of plots.  5:0 phase is at completion of last plot.
 * tmpdir_stagger_phase_limit: 1  -> Max # of plots per temp dir in the stagger phase (above) allowed.
