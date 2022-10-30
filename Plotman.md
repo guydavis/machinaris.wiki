@@ -45,9 +45,13 @@ This tells Plotman the directory to use for completed plot storage. Assuming tha
 directories:
     ...
     dst:
-       - /plots
+       - /plots1
  ...
 ```
+
+Example configuration page view:
+
+![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_dst_only).
 
 For more than one completed plots folder, see [these config directions](https://github.com/guydavis/machinaris/wiki/FAQ#can-i-use-two-or-more-final-destination-directories-to-hold-my-plots).
 
@@ -91,23 +95,25 @@ To simply distribute completed plots to final folders attached directly to the l
             - plots_dir=/mnt/plots1:/mnt/plots2:/mnt/plots3
         volumes: 
             ...
-            - "/mnt/drives/disk1:/mnt/plots1" 
-            - "/mnt/drives/disk2:/mnt/plots2" 
-            - "/mnt/drives/disk3:/mnt/plots3" 
+            - "/mnt/drives/disk1:/plots1" 
+            - "/mnt/drives/disk2:/plots2" 
+            - "/mnt/drives/disk3:/plots3" 
 
 ```
-This moves your plot storage into the `/mnt` folder **inside** the container.  This requires that you also modify the `plots_dir` environment variable and also the defaults for `dst` on the Machinaris "Settings | Plotting" page which are looking for `/plots1`, not `/mnt/plots1`.  
 
-However, by moving your final plots volume mount points into the `/mnt` folder within the Machinaris container, you can tell Plotman running there to Archive locally as follows:
+With your final plots volume mountpoints as `/plots*` folders within the Machinaris container, you can then tell Plotman to Archive locally as follows:
 
 ```
 archiving:
-  target: local_rsync
-  env:
-    site_root: /mnt
+        target: local_rsync
+        env:
+                 site_root: /
+                 site_path_filter: plots
 ```
 
-To validate this configuration, save the Settings | Plotting page, then enter the Machinaris console with `docker exec -it machinaris bash` and run `plotman interactive`.  This should show you that Plotman sees all drive volumes mounted underneath the `/mnt` folder in-container and will distribute completed plots there.
+To validate this configuration, save the Settings | Plotting page, and view the configured directories that Plotman will use.
+
+![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_local_archive.png)
 
 For more, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving)
 
@@ -179,22 +185,8 @@ archiving:
                 options: --preallocate --bwlimit=100000 --remove-source-files --skip-compress plot --whole-file
 ```
 
-To verify that Plotman on the plotter can see the target disks, via `rsync`, on the farmer/harvester, try this from the plotter:
-```
-docker exec -it machinaris bash
-plotman dirs
-```
+To verify that Plotman on the plotter can see the target disks, via `rsync`, on the farmer/harvester, view the displayed directories on the Settings | Plotting page.  Here's an example:
 
-Here is some example output, showing a single remote drive to hold plots:
-```
-root@aragorn:~# plotman dirs
-   tmp      ready   phases
-/plotting      OK         
-   dst      plots   GBfree   inbnd phases   pri
-/plotting   0       476                     57 
-archive dirs free space:
-/media/davis/wd500:  466G |  |  |  | 
-```
 
 4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
