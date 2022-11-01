@@ -107,6 +107,8 @@ archiving:
                  site_path_filter: plots
 ```
 
+To be clear, Plotman will look to `/` inside the Machinaris container, list all folders, and include only those with the word `plots` in their name, for use as targets to store plot files.
+
 To validate this configuration, save the Settings | Plotting page, and view the configured directories that Plotman will use.
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_local_archive.png)
