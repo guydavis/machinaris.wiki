@@ -1,6 +1,6 @@
 The [Bladebit plotter](https://github.com/harold-b/bladebit) offers two modes: 
-* ramplot: 416 GiB of RAM are required to run it, and a few more megabytes for stack space and small allocations.
-* diskplot: A minimum of 4 GiB of RAM is required. Around 480 GiB of total temporary space is required when plotting to disk in the default mode. SSDs are highly recommended for disk-based plotting.
+* **ramplot**: 416 GiB of RAM are required to run it, and a few more megabytes for stack space and small allocations.
+* **diskplot**: A minimum of 4 GiB of RAM is required. Around 480 GiB of total temporary space is required when plotting to disk in the default mode. SSDs are highly recommended for disk-based plotting.
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
 
