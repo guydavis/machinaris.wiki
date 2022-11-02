@@ -254,6 +254,7 @@ To find issues on the plotter system, please try manual plotting on your plotter
 ```
 docker exec -it machinaris bash
 plotman status
+plotman dirs
 plotman plot
 ```
 
