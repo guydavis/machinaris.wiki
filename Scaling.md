@@ -38,4 +38,10 @@ A common choice is to make a worker both a harvester and a plotter, in case you 
 
 # Scaling Down
 
+For those running many Machinaris containers (one per blockchain), here are your options to save memory:
+
+1.
+1. 
+1. Harvesters use a small amount of memory (~hundred MB), BUT that scales with the number of plots they are harvesting.  So a very large plot count will require more (GBs) of memory.  You can [[split up your farm|Workers]] to many harvesters if you have more machines than RAM though.
+
 The Chia blockchain (and forks) default to assuming they each have full rights to all resources on the system.  For example, when running many (20+) blockchain fullnodes on a machine with 24 cores and 48 GB memory, each blockchain will launch numerous `full_node_worker` processes, wasting memory.  In that case, be sure to set the [[Forktools]] setting `SETFNRESERVEDCORES`.
