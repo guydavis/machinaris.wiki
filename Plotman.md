@@ -66,7 +66,7 @@ If you hardware supports it, you can increase the concurrent job count, however 
 ## Plotting
 
 Machinaris supports three plotting backends:
-1. The [[Bladebit]] plotter, plots either all in-memory or to fast SSD disk with RAM caching.  Best plotter currently.
+1. The [[Bladebit]] plotter; plots either all in-memory or to fast SSD disk with RAM caching.  Best plotter currently.
 1. The [[Madmax]] plotter; plots to a fast SSD disk. Faster than bladebit for a minority of hardware setups, so test it.
 1. The [[Chia]] plotter; useless and slow.  Don't bother with this original plotter.
 
