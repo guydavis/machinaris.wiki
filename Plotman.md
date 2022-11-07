@@ -218,6 +218,7 @@ After you have configured your plotting with Machinaris, you can add the AUTO_PL
             - AUTO_PLOT=true
             ...
 ```
+Don't enable this unless you have fully configured and thoroughly validated a working plotting configuration above.
 
 # Plotting View
 
