@@ -70,7 +70,8 @@ Machinaris supports three plotting backends:
 1. The [[Madmax]] plotter; plots to a fast SSD disk. Faster than bladebit for a minority of hardware setups, so test it.
 1. The [[Chia]] plotter; useless and slow.  Don't bother with this original plotter.
 
-Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`. For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for [sequential plotting using as many cores as possible](https://github.com/guydavis/machinaris/wiki/MadMax).  
+Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `bladebit` or optionally `madmax`. For both the 
+`bladebit` and `madmax` plotters, you are aiming for sequential plotting using as many cores as possible on each plotting job.  
 
 ## Archiving 
 
