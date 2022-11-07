@@ -66,9 +66,9 @@ If you hardware supports it, you can increase the concurrent job count, however 
 ## Plotting
 
 Machinaris supports three plotting backends:
-1. The official [chia plotter](https://github.com/Chia-Network/chia-blockchain).  More [details on settings...](https://github.com/guydavis/machinaris/wiki/Chia#plotting)
-2. The pipelined multi-threaded [madmax plotter](https://github.com/madMAx43v3r/chia-plotter). More [details on settings...](https://github.com/guydavis/machinaris/wiki/MadMax)
-3. The in-memory [bladebit](https://github.com/harold-b/bladebit) plotter.  More [details on settings...](https://github.com/guydavis/machinaris/wiki/Bladebit)
+3. The [[Bladebit]] plotter, plots either all in-memory or to fast SSD disk with RAM caching.  Best plotter currently.
+2. The [[Madmax]] plotter; plots to a fast SSD disk. Faster than bladebit for a minority of hardware setups, so test it.
+3. The [[Chia]] plotter; useless and slow.  Don't bother with this original plotter.
 
 Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `chia` or optionally `madmax`. For the `chia` plotter, you are aiming for parallel plotting as [outlined above](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling).  For the `madmax` plotter, you are aiming for [sequential plotting using as many cores as possible](https://github.com/guydavis/machinaris/wiki/MadMax).  
 
