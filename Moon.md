@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-The [Moon Network](https://mooncoin.top/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Moon farmer.  Moon operates on a different network port though, so be sure to port-forward tcp/27911 at your router.
+The [Moon Network](https://mooncoin.top/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Moon farmer.  Moon operates on a different network port though, so be sure to port-forward tcp/26888 at your router.
 
 ## Overview Page
 
