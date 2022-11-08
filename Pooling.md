@@ -55,5 +55,13 @@ Yes, no need to pool if you don't want. Just don't Save changes in the new Setti
 
 However, by continuing to create original solo-plots, you can't change to a pool for them in the future.  So you may want to "self-pool" instead, which is to create an NFT, then chose 'Self-pool'.  Those NFT plots can be farmed to a pool later if you change your mind.
 
+### I want to leave my pool!
+
+You are welcome to self-pool, where you will reap the infrequent rewards of your portable plots all to yourself. Each farmer needs to make their own decisions.  To change in Machinaris, visit the Settings | Pools page and choose 'Self-Pool', then click the Save button.  This will issue a `plotnft leave` command.  Click the 'View Log' button to see the command history and response.
+
+Chia pooling commands are notoriusly flaky however so you may need to:
+1. Execute the `chia plotnft leave ...` command again within the Machinaris container's shell.  See the log for details.
+1. Manually remove the stale pooling section from your Chia config.yaml on the Settings | Farming page.  Even better is to [reset your blockchain config](https://github.com/guydavis/machinaris/wiki/Troubleshooting#reset-blockchain-config) if you are shown errors on the Pools page.
+
 # Unofficial Pools
 Honestly, I've never used unofficial pools such as Hpool or Foxy.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
