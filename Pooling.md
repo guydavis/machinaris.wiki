@@ -57,7 +57,7 @@ However, by continuing to create original solo-plots, you can't change to a pool
 
 ### I want to leave my pool!
 
-You are welcome to self-pool, where you will reap the infrequent rewards of your portable plots all to yourself. Each farmer needs to make their own decisions.  To change in Machinaris, visit the Settings | Pools page and choose 'Self-Pool', then click the Save button.  This will issue a `plotnft leave` command.  Click the 'View Log' button to see the command history and response.
+You are welcome to self-pool, where you will keep the more **infrequent** rewards of your portable plots all to yourself. To change in Machinaris, visit the Settings | Pools page and choose 'Self-Pool', then click the Save button.  This will issue a `plotnft leave` command.  Click the 'View Log' button to see the command history and response.
 
 Chia pooling commands are notoriusly flaky however so you may need to:
 1. Execute the `chia plotnft leave ...` command again within the Machinaris container's shell.  See the log for details.
