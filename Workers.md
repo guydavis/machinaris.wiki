@@ -137,3 +137,6 @@ docker exec -it machinaris-FORK
 cd /root/.FORK/
 grep -i connect mainnet/log/debug.log
 ```
+
+Then verify that your Chia fullnode system sees the harvesters by running `chia farm summary` on the fullnode.  You should see your harvesters listed by IP address, along with the count of plots they are harvesting.
+
