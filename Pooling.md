@@ -13,11 +13,11 @@ In order to join a Chia pool, you need at least 1 mojo (0.000000000001 XCH) Copy
 
 ## Setup and Config
 
-View the 'Settings | Pools' page to change your blockchain's pool selection.  
+View the 'Settings | Pools' page to change your blockchain's pool selection.  For a fresh installation, not a migration from another Chia product, you'll need **to create a PlotNFT** (needed for plotting portable plots), you MUST either choose 'Self-Pool' or 'Connect to Pool' and click the Save button at once.
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/chia_pools_settings.png)
 
-Initially, you are self-pooling.  To join a pool and create portable plots, select your [preferred pool](https://chiapool.directory/).  When ready, enter your selected pool's URL into the form shown above, and select the 'Connect to pool' option.  Then click Save and confirm the transaction.
+To join a pool, select your [preferred pool](https://chiapool.directory/).  When ready, enter your selected pool's URL into the form shown above, and select the 'Connect to pool' option.  Then click Save and confirm the transaction.
 
 Depending on how quickly the transaction to join the pool propagates on the blockchain, you may need to refresh the page every few minutes, until you see a successful PlotNFT created, joined to your selected pool.
 
