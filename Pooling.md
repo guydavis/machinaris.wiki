@@ -29,7 +29,7 @@ When plotting new portable plots, both **farmer_pk** and **pool_contract_address
 
 If you created more than one PlotNFT (not required), then Machinaris cannot automatically populate the unique values into the Settings | Plotting page. To manually select your plotting settings, copy the **Farmer public key** value from Keys page.  This is the `farmer_pk` value in your plotting settings.
 
-On the Settings | Pools page, select the PlotNFT you want to use, then copy its **P2 singleton address** from the Settings | Pools page and paste it into the `pool_contract_address` key in your Plotting settings.  **You must then review and Save this replacement to your Plotting settings!**
+On the Settings | Pools page, select the PlotNFT you want to use, then copy its **Pool contract address** from the Settings | Pools page and paste it into the `pool_contract_address` key in your Plotting settings.  **You must then review and Save this replacement to your Plotting settings!**
 
 Ensure **pool_pk** is **commented out** with a # symbol in your Plotting settings.  `pool_pk` is an old approach to plotting dating back to original Chia mainnet launch.  Only use `pool_pk` if you want to generate solo plots which can NEVER be pooled.
 
