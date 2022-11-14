@@ -75,12 +75,12 @@ Under the `plotting` section in the Settings | Plotting page, the `type` attribu
 
 ## Archiving 
 
-Plotman supports optional archiving (transfer of plot to final destination) of completed plots either:
+Plotman supports optional archiving (transfer of plot to final destination) to either:
 
-1. To a set of locally mounted drives on the same machine OR
+1. A set of locally mounted drives on the plotting machine OR
 2. Transfered to a set of drives on another machine running rsync server. 
 
-After configuring archiving, you can Plotman Archiving within Machinaris, visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.  As plots are finished, the Archiver will move them to to their final drives (local or remote) for harvesting:
+After configuring archiving on the Settings | Plotting page (details below), visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.  As plots are finished, the Archiver will move them to to their final drives (local or remote) for harvesting:
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/archiving_transfers.png)
 
