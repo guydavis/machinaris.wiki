@@ -116,7 +116,7 @@ To validate this configuration, save the Settings | Plotting page, and view the 
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_local_archive.png)
 
-Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Workers page, select the drop-down for your Worker, and choose 'Start Archiving'.
+Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
 For more background, see the [Plotman wiki](https://github.com/ericaltendorf/plotman/wiki/Archiving#local-path-archiving).
 
@@ -192,7 +192,7 @@ To verify that Plotman on the plotter can see the target disks, via `rsync`, on 
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_dirs_remote_archiving.png)
 
-4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Workers page, select the drop-down for your Worker, and choose 'Start Archiving'.
+4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
 At the command-line, the 'Start Archiving' web action is equivalent to:
 ```
