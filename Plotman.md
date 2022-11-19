@@ -38,7 +38,7 @@ For more than one temporary plotting folder, see [these config directions](https
 
 ## Destination Storage
 
-This tells Plotman the directory to use for completed plot storage. Assuming that you took the default in-container path of `/plots`, then the Plotman settings already point there.  
+This tells Plotman the directory to use for completed plot storage. Assuming that you took the default in-container path of `/plots`, then the Plotman settings already point there. 
 
 ```
 ...
@@ -62,6 +62,8 @@ For more than one completed plots folder, see [these config directions](https://
 * global_max_jobs: 1  -> Don't run more than this many jobs at a time in total.
 
 If you hardware supports it, you can increase the concurrent job count, however you're probably better to allocate more threads to Bladebit or Madmax and have them complete a single plot faster than run multiple slow ones at that same time. As well, you can set a `global_stagger_m` which is the minimum time in minutes to wait after starting one plot, before starting the next.
+
+NOTE: If you comment out the `dst` section, then Plotman will use your `tmp` as `dst`.  This is useful if you want to go from the plot on temporary storage, directly to archving it, without the intermediate `dst` copy step.
 
 ## Plotting
 
