@@ -1,6 +1,7 @@
 **Table of Contents**
-* [Official Pools](#official-pools)  
-* [Unofficial Pools](#unofficial-pools)   
+* [Official Pools](#official-pools) 
+** [FAQ](#faq) 
+* [Unofficial Pools](#unofficial-pools)  
 
 # Official Pools
 
