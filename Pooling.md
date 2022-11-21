@@ -63,5 +63,9 @@ Chia pooling commands are notoriusly flaky however so you may need to:
 1. Execute the `chia plotnft leave ...` command again within the Machinaris container's shell.  See the log for details.
 1. Manually remove the stale pooling section from your Chia config.yaml on the Settings | Farming page.  Even better is to [reset your blockchain config](https://github.com/guydavis/machinaris/wiki/Troubleshooting#reset-blockchain-config) if you are shown errors on the Pools page.
 
+### My Harvester keeps changing name on my Pool's Dashboard
+
+As per the Chia pooling protocol, the harvester simply reports it`s `node_id` to your particular pool (such as Flexpool, Spacepool,etc).  Once you have Machinaris containers running once to either import or generate a key, you can switch over to the [persistent keys](https://github.com/guydavis/machinaris/wiki/Keys#persistent-keys) to avoid the `node_id` changing on each restart.  NOTE: It is still up to your Pooling provider to allow a friendly name on their dashboard for a worker's given `node_id`.
+
 # Unofficial Pools
 Honestly, I've never used unofficial pools such as Hpool or Foxy.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
