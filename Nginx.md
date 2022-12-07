@@ -29,8 +29,8 @@ If you just want your external DNS name to serve up Machinaris (with authenticat
 
         include /config/nginx/proxy.conf;
         resolver 127.0.0.11 valid=30s;
-        set $upstream_app lidarr;
-        set $upstream_port 8686;
+        set $upstream_app machinaris;
+        set $upstream_port 8926;
         set $upstream_proto http;
         proxy_pass $upstream_proto://$upstream_app:$upstream_port;
 
