@@ -96,6 +96,7 @@ For AMD GPUs, as per this [tutorial](https://linuxhandbook.com/setup-opencl-linu
 ```
     environment:
         - OPENCL_GPU=amd
+        - ROC_ENABLE_PRE_VEGA=1
 ```
 and add the following `devices` section at the same level as `environment`:
 
