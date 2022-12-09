@@ -42,7 +42,7 @@ These blockchains are different from the Chia blockchain, in that they use their
 Also, the default Settings | Plotting page for these forks use different configuration settings which emphasize the use of the `madmax` plotter at smaller `k` sizes such as `k29`, `k30`, and `k31`.
 
 * [[Chives]] - port-forward: tcp/9699
-* [[MMX]] - port-forward: tcp/12335 (`testnet6` network)
+* [[MMX]] - port-forward: tcp/12339
 
 # FAQ
 
