@@ -155,6 +155,42 @@ cat /boot/config/bash_extra.cfg >> /root/.bash_profile
   
 this will make an alias when you are booting up and if you need `docker-compose` it will download it...
 
+## Rysnc
+
+Archiving is useful for automatically transferring new plot files from a Machinaris plotter system to a Machinaris farmer or harvester.  If your Machinaris fullnode/farmer/harvester is running on Unraid, here is how to configure the `rsync` daemon to run on the host OS:
+1. First upgrade Unraid to latest, at least 6.11.x.  Don't run very old versions of Unraid.
+2. Install the 'User Scripts' Unraid application.  Go to the Settigs tab of Unraid admin UI. Click on 'User Scripts' under 'User Settings' heading.
+3. Create a new 'User Script' named 'start_rysnc', to start 'At first array start only'.  Use this script:
+
+```
+#!/bin/bash
+#
+# Configures inetd to start rsyncd on connection
+# See: https://forums.unraid.net/topic/86602-rsync-script-stopped-working-after-updating-to-68/
+
+cp /boot/custom/etc/rsyncd.conf /etc/rsyncd.conf
+
+# Above didn't work so am starting daemon explicitly
+/usr/bin/rsync --daemon
+```
+4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder and edit file: `rsyncd.conf`:
+```
+uid             = root
+gid             = root
+use chroot      = no
+max connections = 4
+pid file        = /var/run/rsyncd.pid
+timeout         = 600
+port            = 12000
+
+[plots]
+    path = /mnt/disks
+    comment = plots
+    read only = FALSE
+```
+Change the path `/mnt/disks` to another root directory on Unraid host OS if you want.
+5. Back on 'User Scripts' page, select 'Run in Background' for 'start_rsync`.  This will lanch the `rsync` daemon.  On next Unraid OS reboot, it will start automatically.
+
 ## Unassigned Devices - Slave Mode
 
 Recent versions of the Unassigned Devices plugin and Common Problems plugin for Unraid suggest that you choose "Read/Write - Slave" mode for your particular volume mount points.  If you want to use this setting, go ahead.
