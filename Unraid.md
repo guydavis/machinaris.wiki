@@ -6,7 +6,7 @@ Machinaris provides a full WebUI with fork farming, plotting management, monitor
 
 ## Pre-requisites
 
-* A recent version of Unraid such as 6.10.  Machinaris will not run on old Unraid versions like 6.7 and 6.8 from way back.
+* A recent version of Unraid such as 6.11.x  Machinaris will not run on old Unraid versions like 6.7 and 6.8 from way back.
 * Recommend a minimum of 16 GB for a Machinaris controller (full-node).  May need 32 GB+ if you add many [[forks]]. Machinaris harvesters will use less memory than full-nodes, even 4-8GB can work on some hardware.
 * Ensure you have at least 60 GB of free space to hold the Chia blockchain... more required for [[forks]].  
 * Use a SSD to hold the Machinaris appdata (including blockchains) as a HDD will be too slow.  HDDs are great to hold plots though!
