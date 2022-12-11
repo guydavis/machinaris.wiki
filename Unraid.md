@@ -171,7 +171,7 @@ this will make an alias when you are booting up and if you need `docker-compose`
 cp /boot/custom/etc/rsyncd.conf /etc/rsyncd.conf
 /usr/bin/rsync --daemon
 ```
-4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder and edit file: `rsyncd.conf`. Change the path `/mnt/disks` to another root directory on Unraid host OS if you want.
+4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder (create if needed) and create/edit file: `rsyncd.conf`. Change the path `/mnt/disks` below to another root directory on Unraid host OS if you want to expose that instead.
 ```
 uid             = root
 gid             = root
