@@ -157,7 +157,7 @@ this will make an alias when you are booting up and if you need `docker-compose`
 
 ## Rysnc
 
-Archiving is useful for automatically transferring new plot files from a Machinaris plotter system to a Machinaris farmer or harvester.  If your Machinaris fullnode/farmer/harvester is running on Unraid, here is how to configure the `rsync` daemon to run on the host OS:
+[Archiving](https://github.com/guydavis/machinaris/wiki/Plotman#remote-archiving) is useful for automatically transferring new plot files from a Machinaris plotter system to a Machinaris farmer or harvester.  If your Machinaris fullnode/farmer/harvester is running on Unraid, here is how to configure the `rsync` daemon to run on the host OS:
 1. First upgrade Unraid to latest, at least 6.11.x.  Don't run very old versions of Unraid.
 2. Install the 'User Scripts' Unraid application.  Go to the Settigs tab of Unraid admin UI. Click on 'User Scripts' under 'User Settings' heading.
 3. Create a new 'User Script' named 'start_rysnc', to start 'At first array start only'.  Use this script:
