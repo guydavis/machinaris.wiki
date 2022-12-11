@@ -166,11 +166,8 @@ Archiving is useful for automatically transferring new plot files from a Machina
 #!/bin/bash
 #
 # Configures inetd to start rsyncd on connection
-# See: https://forums.unraid.net/topic/86602-rsync-script-stopped-working-after-updating-to-68/
 
 cp /boot/custom/etc/rsyncd.conf /etc/rsyncd.conf
-
-# Above didn't work so am starting daemon explicitly
 /usr/bin/rsync --daemon
 ```
 4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder and edit file: `rsyncd.conf`. Change the path `/mnt/disks` to another root directory on Unraid host OS if you want.
