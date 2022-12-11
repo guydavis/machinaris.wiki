@@ -165,7 +165,8 @@ Archiving is useful for automatically transferring new plot files from a Machina
 ```
 #!/bin/bash
 #
-# Configures inetd to start rsyncd on connection
+# Start rsyncd on first boot only
+#
 
 cp /boot/custom/etc/rsyncd.conf /etc/rsyncd.conf
 /usr/bin/rsync --daemon
