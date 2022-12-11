@@ -186,7 +186,7 @@ port            = 12000
     comment = plots
     read only = FALSE
 ```
-5. Back on 'User Scripts' page, select 'Run in Background' for 'start_rsync`.  This will lanch the `rsync` daemon.  On next Unraid OS reboot, it will start automatically.
+5. Back on 'User Scripts' page, select 'Run in Background' for the 'start_rsync' script.  This will lanch the `rsync` daemon.  On next Unraid OS reboot, it will start automatically.
 
 ## Unassigned Devices - Slave Mode
 
