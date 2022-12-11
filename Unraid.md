@@ -173,7 +173,7 @@ cp /boot/custom/etc/rsyncd.conf /etc/rsyncd.conf
 # Above didn't work so am starting daemon explicitly
 /usr/bin/rsync --daemon
 ```
-4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder and edit file: `rsyncd.conf`:
+4. Using Unraid admin UI, open a Console, then change to `/boot/custom/etc/` folder and edit file: `rsyncd.conf`. Change the path `/mnt/disks` to another root directory on Unraid host OS if you want.
 ```
 uid             = root
 gid             = root
@@ -188,7 +188,6 @@ port            = 12000
     comment = plots
     read only = FALSE
 ```
-Change the path `/mnt/disks` to another root directory on Unraid host OS if you want.
 5. Back on 'User Scripts' page, select 'Run in Background' for 'start_rsync`.  This will lanch the `rsync` daemon.  On next Unraid OS reboot, it will start automatically.
 
 ## Unassigned Devices - Slave Mode
