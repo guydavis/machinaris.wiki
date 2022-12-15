@@ -68,5 +68,9 @@ Chia pooling commands are notoriusly flaky however so you may need to:
 
 As per the Chia pooling protocol, the harvester simply reports it`s `node_id` to your particular pool (such as Flexpool, Spacepool,etc).  Once you have Machinaris containers running once to either import or generate a key, you can switch over to the [persistent keys](https://github.com/guydavis/machinaris/wiki/Keys#persistent-keys) to avoid the `node_id` changing on each restart.  NOTE: It is still up to your Pooling provider to allow a friendly name on their dashboard for a worker's given `node_id`.
 
+### "Unconfirmed transaction" error when joining a pool
+
+Such errors are not uncommon for the Chia pooling protocol and seem to be best ignored, after [waiting a few hours](https://www.reddit.com/r/chia/comments/swp4ah/cannot_claim_chia_from_self_pool_cannot_claim_due/).  Apologies to Machinaris users are exposed to these common problems inherent in the Chia pooling protocol itself.
+
 # Unofficial Pools
 Honestly, I've never used unofficial pools such as Hpool or Foxy.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
