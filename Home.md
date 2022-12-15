@@ -13,7 +13,7 @@ Installation instructions are available for many platforms:
 * [[Linux]] - including Ubuntu and others
 * [[RaspberryPiOS]]
 * [[Unraid]], [[TrueNAS]], [[Synology]], and [[QNap]]
-* and other [[Docker]] via `docker-compose`
+* and other [[Docker]] via `docker compose`
 
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
