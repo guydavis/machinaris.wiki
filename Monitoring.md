@@ -2,7 +2,7 @@ Advanced dashboard monitoring of the blockchain status (farming and harvesting o
 
 # Farmr
 
-*DEPRECATED*: As of 2023, it seems the author of Farmr is no longer maintaining it.  As such, I don't recommend using this old tool for monitoring.
+*DEPRECATED: As of 2023, it seems the author of Farmr is no longer maintaining it.  As such, I don't recommend using this old tool for monitoring.*
 
 [Farmr](https://farmr.net) is a web dashboard that allows you to monitor your farm (Chia & forks) and sends notifications when blocks are found and new plots are completed through a discord bot. It can link multiple farmers/harvesters to your account. Farmr is an optional add-on to Machinaris, not enabled by default.
 
