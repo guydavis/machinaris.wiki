@@ -15,6 +15,16 @@ Machinaris also supports monitoring and controlling [multiple workers](https://g
 * Ensure you have at least 100 GB of free space to hold the Chia blockchain... more required for [[forks]].  All fork blockchains combined will easily fit in less than 1 TB of SSD space.  
 * Use a SSD to hold the Machinaris appdata (including blockchains) as a HDD will be too slow.  HDDs are great to hold plots though!
 
+### Run Docker Commands as Regular User
+
+Please follow this [post-install](https://docs.docker.com/engine/install/linux-postinstall/) to run `docker compose` as a regular Linux user, not the `root` user. 
+
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+Close the terminal, then re-open, before executing `docker compose` commands.
+
 ## Install and Launching
 
 Most users will want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create `docker-compose.yml` file for your system. 
