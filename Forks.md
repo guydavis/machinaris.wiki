@@ -74,3 +74,44 @@ FORK db upgrade
 FORK start farmer -r
 ```
 The upgrade command will run for an hour or more.  When it successfully completes, restart the farming services on your fullnode with the second command.  Once you verify that everything is running fine with a `chia farm summary`, you can delete the old v1 database files found in `~/.machinaris/FORK/mainnet/db/` folder.  (Replace 'FORK' with the blockchain name such as 'flax')
+
+## Running a Timelord
+
+Some of the blockchain forks fail to attract enough interest to have multiple reliable timelords running across the network.  If you would to contribute CPU power to a particular blockchain network, you can run a timelord directly on your Host OS (outside Machinaris containers).  Here are some excellent instructions from Yamen (a Discord user):
+
+```
+I get the URL off of github and find the github off of AllTheBlocks. I used Cactus as an example.
+
+git clone https://github.com/Cactus-Network/cactus-blockchain.git
+
+chmod 777 install.sh
+chmod 777 install-timelord.sh
+cd cactus-blockchain
+./install.sh
+./install-timelord.sh
+. ./activate
+cactus init
+
+I've been told you dont need a key but I always put one, Typically a randomly generated one. But 
+your main wallet key could be used if you really want to.
+
+cactus keys generate <--- Generate random Key
+
+Now for the DB, If this is your existing full node then it will just start working (Sometimes 
+takes up to 5 minutes to start moving). You can also let the chain sync or copy your existing DB 
+over. If the TL exists on the same network or can directly access fullnode you can edit the 
+config.yml to point directly to your existing fullnode DB.
+
+timelord:
+  bluebox_mode: true
+  fast_algorithm: false
+  full_node_peer:
+    host: 127.0.0.1 <---- Place your fullnode IP in here.
+    port: 11444 <--- This will be different dependant on which blockchain it is.
+
+I add the following to crontab to automatically start the TL. Dependant on where the files get 
+downloaded the paths may need to change a little.
+
+SHELL=/bin/bash
+@reboot cd /home/user/cactus-blockchain && . ./activate && cactus start timelord-launcher-only && cactus start timelord-only
+```
