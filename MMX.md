@@ -4,6 +4,8 @@ MMX is still in their beta (aka `testnet`) stages, however I welcome feedback fr
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/mmx_summary.png)
 
+* 2023-01-14: MMX GPU plotting binaries are now included in the `machinaris-mmx:develop` for CLI plotting.  Further integration for plotting control via the Machinaris WebUI upcoming...
+
 # Installation
 
 To start trying out MMX:
