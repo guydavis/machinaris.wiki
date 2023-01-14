@@ -1,4 +1,4 @@
-**Note: As of 2023-01-14, MMX GPU plotting binaries are now included in the `machinaris-mmx:develop` for CLI plotting.  Further integration for plotting control via the Machinaris WebUI upcoming...**
+**Note**: *As of 2023-01-14, MMX GPU plotting binaries are now included in the `machinaris-mmx:develop` for CLI plotting.  Further integration for plotting control via the Machinaris WebUI upcoming...*
 
 [MMX](https://github.com/madMAx43v3r/mmx-node) is a Proof of Space and Time (PoST) crypto. MMX is **NOT** simply a [fork](https://github.com/guydavis/machinaris/wiki/Forks) of Chia, instead being a fresh codebase on a new blockchain.  They **DO NOT** share the same plot files.
 
