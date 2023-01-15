@@ -2,7 +2,7 @@
 
 Machinaris runs well on Portainer, however unlike the streamlined [`docker-compose`](https://www.machinaris.app) approach, additional work is required within Portainer, resulting in many configuration issues for new users.  For that reason, I strongly *recommend* using docker-compose on [[Linux]] or [[Windows]] instead of Portainer.
 
-If you are a Portainer-pro, then you'll want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a Docker Run or Docker Compose command. You'll then import this docker-compose.yml into the Portainer editor.  Because Portainer chokes on the `mnemonic.txt` volume mount lines for the forks, remove those lines before importing.
+If you are a Portainer-pro, then you'll want to run a full-node with all services started and full-functionality available.  Use the [Launch Wizard](https://www.machinaris.app/) to create a docker-compose.yml, for import into the Portainer stacks.  Because Portainer chokes on the `mnemonic.txt` volume mount lines for the forks, remove those lines before importing.
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/portainer_import2.png)
 
