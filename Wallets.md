@@ -91,3 +91,4 @@ While Machinaris does a good job of providing a read-only display of your curren
 * [Nucle](https://wallet.nucle.io/) - in a web browser
 * [Light Wallet](https://www.reddit.com/r/chia/comments/qvczbk/light_wallet_beta_is_available/) - on your desktop
 * [Chiew](https://play.google.com/store/apps/details?id=org.vrebac.chiew&hl=en_CA&gl=US) - on your phone
+* [Hoogii](https://hoogii.app/)
