@@ -13,19 +13,24 @@ Even Chia portable plots (aka NFT) can be farmed on these blockchains.  Keep in 
 The Chia network port is tcp/8444, but each fork has its own:
 
 * [[Apple]] - port-forward: tcp/26666
+* [[Ballcoin]] - port-forward: tcp/38888
 * [[BPX]] - port-forward: tcp/27911
 * [[BTCGreen]] - port-forward: tcp/9282
 * [[Cactus]] - port-forward: tcp/11444
 * [[Chinilla]] - port-forward: tcp/43444
+* [[Coffee]] - port-forward: tcp/33844
 * [[Cryptodoge]] - port-forward: tcp/15994
 * [[Ecostake]] - port-forward: tcp/38444
-* [[Flax]] - port-forward: tcp/6888  
+* [[Flax]] - port-forward: tcp/6888 
+* [[GreenBTC]] - port-forward: tcp/23333 
 * [[Gold]] - port-forward: tcp/14444
 * [[Flora]] - port-forward: tcp/18644
 * [[HDDCoin]] - port-forward: tcp/28444
 * [[Maize]] - port-forward: tcp/8644
 * [[Mint]] - port-forward: tcp/29222
+* [[Moon]] - port-forward: tcp/26888 
 * [[NChain]] - port-forward: tcp/58445 - dead fork?
+* [[One]] - port-forward: tcp/11111 
 * [[Petroleum]] - port-forward: tcp/33344
 * [[Profit]] - port-forward: tcp/48444
 * [[SHIBGreen]] - port-forward: tcp/7442
