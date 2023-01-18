@@ -262,9 +262,17 @@ docker exec -it machinaris bash
 plotman status
 plotman dirs
 plotman plot
+... leave running while testing ...
+Control-C to quit the plot launching loop
 ```
 
-In another shell on the same system, monitor the Plotman job log for the most recent plotting:
+In another shell on the same system, monitor the Plotman job log:
+```
+docker exec -it machinaris bash
+tail -f /root/.chia/plotman/logs/plotman.log
+```
+
+In another shell on the same system, monitor job-log created by bladebit or madmax plotters:
 ```
 docker exec -it machinaris bash
 cd /root/.chia/plotman/logs
