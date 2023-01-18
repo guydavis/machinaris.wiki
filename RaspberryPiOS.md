@@ -2,7 +2,7 @@
 
 # Install
 
-Machinaris runs well inside Docker on Raspberry PiOS 64-bit systems when used as a [Harvester](https://github.com/guydavis/machinaris/wiki/Workers), connected to another system running as the Machinaris fullnode/controller.  
+Machinaris runs well inside Docker on Raspberry PiOS 64-bit systems, including [DietPi](https://dietpi.com/), when used as a [Harvester](https://github.com/guydavis/machinaris/wiki/Workers), connected to another system running as the Machinaris fullnode/controller.  
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_workers.png)
 
