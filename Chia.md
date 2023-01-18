@@ -56,6 +56,12 @@ There are many settings in this file.  Here are some of the more important ones:
 * log_stdout: False => Ensures Chia log output goes to the debug.log file, rather than stdout in Docker container.  This is required for log monitoring!
 * log_level: INFO => INFO or lower is required for log monitoring.  Setting this to WARN or higher will break both alerts and challenge display.
 
+### Replotting
+
+As these blockchains evolve, you may wish to delete "old" plot files slowly to make room for newly plotted ones.  From the Farming page, click the top-right Settings button.  Here you can set the criteria used to determine which plots to delete from the Chia, Chives, or MMX blockchains.  Only a few plots will be removed, allowing just enough room for a new plot to be added to a drive.  Once Machinaris sees the drive has been nearly filled, Machinaris will then delete another "old" plot meeting the criteria.  Combined with [[Plotman|plotting]] continuely adding new plots, this is a set-it and forget-it approach to replotting.
+
+![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farming_replotting.png)
+
 ## Plotting
 
 Machinaris can use the official Chia™ binaries for plotting, by setting 'plotting: -> type: chia' on the Settings | Plotting page.  This official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  This old Chia plotter is not the default as it is slow and pointless compared to plotting with either [[Madmax]] or [[Bladebit]], both bundled within Machinaris.
