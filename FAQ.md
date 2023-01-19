@@ -90,6 +90,10 @@ Try the following in your plotman config, allows 2 concurrent jobs, but won't st
         global_max_jobs: 2
 ```
 
+### Replotting?
+
+Yes, Machinaris can slowly remove old plots while you plot new ones. Please see more on the [settings](https://github.com/guydavis/machinaris/wiki/Chia#replotting) to enable this functionality.
+
 ## Farming
 
 ### How can I restart the Chia farmer services?
