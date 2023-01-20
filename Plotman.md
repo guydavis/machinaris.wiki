@@ -4,7 +4,6 @@ Plotman provides the background loop that launches plotting jobs using your pref
 * [Plotman Config](#plotman-config)  
 * => [Temporary Storage](#temporary-storage) 
 * => [Destination Storage](#destination-storage)  
-* => [Scheduling](#scheduling)
 * => [Plotting](#plotting) 
 * => [Archiving](#archiving) 
 * => [Autoplot](#autoplot)
