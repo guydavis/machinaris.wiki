@@ -66,7 +66,7 @@ Chia pooling commands are notoriusly flaky however so you may need to:
 
 ### My Harvester keeps changing name on my Pool's Dashboard
 
-As per the Chia pooling protocol, the harvester simply reports it`s `node_id` to your particular pool (such as Flexpool, Spacepool,etc).  Once you have Machinaris containers running once to either import or generate a key, you can switch over to the [persistent keys](https://github.com/guydavis/machinaris/wiki/Keys#persistent-keys) to avoid the `node_id` changing on each restart.  NOTE: It is still up to your Pooling provider to allow a friendly name on their dashboard for a worker's given `node_id`.
+As per the Chia pooling protocol, the harvester simply reports it's `node_id` to your particular pool (such as Flexpool, Spacepool,etc).  Once you have Machinaris containers running once to either import or generate a key, you can switch over to the [persistent keys](https://github.com/guydavis/machinaris/wiki/Keys#persistent-keys) to avoid the `node_id` changing on each restart.  NOTE: It is still up to your Pooling provider to allow a friendly name on their dashboard for a worker's given `node_id`.
 
 ### "Unconfirmed transaction" error when joining a pool
 
