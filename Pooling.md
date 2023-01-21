@@ -1,7 +1,6 @@
 **Table of Contents**
 * [Official Pools](#official-pools) 
-* ==> [FAQ](#faq) 
-* [Unofficial Pools](#unofficial-pools)  
+* [FAQ](#faq)  
 
 # Official Pools
 
@@ -74,5 +73,6 @@ Such errors are not uncommon for the Chia pooling protocol and seem to be best i
 
 If after a few hours, the problem hasn't resolved itself as shown on the Settings | Pools page, click the "Delete Unconfirmed Transactions" link (right-side) and try the process again.
 
-# Unofficial Pools
+### What about unofficial pools?
+
 Honestly, I've never used unofficial pools such as Hpool or Foxy.  However, my understanding from user reports is that any plots created by Machinaris can be used by such unofficial pools to farm.  You may just need to change owner and permissions on the final plots for their farming software to farm the plots.
