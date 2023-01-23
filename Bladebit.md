@@ -151,7 +151,7 @@ Then add a new runtime line, (at same level as `environment`):
     runtime: nvidia
 ```
 
-OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
+OR for Unraid, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
 Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
 ```
@@ -197,7 +197,7 @@ sudo adduser $USER render
 
 To see if it worked, after the container starts, connect to it and type "clinfo"
 ```
-docker exec -it machinaris-mmx bash
+docker exec -it machinaris bash
 clinfo
 ```
 
