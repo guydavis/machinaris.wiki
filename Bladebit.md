@@ -131,7 +131,7 @@ WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_m
 
 ## GPU Plotting
 
-In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  While it's TDB, this will probably work on Linux and Unraid, probably not on Windows.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
+In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  Still unreleased, this GPU plotting will probably work on Linux and Unraid, but probably not on Windows (due to Docker limitations).  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
 
 ### Nvidia
 
