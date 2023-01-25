@@ -78,4 +78,4 @@ Then browse to http://localhost:8926/ and wait about 10 minutes for things to po
 
 ## Foxy Pool
 
-NOTE: If you want to run the [FoxyPool](https://chives-og.foxypool.io/) port of Chives, change the image from `machinaris-chives` to `machinaris-chivesfoxy` in generated config below.
+NOTE: If you want to run the [FoxyPool](https://chives-og.foxypool.io/) port of Chives, change the image from `machinaris-chives` to `machinaris-chivesfoxy` in [generated config](https://www.machinaris.app).
