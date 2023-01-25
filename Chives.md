@@ -75,3 +75,7 @@ docker logs -f machinaris-chives
 
 Also tail ~/.machinaris-chives/chives/mainnet/log/debug.log to ensure a clean start of Chives farmer.
 Then browse to http://localhost:8926/ and wait about 10 minutes for things to populate.
+
+## Foxy Pool
+
+NOTE: If you want to run the [FoxyPool](https://chives-og.foxypool.io/) port of Chives, change the image from machinaris-chives to machinaris-chivesfoxy in generated config below.
