@@ -1,10 +1,8 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users. Also, check out the [TrueNAS Discord Server](https://discord.gg/Q3St5fPETd) for additional help using TrueNAS SCALE.*
 
-Update: 2021-11-07 With the move to a multi-container architecture, supporting many different blockchain forks, version 0.6.0+ of Machinaris needs some extra steps to deploy on TrueNAS Scale which is expecting a single-container.  Details are [below](#deploying-machinaris-v060).
-
 ## TrueNAS Scale
 
-[TrueNAS SCALE](https://www.truenas.com/truenas-scale/) is the next iteration of the world's most popular open-source storage software. It's rock solid ZFS filesystem and integrated NAS services make it a good platform for Chia Farming. It is Debian based and includes the official Machinaris container via the official App Catalog. To get started with Machinaris on TrueNAS SCALE, you can begin by using the steps below.
+Unfortunately, the [TrueNAS](https://www.truenas.com/truenas-scale/) application template for Machinaris pins a version number and generally lags about a month or more behind our `:latest` [[release|Releases]].  In practice this means the older versions run by TrueNAS users will be missing blockchain security fixes, experience SSL cert expiries, occasionally blockchain sync blockages (such as Chives recently), among other issues.  However, if you still want to run Machinaris on TrueNAS, then directions follow.  
 
 ## TrueNAS SCALE Installation
 
