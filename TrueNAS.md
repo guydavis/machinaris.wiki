@@ -1,4 +1,4 @@
-*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users. Also, check out the [TrueNAS Discord Server](https://discord.gg/Q3St5fPETd) for additional help using TrueNAS SCALE.*
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users.
 
 ## TrueNAS Scale
 
