@@ -1,4 +1,6 @@
-The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) is a pipelined multi-threaded implementation that is very fast at sequential plot creation.  The goal with Madmax is to use as much of your CPU and disk resources as possible to create a single plot quickly, then move on to the next.  This is the opposite of the [stock Chia plotter](https://github.com/guydavis/machinaris/wiki/Chia#plotting), which really requires many parallel plotting jobs to be efficient.
+The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) offers two modes: 
+* **diskplot**: A minimum of 4 GiB of RAM is required for caching. About 480 GiB of total temporary space on an SSD is required. 
+* **gpuplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  
 
