@@ -1,7 +1,7 @@
 The [Bladebit plotter](https://github.com/harold-b/bladebit) offers three modes: 
 * **ramplot**: 416 GiB of RAM are required with the entire plot built quickly in system memory.
 * **diskplot**: A minimum of 4 GiB of RAM is required for caching. About 480 GiB of total temporary space on an SSD is required. 
-* **cudaplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
+* **gpuplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
 
