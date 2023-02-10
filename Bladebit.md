@@ -114,9 +114,12 @@ plotting:
                 # BladeBit plotter; see https://github.com/guydavis/machinaris/wiki/Bladebit
                 threads: 2            # Threads per job
                 no_numa: true         # Whether to disable NUMA memory support or not
+                ramplot: false        # Either enable ramplot, diskplot, or gpuplot.  Choose only one.
                 diskplot: true        # Whether to plot to tmp1 (and tmp2) disks or only RAM (false)
                 diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
-
+                diskplot_buckets: 256 # Optionally set a different number of buckets to use for diskplot
+                compression: 1        # Compression level (default = 1, min = 1, max = 9)
+                gpu_plot: false       # If true, requires a GPU device in-container to plot
 ```
 
 ### diskplot
