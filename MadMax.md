@@ -113,13 +113,13 @@ plotting:
         madmax:
                 # madMAx plotter; see https://github.com/guydavis/machinaris/wiki/MadMax
                 k: 32                 # Default is 32 for Chia, but can do 33 or 34. Use 29,30,31 for Chives
+                mode: diskplot        # Either enable diskplot or gpuplot. 
                 n_threads: 4          # Default is 4, SLOWLY crank up if you have many cores
                 n_buckets: 256        # Default is 256
                 n_buckets3: 256       # Default is 256
                 n_rmulti2: 1          # Default is 1
                 network_port: 8444    # Default is 8444, but use 9699 for Chives
                 compression: 1        # Compression level (default = 1, min = 1, max = 9)
-                gpuplot: false       # If true, requires a GPU device in-container to plot
 ```
 
 WARNING: *Do not* try to run `madmax` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter.  Your computer will explode!
