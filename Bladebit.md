@@ -120,7 +120,7 @@ plotting:
                 diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
                 diskplot_buckets: 256 # Optionally set a different number of buckets to use for diskplot
                 compression: 1        # Compression level (default = 1, min = 1, max = 9)
-                gpu_plot: false       # If true, requires a GPU device in-container to plot
+                gpuplot: false       # If true, requires a GPU device in-container to plot
 ```
 
 ### diskplot
