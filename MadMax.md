@@ -1,5 +1,5 @@
 The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) offers two modes: 
-* **diskplot**: A minimum of 4 GiB of RAM is required for caching. About 480 GiB of total temporary space on an SSD is required. 
+* **diskplot**: Requires a fast SSD for temporary space, about 256 GiB used per plot.
 * **gpuplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  
