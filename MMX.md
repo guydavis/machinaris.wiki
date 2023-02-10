@@ -14,7 +14,7 @@ To start trying out MMX:
 
 ## Ports: 
 * Machinaris API Port: 8940  (LAN communication, do **NOT** port-forward on your router)
-* MMX Network Peer Port: 12336  (`testnet6` network communication, **DO** port-forward on your router)
+* MMX Network Peer Port: 12339  (`testnet9` network communication, **DO** port-forward on your router)
 
 # Configuration
 
@@ -42,7 +42,7 @@ As MMX itself, and Machinaris' support for this blockchain, are in testing, expe
 2. Delete the entire appdata at ~/.machinaris/machinaris-mmx or /mnt/user/appdata/machinaris-mmx.
 3. Start the Machinaris-MMX container.
 
-Alternatively, if you want to just resync the blockchain, you could try stopping, deleting just `~/.machinaris-mmx/mmx/testnet6/block_chain.dat` and starting the container again.
+Alternatively, if you want to just resync the blockchain, you could try stopping, deleting just `~/.machinaris-mmx/mmx/testnet9/block_chain.dat` and starting the container again.
 
 If you have already plotted, then you will want to use your original seed after step 3 above.
 ```
