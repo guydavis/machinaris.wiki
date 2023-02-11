@@ -125,9 +125,14 @@ plotting:
 
 As seen above, the `diskplot` setting is on by default so be sure to set `tmp`, optionally the `tmp2`, disk paths.
 
-Alternatively, you can disable 'diskplot' mode (set to false) to run in 'ramplot' mode which requires 416 GIB of available memory for the plotter.
 
-WARNING: *Do not* try to run `bladebit` with as many concurrent plots (`tmpdir_max_jobs` and `global_max_jobs`) as the official `chia` plotter unless you have more memory than the NSA!
+## ramplot mode
+
+Alternatively, you can set `mode` to 'ramplot' which requires 416 GIB of available memory for the plotter.
+
+## gpuplot mode
+
+Finally, you can set `mode` to 'gpuplot` which requires a Nvidia GPU with 8 GB+ of VRAM for CUDA-support.
 
 # Advanced Usage
 
