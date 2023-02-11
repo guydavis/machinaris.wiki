@@ -5,7 +5,7 @@ The [Bladebit plotter](https://github.com/harold-b/bladebit) offers three modes:
 
 Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
 
-## Config
+# Config
 Here is a good starting point for Plotman config when using `bladebit`.  Start with a single Bladebit plot allowed at one time, dial up threads and buckets to match your hardware:
 
 ```
@@ -114,16 +114,14 @@ plotting:
         bladebit:
                 # BladeBit plotter; see https://github.com/guydavis/machinaris/wiki/Bladebit
                 threads: 2            # Threads per job
-                no_numa: true         # Whether to disable NUMA memory support or not
-                ramplot: false        # Either enable ramplot, diskplot, or gpuplot.  Choose only one.
-                diskplot: true        # Whether to plot to tmp1 (and tmp2) disks or only RAM (false)
+                no_numa: true         # Whether to disable NUMA memory support or not                
+                mode: diskplot        # Either enable ramplot, diskplot, or gpuplot. 
                 diskplot_cache:   4GB # If diskplot, amount of RAM to allocate to caching disk writes
                 diskplot_buckets: 256 # Optionally set a different number of buckets to use for diskplot
                 compression: 1        # Compression level (default = 1, min = 1, max = 9)
-                gpuplot: false       # If true, requires a GPU device in-container to plot
 ```
 
-### diskplot
+## diskplot mode
 
 As seen above, the `diskplot` setting is on by default so be sure to set `tmp`, optionally the `tmp2`, disk paths.  As well, you can optionally enable the RAM cache to direct more of the plotting I/O to memory. Anything helps, up to about 192 GB at most.
 
