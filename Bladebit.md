@@ -219,9 +219,9 @@ Number of platforms                               1
 
 Bladebit is built when the container launches, so if you want to disable plotter build for fullnodes  & plotters (not happening on harvesters regardless of blockchain), then you can set env var: `bladebit_skip_build` with value `true`.
 
-## Troubleshooting
+# Troubleshooting
 
-### Bladebit Fails to Write
+## Bladebit Fails to Write
 
 If are plotting with Bladebit in diskplot mode and using a RAM-disk as either `tmp2`, be aware that Bladebit can't write to tmpfs formatted RAM disks due to this [long open issue](https://github.com/Chia-Network/bladebit/issues/151).  Error encountered will be:
 ```
