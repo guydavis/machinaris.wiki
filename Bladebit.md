@@ -217,4 +217,19 @@ Number of platforms                               1
 
 ## Disable Building
 
-Bladebit is built when the container launches, so if you want to disable plotter build for fullnodes  & plotters (not happening on harvesters regardless of blockchain), then you can set env var: `bladebit_skip_build` with value `true`.  
+Bladebit is built when the container launches, so if you want to disable plotter build for fullnodes  & plotters (not happening on harvesters regardless of blockchain), then you can set env var: `bladebit_skip_build` with value `true`.
+
+## Troubleshooting
+
+### Bladebit Fails to Write
+
+If are plotting with Bladebit in diskplot mode and using a RAM-disk as either `tmp2`, be aware that Bladebit can't write to tmpfs formatted RAM disks due to this [long open issue](https://github.com/Chia-Network/bladebit/issues/151).  Error encountered will be:
+```
+Started plot.
+Running Phase 1
+
+Fatal Error:
+Failed to open temp work file @ /TMP2_PATH/y0_0.tmp with error: 22.
+```
+The workaround in this case is to drop Bladebit and use [Madmax] instead which has no such problem with tmpfs RAM-disks.
+  
