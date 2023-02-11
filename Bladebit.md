@@ -123,7 +123,7 @@ plotting:
 
 ## diskplot mode
 
-As seen above, the `diskplot` setting is on by default so be sure to set `tmp`, optionally the `tmp2`, disk paths.  As well, you can optionally enable the RAM cache to direct more of the plotting I/O to memory. Anything helps, up to about 192 GB at most.
+As seen above, the `diskplot` setting is on by default so be sure to set `tmp`, optionally the `tmp2`, disk paths.
 
 Alternatively, you can disable 'diskplot' mode (set to false) to run in 'ramplot' mode which requires 416 GIB of available memory for the plotter.
 
