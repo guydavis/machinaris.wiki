@@ -1,0 +1,3 @@
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+
+The [Gigahorse closed-source binaries](https://github.com/madMAx43v3r/chia-gigahorse) from Madmax allow for plots compressed with his proprietary plotter to be farmed.  Available as a pseudo-blockchain within Machinaris, you can create these special plots (not cross-compatible with standard Chia) and farm them with a Nvidia GPU.
