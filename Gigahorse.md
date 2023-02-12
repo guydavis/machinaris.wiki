@@ -2,6 +2,8 @@
 
 The [Gigahorse closed-source binaries](https://github.com/madMAx43v3r/chia-gigahorse) from Madmax allow for plots compressed with his proprietary plotter to be farmed.  Available as a pseudo-blockchain within Machinaris, you can create these special plots (not cross-compatible with standard Chia) and farm them with a Nvidia GPU, passed into the Machinaris Docker container.
 
+![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris-gigahorse.png)
+
 # Frequently Asked Questions
 
 ## Can I use my CPU?
