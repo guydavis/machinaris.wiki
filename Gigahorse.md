@@ -6,6 +6,10 @@ The [Gigahorse closed-source binaries](https://github.com/madMAx43v3r/chia-gigah
 
 # Frequently Asked Questions
 
+## Why do I need a Chia fullnode too?
+
+While, Madmax designed his Gigahorse software to overlay/replace your existing Chia installation, I choose to keep the Docker images for the official Chia Network Inc. software and Madmax Gigahorse software separate.  This is with an eye to the future where incompatibilities may arise, support/development may stop etc.  By keeping the two images separate, and requiring the running of 2 fullnodes, like the other [Forks] one can always just stop running one in the future with no problems, keeping in mind the proprietary nature of Madmax's compressed plots.
+
 ## Can I use my CPU?
 
 Yes, as shown in Madmax's comparison, one need not use a GPU until higher levels of plot compression:
