@@ -64,7 +64,7 @@ Yes, the blockchain verification can run on only your CPU.  However, it requires
 
 ## Can I use my GPU?
 
-Yes, probably on Linux and Unraid, probably not on Windows.  However this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
+Yes, definitely on Linux and Unraid, probably not on Windows due to Docker deficiencies.  However this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.
 
 ### Nvidia
 
