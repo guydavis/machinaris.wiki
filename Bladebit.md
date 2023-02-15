@@ -3,7 +3,7 @@ The [Bladebit plotter](https://github.com/harold-b/bladebit) offers three modes:
 * **diskplot**: A minimum of 4 GiB of RAM is required for caching. About 480 GiB of total temporary space on an SSD is required. 
 * **gpuplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
 
-Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
+Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit` and `madmax`.  Machinaris provides a full WebUI with plotting management, monitoring and remote control.
 
 # Config
 Here is a good starting point for Plotman config when using `bladebit`.  Start with a single Bladebit plot allowed at one time, dial up threads and buckets to match your hardware:
