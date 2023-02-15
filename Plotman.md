@@ -231,6 +231,7 @@ The Plotting page shows the `plotman status` output including the following colu
 
 * plot_id: The 8-character unique prefix identifying the plot being created.
 * k: The [k-size](https://www.chia.net/2021/02/22/plotting-basics.html) determines the end size of the completed plot. Default is 32.
+* lvl: The compression level applied to the plot.  Default is zero for no-compression (original plot size).
 * tmp: The in-container path to the temporary plotting space being used.
 * dst: The in-container path to the final destination of the completed plot.
 * wall: The time (HH:MM) on the wall spent so far by the plotting process, as recorded by the container OS.
