@@ -6,7 +6,9 @@ The [Gigahorse closed-source binaries](https://github.com/madMAx43v3r/chia-gigah
 
 # Plotting
 
-The Gigahorse plotter supports different modes.
+The Gigahorse plotter supports different modes:
+* [diskplot](https://github.com/madMAx43v3r/chia-gigahorse/tree/master/cpu-plotter) - just requires 220 GB of SSD and minimal RAM.
+* [gpuplot](https://github.com/madMAx43v3r/chia-gigahorse/blob/master/cuda-plotter/README.md#usage) - requires Nvidia GPU with 8 GB+ VRAM and either 256 GB, 128 GB, or 64 GB RAM, depending on what SSDs you provide as temporary storage.
 
 ## Config
 
