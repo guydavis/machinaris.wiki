@@ -2,7 +2,7 @@ The [Madmax plotter](https://github.com/madMAx43v3r/chia-plotter) offers two mod
 * **diskplot**: Requires a fast SSD for temporary space, about 256 GiB used per plot.
 * **gpuplot**: GPU plotting, this requires a recent Nvidia GPU with at least 8 GB of VRAM.
 
-Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit`, `chia` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  
+Machinaris uses an [enhanced Plotman plotting manager](https://github.com/guydavis/plotman) to interface with plotting backends: `bladebit` and `madmax`.  NOTE: Machinaris provides a full WebUI with plotting management, monitoring and remote control.  
 
 ## Config
 Here is a good starting point for Plotman config when using `madmax`.  Start with a single Madmax plot allowed at one time, dial up threads and buckets to match your hardware:
