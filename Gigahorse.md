@@ -135,6 +135,14 @@ plotting:
 
 ```
 
+As with Chives and MMX, I strongly recommend keeping your Gigahorse plots in a separate folder on your HOST OS.  For example, if I have a drive mounted at `/mnt/disks/plots7`:
+* I place Chia plots directly within `/mnt/disks/plots7/`
+* I place Chives plots within `/mnt/disks/plots7/chives/`
+* I place Gigahorse plots within `/mnt/disks/plots7/gigahorse/`
+* I place MMX plots within `/mnt/disks/plots7/mmx/`
+
+This is done with volume-mounts, different for each of Chia, Chives, Gigahorse, and MMX.  Each container simply read/writes plots from `/plots7` mounted in-container.
+
 # Frequently Asked Questions
 
 ## Why do I need a Chia fullnode too?
