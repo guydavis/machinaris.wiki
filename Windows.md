@@ -1,6 +1,6 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-Machinaris runs well inside [Docker](https://www.docker.com/products/docker-desktop) on Windows systems.  The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
+Machinaris runs well inside [Docker](https://www.docker.com/products/docker-desktop) on Windows systems, but consider these [known-issues](https://github.com/guydavis/machinaris/wiki/Windows#known-issues).  The following guide covers a standalone install on a single machine. Once launched, you'll just browse to http://localhost:8926. 
 
 ![Standalone](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris_standalone.png)
 
