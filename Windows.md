@@ -89,6 +89,10 @@ Docker on Windows offers much slower disk i/o than a Linux system.  Not a big de
 
 An native Machinaris plot manager for Windows is being considered which will execute `chia_plot.exe` via the Machinaris WebUI | Plotting page.  This will be the final solution to speed up plotting on Windows using Machinaris.
 
+## GPU Pass Through
+
+Unlike on Linux, passing a GPU from the Windows host OS through into the Docker container is non-trivial and error-prone.  Since the GPU will be dedicated to the container (not shared), simply using Linux as the Host OS is generally a better approach.
+
 ## Cleaning up WSL2 Disk Space
 
 If you find a large amount (GBs) of space used within C:\Users\USERNAME\AppData\local\Docker\wsl\data\ext4.vhdx, please follow these directions to [shrink the virtual disk](https://nickjanetakis.com/blog/reclaiming-tons-of-diskspace-by-compacting-your-docker-desktop-wsl-2-vm).
