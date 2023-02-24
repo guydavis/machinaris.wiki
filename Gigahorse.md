@@ -186,3 +186,7 @@ Ideally you can target the device by position or GUID, which you can later overr
 -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+
+## Harvester doesn't Pool
+
+It seems that the Gigahorse harvester, which connects to the Gigahorse fullnode that lacks a running wallet, may not be able to retrieve your pool information on startup, like a regular Chia harvester would do.  To work around this deficiency with Gigahorse harvesters, please manually copy the relevant `pool_list` section from the Settings | Farming page for the Gigahorse fullnode, over to the Gigahorse harvesters.  Thanks to @Gnomuz for this tip on the Discord. 
