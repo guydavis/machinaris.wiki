@@ -23,6 +23,8 @@ docker-compose pull
 docker-compose up -d --force-recreate
 ```
 
+On [[Unraid]], you can edit the Machinaris container configuration by changing the "Repository" line to end in `:develop` or `:test` instead of `:latest`.
+
 ### Downgrading
 
 NOTE: Sometimes a downgrade is not advised.  For example, if the version of Chia is newer in `:develop` images than in `:latest`, then results may **not** be as you expect.  You're better to wait on `:develop` for a full release, then switch `:latest` when all streams are identical.
