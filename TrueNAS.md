@@ -2,7 +2,7 @@
 
 ## TrueNAS Scale
 
-Unfortunately, the [TrueNAS](https://www.truenas.com/truenas-scale/) application template for Machinaris [pins a version number](https://github.com/truenas/charts/issues/967#issuecomment-1422502322) and generally lags about a month or more behind our `:latest` [[release|Releases]].  In practice this means the older versions run by TrueNAS users will be missing blockchain security fixes, experience SSL cert expirations, occasionally see blockchain sync blockages (such as Chives recently), among other issues.  However, if you still want to run Machinaris on TrueNAS, then directions follow.  
+Unfortunately, the [TrueNAS](https://www.truenas.com/truenas-scale/) application template for Machinaris [pins a version number](https://github.com/truenas/charts/issues/967#issuecomment-1422502322) and generally lags about a month or more behind our `:latest` [[release|Releases]].  In practice this means the older versions run by TrueNAS users will be missing blockchain security fixes, experience SSL cert expirations, occasionally see blockchain sync blockages (such as Chives recently), among other issues.  However, if you still want to run Machinaris on TrueNAS, then some old directions follow.  
 
 ## TrueNAS SCALE Installation
 
