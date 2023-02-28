@@ -138,7 +138,7 @@ Finally, you can set `mode` to 'gpuplot` which requires a Nvidia GPU with 8 GB+ 
 
 ## GPU Plotting
 
-In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  This GPU plotting will probably work on Linux and Unraid, but probably not on Windows (due to Docker limitations).  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.  Choose your plotter mode by setting `gpuplot` to `true` in the config shown below, and the other two modes (`ramplot` and `diskplot`) to false.
+In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  This GPU plotting will probably work on Linux, Windows, and Unraid.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.  Choose your plotter mode by setting `mode` to `gpuplot` and then updating your `docker-compose.yml`.
 
 ### Nvidia
 
@@ -153,12 +153,22 @@ Extend the existing `environment` section
         - NVIDIA_DRIVER_CAPABILITIES=compute,utility
 ```
 
-Then add a new runtime line, (at same level as `environment`):
+For Linux Docker versions, please add a new runtime line, (at same level as `environment`):
 ```
-    runtime: nvidia
+        runtime: nvidia
+```
+For Windows Docker versions,  please add a new deploy section, (at same level as `environment`):
+```
+        deploy:
+            resources:
+                reservations:
+                    devices:
+                        - driver: nvidia
+                          count: 1
+                          capabilities: [gpu]
 ```
 
-OR for Unraid, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
+For Unraid, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
 Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
 ```
