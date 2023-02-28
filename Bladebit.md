@@ -144,7 +144,7 @@ In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  
 
 You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
 
-Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
+For all platforms, please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
 Extend the existing `environment` section  
 ```
     environment:
@@ -168,7 +168,7 @@ For Windows Docker versions, after installing [WSL2 and Nvidia Container Toolkit
                           capabilities: [gpu]
 ```
 
-For Unraid, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
+For Unraid Docker versions, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
 Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
 ```
