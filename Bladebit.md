@@ -157,7 +157,7 @@ For Linux Docker versions, please add a new runtime line, (at same level as `env
 ```
         runtime: nvidia
 ```
-For Windows Docker versions,  please add a new deploy section, (at same level as `environment`):
+For Windows Docker versions, after installing [WSL2 and Nvidia Container Toolkit](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), please add a new deploy section, (at same level as `environment`):
 ```
         deploy:
             resources:
@@ -175,6 +175,10 @@ Ideally you can target the device by position or GUID, which you can later overr
 -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+
+You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
+
+![Nvidia](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_nvidia_smi.png)
 
 ## Disable Building
 
