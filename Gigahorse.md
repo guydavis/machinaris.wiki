@@ -131,7 +131,7 @@ plotting:
                 gpu_device: 0         # CUDA device (default = 0)
                 gpu_ndevices: 1       # Number of CUDA devices (default = 1)
                 gpu_streams: 4        # Number of parallel streams (default = 4, must be >= 2)
-                gpu_shared_memory: -1 # Max shared / pinned memory in GiB (default = unlimited)
+                #gpu_shared_memory: 16 # Max shared / pinned memory in GiB (default = unlimited)
 ```
 
 As with Chives and MMX, I strongly recommend keeping your Gigahorse plots in a separate folder on your HOST OS.  For example, if I have a drive mounted at `/mnt/disks/plots7`:
