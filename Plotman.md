@@ -250,7 +250,7 @@ Machinaris will also track the time taken for each plot, charting your historica
 
 # Troubleshooting
 
-First, off ensure you are running the [latest version of Machinaris](https://github.com/guydavis/machinaris/releases).  If, upon staring the `plotman` monitor from the Plotting page, you do not see a running plot job (chia, madmax, or bladebit) after a minute or so, then it is possible the plotter is immediately erroring out on launch.  Reasons are varied and include: 
+First, off ensure you are running the [latest version of Machinaris](https://github.com/guydavis/machinaris/releases).  If, upon starting a plotting run from the Plotting page, you do not see a running plot job (chia, madmax, or bladebit) after a minute or so, then it is possible the plotter is immediately erroring out on launch.  Reasons are varied and include: 
 * Failure to write to either the `tmp`, `tmp2` (optional), or `dst` (optional) paths.
 * Lack of memory resources
 * Invalid plotting configuration, such as missing `farmer_pk`.  Or leaving both `pool_pk` and `pool_contract_address` enabled at same time... pick one. Or invalid configuration format, etc...  See Settings | Plotting page and pay attention to error message when you click save.
