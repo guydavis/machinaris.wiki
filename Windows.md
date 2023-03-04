@@ -19,9 +19,9 @@ Most users will want to run a full-node with all services started and full-funct
 
 Place the docker-compose.yml you generated from https://www.machinaris.app/ into a folder on your computer, could be in your Home directory, I recommend naming the folder machinaris.  Then open a shell in that folder: 
 ```
-docker-compose config
-docker-compose pull
-docker-compose up -d
+docker compose config
+docker compose pull
+docker compose up -d
 docker logs -f machinaris
 ```
 
@@ -72,10 +72,10 @@ Here's an example port-forward config from my Unifi-router:
 
 First, be sure you are done plotting as updating/restarting the container will kill any running plotting jobs.  When ready, do this:
 ```
-docker-compose stop
-docker-compose rm -f
-docker-compose pull
-docker-compose up -d --force-recreate
+docker compose stop
+docker compose rm -f
+docker compose pull
+docker compose up -d --force-recreate
 ```
 This will stop the Machinaris container and remove the old Machinaris image.  It should NOT delete/touch any files in your .machinaris folder, including your mnemonic.txt file.  When you execute your docker run again, it will pull the latest release and start up for you.  Then browse to http://localhost:8926 or similar.
 
