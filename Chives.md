@@ -79,3 +79,14 @@ Then browse to http://localhost:8926/ and wait about 10 minutes for things to po
 ## Foxy Pool
 
 NOTE: If you want to run the [FoxyPool](https://chives-og.foxypool.io/) port of Chives, change the image from `machinaris-chives` to `machinaris-chivesfoxy` in [generated config](https://www.machinaris.app).
+
+## Masternode
+
+Chives introduced a new service known as `masternode` recently. To have it launched on container start, please set this additional environment variable in your `docker-compose.yml`:
+```
+    environment: 
+        ...
+        chives_masternode: true
+        ...
+```
+Note, this will just launch the masternode process.  You may need to perform specific additional configurations, check the Chives Discord for details.
