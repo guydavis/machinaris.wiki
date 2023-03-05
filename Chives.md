@@ -86,7 +86,7 @@ Chives introduced a new service known as `masternode` recently. To have it launc
 ```
     environment: 
         ...
-        chives_masternode: true
+        - chives_masternode=true
         ...
 ```
 Note, this will just launch the masternode process.  You may need to perform specific additional configurations, check the Chives Discord for details.
