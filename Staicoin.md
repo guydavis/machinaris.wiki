@@ -1,7 +1,5 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
-**Update 2022-01-12**: Due to a [defect](https://github.com/STATION-I/stai-blockchain/issues/24) in the latest release from Staicoin group, I don't recommend running this particular Machinaris container.  Will revisit if/when they fix their blockchain.
-
 The [Staicoin Network](https://github.com/STATION-I/staicoin-blockchain) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Staicoin farmer.  Staicoin operates on a different network port though, so be sure to port-forward tcp/6888 at your router.
 
 ## Summary Page
