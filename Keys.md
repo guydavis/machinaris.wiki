@@ -42,7 +42,7 @@ After initial import, when `chia keys add` has already been run to initialize Ch
 -->
 ## Using a Cold Wallet
 
-All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. Most importantly, a cold wallet can avoid [losses](https://chiaforum.com/t/attention-coins-disappear-from-wallets/18854/98)] [if hacked](https://www.reddit.com/r/chia/comments/zb3asm/i_was_just_hacked_and_had_all_my_xch_stolen_how/).
+All Chia users, including all Machinaris users, are strongly encouraged to create a cold wallet to send any wins/payouts. Most importantly, a cold wallet can avoid [losses](https://chiaforum.com/t/attention-coins-disappear-from-wallets/18854/98) [if hacked](https://www.reddit.com/r/chia/comments/zb3asm/i_was_just_hacked_and_had_all_my_xch_stolen_how/).
 
 See [How To Create A Cold Wallet For Chia Coin and Chia Forks](https://youtu.be/rPCpckrTq4c) - a great video tutorial by Digital Spaceport:
 
