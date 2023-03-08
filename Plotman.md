@@ -211,6 +211,12 @@ Here's an example showing the transfer of a plot automatically:
 
 Additional details on Plotman configuration are available at that [project's wiki](https://github.com/ericaltendorf/plotman/wiki/Configuration).
 
+## Scheduling
+
+Optionally, you may *schedule* the start and stop of the plotting manager to save on electricity (off-peak), avoid back-ups, minimize fan noise, etc.  Each start and stop schedule is a [cron entry](https://crontab.guru/).
+
+![Scheduling](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotting_scheduling.png)
+
 ## Autoplot
 
 After you have configured your plotting with Machinaris, you can add the AUTO_PLOT environment variable, to the `environment:` section, to have plotting begin automatically each time the container is started:
