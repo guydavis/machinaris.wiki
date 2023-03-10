@@ -101,8 +101,8 @@ First, you'll need to get inside the Docker container to execute the CLI command
 
 Once inside the container, you should be able to run blockchain commands. Example for Chia:
 ```
-apple version
-apple wallet send -f FINGERPRINT -a AMOUNT -m FEE -t TO_ADDRESS
+chia version
+chia wallet send -f FINGERPRINT -a AMOUNT -m FEE -t TO_ADDRESS
 ```
 
 I would recommend sending a small amount first in a test transaction, verify  that it is received at your target address before sending the full  amount.  Also see the [detailed CLI docs](https://docs.chia.net/wallet-cli#send).
