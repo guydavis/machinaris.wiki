@@ -92,3 +92,17 @@ While Machinaris does a good job of providing a read-only display of your curren
 * [Light Wallet](https://www.reddit.com/r/chia/comments/qvczbk/light_wallet_beta_is_available/) - on your desktop
 * [Chiew](https://play.google.com/store/apps/details?id=org.vrebac.chiew&hl=en_CA&gl=US) - on your phone
 * [Hoogii](https://hoogii.app/)
+
+# FAQ
+
+## How do I send coins?
+
+First, you'll need to get inside the Docker container to execute the CLI commands.  This can be done with `docker exec -it machinaris bash` on the linux host or using a Container console/terminal window on such platforms as unraid or windows.
+
+Once inside the container, you should be able to run blockchain commands. Example for Chia:
+```
+apple version
+apple wallet send -f FINGERPRINT -a AMOUNT -m FEE -t TO_ADDRESS
+```
+
+I would recommend sending a small amount first in a test transaction, verify  that it is received at your target address before sending the full  amount.  Also see the [detailed CLI docs](https://docs.chia.net/wallet-cli#send).
