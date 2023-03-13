@@ -73,15 +73,15 @@ You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud
 Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
 Extend the existing `environment` section  
 ```
-    environment:
-        - OPENCL_GPU=nvidia
-        - NVIDIA_VISIBLE_DEVICES=0
-        - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+        environment:
+            - OPENCL_GPU=nvidia
+            - NVIDIA_VISIBLE_DEVICES=0
+            - NVIDIA_DRIVER_CAPABILITIES=compute,utility
 ```
 
 Then add a new runtime line, (at same level as `environment`):
 ```
-    runtime: nvidia
+        runtime: nvidia
 ```
 
 OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
@@ -96,30 +96,30 @@ Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/contain
 
 For AMD GPUs, as per this [tutorial](https://linuxhandbook.com/setup-opencl-linux-docker/) (AMD section part-way down), please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/). Extend the existing `environment` section  
 ```
-    environment:
-        - OPENCL_GPU=amd
-        - ROC_ENABLE_PRE_VEGA=1
+        environment:
+            - OPENCL_GPU=amd
+            - ROC_ENABLE_PRE_VEGA=1
 ```
 and add the following `devices` section at the same level as `environment`:
 
 ```
-    devices:
-        - "/dev/kfd:/dev/kfd"
-        - "/dev/dri/:/dev/dri/"
+        devices:
+            - "/dev/kfd:/dev/kfd"
+            - "/dev/dri/:/dev/dri/"
 ```
 
 ### Intel iGPU
 
 Extend the existing `environment` section  
 ```
-    environment:
-        - OPENCL_GPU=intel
+        environment:
+            - OPENCL_GPU=intel
 ```
 and add the following `devices` section at the same level as `environment`:
 
 ```
-    devices:
-        - "/dev/dri/:/dev/dri/"
+        devices:
+            - "/dev/dri/:/dev/dri/"
 ```
 
 On the host machine, add the user that runs the container to the "video" and "render" groups.
