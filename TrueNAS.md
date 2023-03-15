@@ -1,10 +1,14 @@
-*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users.*
+*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) Server for Machinaris support and to help out other users.*  
 
 ## TrueNAS Scale
 
-Unfortunately, the [TrueNAS](https://www.truenas.com/truenas-scale/) application template for Machinaris [pins a version number](https://github.com/truenas/charts/issues/967#issuecomment-1422502322) and generally lags about a month or more behind our `:latest` [[release|Releases]].  In practice this means the older versions run by TrueNAS users will be missing blockchain security fixes, experience SSL cert expirations, occasionally see blockchain sync blockages (such as Chives recently), among other issues.  However, if you still want to run Machinaris on TrueNAS, then some old directions follow.  
+Unfortunately, for a short while a broken [TrueNAS](https://www.truenas.com/truenas-scale/) application template existed for Machinaris [pins a version number](https://github.com/truenas/charts/issues/967#issuecomment-1422502322). It generally lagged about a month or more behind our `:latest` [[release|Releases]].  So TrueNAS users were always out of date will be missing blockchain security fixes, experience SSL cert expirations, occasionally see blockchain sync blockages (such as Chives recently), among other issues.  
+
+TrueNAS, which provides a corporate-style Kubernetes deployment, is simply not as flexible and user-friendly as other plaforms for app deployment such as [[Linux]], [[Unraid]], [[Windows]], etc.  As of 2023-03-15, TrueNAS removed their [broken application template](https://ixsystems.atlassian.net/browse/NAS-120680), so I would recommend running anything other than TrueNAS if you are interested in Machinaris.
 
 ## TrueNAS SCALE Installation
+
+Below is an old approach that definitely did not work well on this Kubernetes-based platform.  I'm leaving it here for posterity.
 
 ### Storage Configuration
 
