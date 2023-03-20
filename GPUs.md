@@ -2,10 +2,11 @@ At the beginning of 2023, the Chia blockchain took a turn that meant more hardwa
 
 As of 2023-03-20, here is the current support:
 
-|| Platform  | Plotting Support | Farming Supported ||
-|| Chia/Bladebit | Yes (Nvidia - alpha)  | No ||
-|| Chia/Gigahorse | Yes (Nvidia & AMD) | Yes (Nvidia & AMD) ||
-|| MMX/Madmax | Yes | Yes (Nvidia, AMD, Intel) ||
+| Platform  | Plotting Support | Farming Supported |
+| ------------- | ------------- | ------------- |
+| Chia/Bladebit | Yes (Nvidia - alpha)  | No |
+| Chia/Gigahorse | Yes (Nvidia & AMD) | Yes (Nvidia & AMD) |
+| MMX/Madmax | Yes | Yes (Nvidia, AMD, Intel) |
 
 ### Nvidia
 
