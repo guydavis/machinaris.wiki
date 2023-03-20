@@ -34,14 +34,16 @@ NOTE: This is the safest way to sync your blockchain. However, it can *take days
 
 # Blockchain Import
 
-For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  After initially launching Machinaris the first time, just stop the `machinaris` container and then:
+For users migrating to Machinaris from another Chia installation, it is possible to use your own synced blockchain database instead.  Alternatively, you can download the most recent blockchain DB database from [Chia Network Inc. directly](https://torrents.chia.net/databases/mainnet/blockchain_v2_mainnet.2023-03-04.sqlite.gz) at [https://www.chia.net/downloads/](https://www.chia.net/downloads/).
+
+After initially launching Machinaris the first time, just stop the `machinaris` container and then:
 ```
 rm -rf ~/.machinaris/mainnet/
 cp /path/to/your/mainnet  ~/.machinaris/
 ```
 Then start the Machinaris container again.  The Chia farming services will use the blockchain and wallet dbs that you have copied over above, also saving days of syncing time.
 
-An alternative to your own backup would be to download the blockchain database manually from [https://sweetchia.com/](https://sweetchia.com/) at bottom of their page.  Then:
+An alternative to your own backup would be to download the blockchain database manually from [https://www.chia.net/downloads/](https://www.chia.net/downloads/) using the [direct link](https://torrents.chia.net/databases/mainnet/blockchain_v2_mainnet.2023-03-04.sqlite.gz).  Then:
 
 ```
 rm -f ~/.machinaris/mainnet/db/*
@@ -69,7 +71,7 @@ Then also watch the `~/.machinaris-gold/gold/mainnet/log/debug.log` file as the 
 
 # Blockchain Download
 
-A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download from [https://sweetchia.com](https://sweetchia.com).
+A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download, using libtorrent, from [https://www.chia.net/downloads/](https://www.chia.net/downloads/).  
 
 Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: BPX, Btcgreen, Cactus, Chia, Cryptodoge, Flax, HDDCoin, Littlelambocoin, Shibgreen, Staicoin, Stor, and Tad.
 
