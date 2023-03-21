@@ -158,7 +158,7 @@ Yes, as shown in Madmax's comparison, one need not use a GPU until higher levels
 
 ## Can I use my GPU?
 
-Yes, definitely on Linux and Unraid, probably not on Windows due to Docker deficiencies.  However this is being [investigated](https://github.com/guydavis/machinaris/issues/533), tested, and documented.  
+Yes, definitely on Linux and Unraid, and usually on Windows too! The basic GPU config is created for a fresh install automatically at [machinaris.app](https://www.machinaris.app) and also for workers (New Worker wizard on Workers page).  The following are additional configurations to tune the usage of your GPU(s).
 
 ### Nvidia
 
@@ -185,6 +185,10 @@ Ideally you can target the device by position or GUID, which you can later overr
 -e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+
+## What about multiple GPUs?
+
+Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse farming will use all of them, however you can set environment variable `CHIAPOS_MAX_CUDA_DEVICES=1` if you want Gigahorse to use only the fastest GPU, leaving the additional ones for plotting.
 
 ## Harvester doesn't Pool
 
