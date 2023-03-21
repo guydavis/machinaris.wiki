@@ -71,7 +71,7 @@ Then also watch the `~/.machinaris-gold/gold/mainnet/log/debug.log` file as the 
 
 # Blockchain Download
 
-A much faster alternative, often *only 30-60 minutes*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download, using libtorrent, from [https://www.chia.net/downloads/](https://www.chia.net/downloads/).  
+A much faster alternative, often *a few hours*, is for Machinaris to download a fully synced blockchain database automatically on first launch.  However, like any Internet file download, there are risks with this approach. For the Chia blockchain database, by far the largest, Machinaris will automatically download, using libtorrent, from [https://www.chia.net/downloads/](https://www.chia.net/downloads/).  
 
 Other download sources can be found in [each launch script](https://github.com/guydavis/machinaris/tree/integration/scripts/forks).  Currently these blockchains can DB download within Machinaris: BPX, Btcgreen, Cactus, Chia, Cryptodoge, Flax, HDDCoin, Littlelambocoin, Shibgreen, Staicoin, Stor, and Tad.
 
