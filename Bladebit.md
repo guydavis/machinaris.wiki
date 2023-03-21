@@ -140,43 +140,7 @@ Finally, you can set `mode` to 'gpuplot` which requires a Nvidia GPU with 8 GB+ 
 
 In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  This GPU plotting will probably work on Linux, Windows, and Unraid.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.  Choose your plotter mode by setting `mode` to `gpuplot` and then updating your `docker-compose.yml`.
 
-### Nvidia
-
-You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
-
-For all platforms, please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
-Extend the existing `environment` section  
-```
-    environment:
-        - OPENCL_GPU=nvidia
-        - NVIDIA_VISIBLE_DEVICES=0
-        - NVIDIA_DRIVER_CAPABILITIES=compute,utility
-```
-
-For Linux Docker versions, please add a new runtime line, (at same level as `environment`):
-```
-        runtime: nvidia
-```
-For Windows Docker versions, after installing [WSL2 and Nvidia Container Toolkit](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), please add a new deploy section, (at same level as `environment`):
-```
-        deploy:
-            resources:
-                reservations:
-                    devices:
-                        - driver: nvidia
-                          count: 1
-                          capabilities: [gpu]
-```
-
-For Unraid Docker versions, using the Docker admin tab, edit the Machinaris config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
-
-Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
-```
--e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
-```
-Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
-
-You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
+The basic GPU config is created for a fresh install automatically at [machinaris.app](https://www.machinaris.app) and also for workers (New Worker wizard on Workers page).  For additional configuration details, see [[GPUs]]. You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
 
 ![Nvidia](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_nvidia_smi.png)
 
