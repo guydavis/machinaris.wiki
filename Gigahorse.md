@@ -158,33 +158,7 @@ Yes, as shown in Madmax's comparison, one need not use a GPU until higher levels
 
 ## Can I use my GPU?
 
-Yes, definitely on Linux and Unraid, and usually on Windows too! The basic GPU config is created for a fresh install automatically at [machinaris.app](https://www.machinaris.app) and also for workers (New Worker wizard on Workers page).  The following are additional configurations to tune the usage of your GPU(s).
-
-### Nvidia
-
-You'll need the [Nvidia Driver Runtime](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#adding-the-nvidia-runtime).  On Unraid, just install the Nvidia Driver plugin.
-
-Then please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/).
-Extend the existing `environment` section  
-```
-    environment:
-        - OPENCL_GPU=nvidia
-        - NVIDIA_VISIBLE_DEVICES=0
-        - NVIDIA_DRIVER_CAPABILITIES=compute,utility
-```
-
-Then add a new runtime line, (at same level as `environment`):
-```
-    runtime: nvidia
-```
-
-OR for Unraid, using the Docker admin tab, edit the Machinaris-MMX config, create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
-
-Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
-```
--e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
-```
-Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
+Yes, definitely on Linux and Unraid, and usually on Windows too! The basic GPU config is created for a fresh install automatically at [machinaris.app](https://www.machinaris.app) and also for workers (New Worker wizard on Workers page).  For additional configuration details, see [[GPUs]].
 
 ## What about multiple GPUs?
 
