@@ -188,7 +188,7 @@ Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/contain
 
 ## What about multiple GPUs?
 
-Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse farming will use all of them, however you can set environment variable `CHIAPOS_MAX_CUDA_DEVICES=1` if you want Gigahorse to use only the fastest GPU, leaving the additional ones for plotting.
+Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse farming will use all of them, however you can set environment variable `CHIAPOS_MAX_CUDA_DEVICES=1` if you want Gigahorse to use only the fastest GPU, leaving the additional ones for plotting. Thanks to @brummerte for this tip on the Discord. 
 
 ## Harvester doesn't Pool
 
