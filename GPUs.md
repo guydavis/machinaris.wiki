@@ -34,6 +34,10 @@ Ideally you can target the device by position or GUID, which you can later overr
 ```
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
 
+You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
+
+![Nvidia](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/windows_nvidia_smi.png)
+
 ### AMD 
 
 For AMD GPUs, as per this [tutorial](https://linuxhandbook.com/setup-opencl-linux-docker/) (AMD section part-way down), please add the following to your [docker-compose.yml](https://docs.docker.com/compose/gpu-support/). Extend the existing `environment` section  
