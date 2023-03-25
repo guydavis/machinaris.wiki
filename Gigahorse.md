@@ -4,6 +4,8 @@ The [Gigahorse closed-source binaries](https://github.com/madMAx43v3r/chia-gigah
 
 ![](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/machinaris-gigahorse.png)
 
+NOTE: The GPU VRAM requirements are cumulatitve so if you are farming and plotting on the same machine, then you will likely need multiple GPUs.
+
 # Plotting
 
 The Gigahorse plotter supports different modes:
@@ -162,7 +164,7 @@ Yes, definitely on Linux and Unraid, and usually on Windows too! The basic GPU c
 
 ## What about multiple GPUs?
 
-Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse farming will use all of them, however you can set environment variable `CHIAPOS_MAX_CUDA_DEVICES=1` if you want Gigahorse to use only the fastest GPU, leaving the additional ones for plotting. Thanks to @brummerte for this tip on the Discord. 
+Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse farming will use all of them, however you can set environment variable `CHIAPOS_MAX_CUDA_DEVICES=1` if you want Gigahorse to use only the fastest GPU, leaving the additional ones for plotting. By default, when CHIAPOS_MAX_CUDA_DEVICES=0, farming uses all GPUs which can conflict with plotting.  Thanks to @brummerte for this tip on the Discord. 
 
 ## Harvester doesn't Pool
 
