@@ -30,7 +30,7 @@ cd /root/.chia/plotman
 rm -rf status.json checks analyze
 ```
 
-NOTE: If your farmer hardware is insufficient to execute `chia plots check`, then you can disable this automated checking by setting this environment variable on container launch:
+NOTE: If your farmer hardware is insufficient to execute `chia plots check`, then you can disable this automated checking by setting this environment variable on container launch, of the Machinaris controller (Chia fullnode):
 
 ```
 environment:
@@ -38,7 +38,7 @@ environment:
     ... 
 ``` 
 
-This will prevent a check of a few plots, every few minutes, from being run in the background.
+This will prevent a check of a few plots, every few minutes, from being run in the background on all farmers/harvesters.
 
 Finally, while normal operation of a Chia Harvester does not require the mnemonic key be present on the system, if you do wish to see valid output from `chia plots check` on a harvester, you do need to place your mnemonic key at `~/.machinaris/mnemonic.txt` on the host OS. This is completely optional and only for the purpose of `chia plots check` on harvesters.
 
