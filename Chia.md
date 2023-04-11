@@ -18,11 +18,11 @@ To ensure you are farming successfully, see the Challenges being updated on the 
 
 ### Check
 
-On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be sorted and/or filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The absence of an icon in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. 
+On the Farming page, each plot will be eventually Checked ('c' column) and Analyzed ('a' column) after initial creation. The Checked column can be sorted and/or filtered by entering values 'GOOD' (check-mark circle icon) or 'BAD' (exclamation point triangle icon) into the search box.  NOTE: The "Question Mark icon" in the Checked column for a plot does NOT automatically mean the plot is BAD. It simply means the plot has not yet been checked. If you click on the the "Question Mark" icon in a plot's row, a check will be started with results seen (after page refresh) in a few minutes.
 
 ![Analyze](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plots_check.png)
 
-NOTE: Plots flagged as invalid will be checked again in a few days. Just be patient. However, if you wish to reset the state of plots checked, requiring another full automated checking pass, please delete the check cache:
+NOTE: Plots flagged as invalid will be checked again in a few days. Just be patient. However, if you wish to reset the state of ALL plots checked, requiring another full automated checking pass, please delete the entire cache (both checks and analyze):
 
 ```
 docker exec -it machinaris bash
