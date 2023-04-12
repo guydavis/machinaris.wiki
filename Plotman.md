@@ -1,4 +1,4 @@
-Plotman provides the background loop that launches plotting jobs using your preferred plotter ([[Bladebit]], [[Madmax]], or [[Chiapos|Chia]]).  Machinaris uses an active [fork of Plotman](https://github.com/guydavis/plotman/tree/development) with many enhancements including [scheduling](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling), [replotting](https://github.com/guydavis/machinaris/wiki/Chia#replotting), [concurrent plot archiving](), plus [[GPU plotting support|GPUs]] with [[Gigahorse]] and [[Bladebit]] . To learn about all the different plotting methods and their requirements, please see this [helpful comparison](https://gist.github.com/SlowestTimelord/a2aa4fbca49ce5e3cce37786472b3fd7).
+Plotman provides the background loop that launches plotting jobs using your preferred plotter ([[Bladebit]], [[Madmax]], or [[Chiapos|Chia]]).  Machinaris uses an active [fork of Plotman](https://github.com/guydavis/plotman/tree/development) with many enhancements including [scheduling](https://github.com/guydavis/machinaris/wiki/Plotman#scheduling), [replotting](https://github.com/guydavis/machinaris/wiki/Chia#replotting), [concurrent plot archiving](https://github.com/guydavis/machinaris/wiki/Plotman#archiving), plus [[GPU plotting support|GPUs]] with [[Gigahorse]] and [[Bladebit]] . To learn about all the different plotting methods and their requirements, please see this [helpful comparison](https://gist.github.com/SlowestTimelord/a2aa4fbca49ce5e3cce37786472b3fd7).
 
 **Table of Contents**
 * [Plotman Config](#plotman-config)  
@@ -85,6 +85,8 @@ Plotman supports optional archiving (transfer of plot to final destination) to e
 After configuring archiving on the Settings | Plotting page (details below), visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.  As plots are finished, the Archiver will move them to to their final drives (local or remote) for harvesting:
 
 ![Config](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/archiving_transfers.png)
+
+As an enhancement over the original Plotman, the version bundled with Machinaris supports transferring multiple plots at the same time.  This is a critical feature now that plotting is so much faster than back when Chia launched in early 2021.
 
 ### Local Archiving
 
