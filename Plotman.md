@@ -38,7 +38,7 @@ For more than one temporary plotting folder, see [these config directions](https
 
 ## Destination Storage
 
-This tells Plotman the directory to use for completed plot storage. Assuming that you took the default in-container path of `/plots`, then the Plotman settings already point there. 
+This tells Plotman the directory to use for completed plot storage. Assuming that you took the default in-container path of `/plots1`, then the Plotman settings already point there. 
 
 ```
 ...
