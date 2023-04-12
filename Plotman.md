@@ -68,9 +68,9 @@ NOTE: If you comment out the `dst` section, then Plotman will use your `tmp` as 
 ## Plotting
 
 Machinaris supports three plotting backends:
-1. The [[Bladebit]] plotter; plots either all in-memory or to fast SSD disk with RAM caching.  Best plotter currently.
-1. The [[Madmax]] plotter; plots to a fast SSD disk. Faster than bladebit for a minority of hardware setups, so test it.
-1. The [[Chia]] plotter; useless and slow.  Don't bother with this original plotter unless you lack both RAM and SSDs.
+1. The [[Bladebit]] plotter; plots either using a GPU, or all in-memory, or to fast SSD disk with RAM caching.
+1. The [[Madmax]] plotter (also for [[Gigahorse]]); all in-memory, or to fast SSD disk with RAM caching.
+1. The [[Chiapos|Chia]] plotter; useless and slow.  Don't bother with this original plotter unless you lack both RAM and SSDs.
 
 Under the `plotting` section in the Settings | Plotting page, the `type` attribute can be either the default `bladebit` or optionally `madmax`. For both the 
 `bladebit` and `madmax` plotters, you are aiming for sequential plotting using as many cores as possible on each plotting job.  You may also enable [replotting settings](https://github.com/guydavis/machinaris/wiki/Chia#replotting) to migrate from old to new plots over time.
