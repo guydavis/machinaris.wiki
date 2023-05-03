@@ -28,10 +28,11 @@ Then add a new runtime line, (at same level as `environment`):
 
 OR for Unraid, using the Docker admin tab, edit the container config (machinaris, machinaris-mmx, or machinaris-Gigahorse), create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
-Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
-```
--e NVIDIA_VISIBLE_DEVICES=0 or -e NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
-```
+Ideally you can target the device by either position or GUID using these ONE of these TWO Variables values: 
+
+* NVIDIA_VISIBLE_DEVICES=0 
+* NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
+
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
 
 You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
