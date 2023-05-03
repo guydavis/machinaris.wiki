@@ -1,3 +1,5 @@
+NOTE: As of early/mid 2023, the CNI group still has an alpha-version of Bladebit only, which has numerous problems reported by users.  I would not recommend plotting with Bladebit until it stabilizes, hopefully in coming months.
+
 The [Bladebit plotter](https://github.com/harold-b/bladebit) offers three modes: 
 * **ramplot**: 416 GiB of RAM are required with the entire plot built quickly in system memory.
 * **diskplot**: A minimum of 4 GiB of RAM is required for caching. About 480 GiB of total temporary space on an SSD is required. 
