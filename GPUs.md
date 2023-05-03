@@ -26,7 +26,7 @@ Then add a new runtime line, (at same level as `environment`):
         runtime: nvidia
 ```
 
-OR for Unraid, using the Docker admin tab, edit the container config (machinaris, machinaris-MMX, or machinaris-Gigahorse), create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
+OR for Unraid, using the Docker admin tab, edit the container config (machinaris, machinaris-mmx, or machinaris-Gigahorse), create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
 Ideally you can target the device by position or GUID, which you can later override in Unraid Docker Configuration or compose ENVs, 
 ```
