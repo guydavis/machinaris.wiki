@@ -1,4 +1,4 @@
-_**NOTE: As of early/mid 2023, the CNI group still has an alpha-version of Bladebit only, which has numerous problems reported by users.  I would not recommend plotting with Bladebit until it stabilizes, hopefully in coming months.**_
+_**NOTE: As of early/mid 2023, [CNI](https://github.com/Chia-Network) still has an alpha-version of Bladebit only, which has numerous problems reported by users.  I would not recommend plotting with Bladebit until it stabilizes, hopefully in coming months.**_
 
 The [Bladebit plotter](https://github.com/harold-b/bladebit) offers three modes: 
 * **ramplot**: 416 GiB of RAM are required with the entire plot built quickly in system memory.
