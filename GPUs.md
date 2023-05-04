@@ -28,9 +28,9 @@ Then add a new runtime line, (at same level as `environment`):
 
 OR for Unraid, using the Docker admin tab, edit the container config (machinaris, machinaris-mmx, or machinaris-Gigahorse), create 3 new Variables (shown) and add `--runtime=nvidia` to the "Extra Parameters" field.
 
-Ideally you can target the device by either position or GUID using these ONE of these TWO Variables values: 
+Alternatively, you can target the device by either position/index or GUID using these ONE of these TWO Variables values: 
 
-* NVIDIA_VISIBLE_DEVICES=all 
+* NVIDIA_VISIBLE_DEVICES=0 
 * NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
