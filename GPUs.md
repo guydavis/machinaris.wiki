@@ -17,7 +17,7 @@ Extend the existing `environment` section
 ```
         environment:
             - OPENCL_GPU=nvidia
-            - NVIDIA_VISIBLE_DEVICES=0
+            - NVIDIA_VISIBLE_DEVICES=all
             - NVIDIA_DRIVER_CAPABILITIES=compute,utility
 ```
 
@@ -30,7 +30,7 @@ OR for Unraid, using the Docker admin tab, edit the container config (machinaris
 
 Ideally you can target the device by either position or GUID using these ONE of these TWO Variables values: 
 
-* NVIDIA_VISIBLE_DEVICES=0 
+* NVIDIA_VISIBLE_DEVICES=all 
 * NVIDIA_VISIBLE_DEVICES=GPU-a8b96998-xxxx-xxxx
 
 Further explained [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#gpu-enumeration).
