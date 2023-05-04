@@ -1,3 +1,5 @@
+*2023-05-04: Chia v1.8.0 included [critical security patches](https://github.com/Chia-Network/chia-blockchain/releases/tag/1.8.0), which implies the security holes are likely in every single Chia blockchain fork that hasn't yet synced to the latest source from CNI.  As such, I recommend extreme caution if running any blockchain fork below.*
+
 The Chia blockchain is the largest by netspace-size, but there are many other [blockchains](https://alltheblocks.net/) which can be farmed using Machinaris.  While farming Chia is **required**, you are free to pick and choose which other blockchains to run... all, some, or none... up to you.
 
 Most support farming the [same plot files](#farm-chia-plots) as the main Chia blockchain, in which case the same mnemonic key is required by each blockchain's fullnode container to farm those plots.  A smaller group of blockchains use their [own plot files](#farm-own-plots) and are independent of the Chia blockchain entirely.
