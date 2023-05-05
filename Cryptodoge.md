@@ -1,5 +1,7 @@
 *Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
 
+**NOTE**: 2023-05-04 There reports of missing coins on this blockchain, so farming it is no longer advised.
+
 The [Cryptodoge Network](https://github.com/CryptoDoge-Network/cryptodoge) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and Cryptodoge farmer.  Cryptodoge operates on a different network port though, so be sure to port-forward tcp/15994 at your router.
 
 ## Summary Page
