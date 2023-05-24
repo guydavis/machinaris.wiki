@@ -1,4 +1,4 @@
-*Start a [Discussion](https://github.com/guydavis/machinaris/discussions) or join our [Discord](https://discord.gg/mX4AtMTt87) for support and to help out.*
+*2023-05-24*: BPX blockchain dropped their Chia fork support and moved in a different direction.  As such, this BPX blockchain on Machinaris has been deprecated and is no longer supported.
 
 The [BPX Network](https://bpxcoin.cc/) is a forked clone of the original [Chia™ Network](https://www.chia.net/) blockchain.  As a clone, it is possible to farm the same plots to both blockchain networks, as long as the same private key (mnemonic seed) is provided to both the Chia™ and BPX farmer.  BPX operates on a different network port though, so be sure to port-forward tcp/27911 at your router.
 
