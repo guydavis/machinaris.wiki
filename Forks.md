@@ -16,7 +16,7 @@ The Chia network port is tcp/8444, but each fork has its own:
 
 * [[Apple]] - port-forward: tcp/26666
 * [[Ballcoin]] - port-forward: tcp/38888
-* [[BPX]] - port-forward: tcp/27911
+* [[BPX]] - port-forward: tcp/27911 - dead fork?
 * [[BTCGreen]] - port-forward: tcp/9282
 * [[Cactus]] - port-forward: tcp/11444
 * [[Chinilla]] - port-forward: tcp/43444
