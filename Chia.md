@@ -62,6 +62,8 @@ As these blockchains evolve, you may wish to delete "old" plot files slowly to m
 
 ![Replotting](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/farming_replotting.png)
 
+Use cases include replacing uncompressed plots, smaller k-size plots, or even old solo (aka "OG") plots.
+
 ## Plotting
 
 Machinaris can use the official Chia™ binaries for plotting, by setting 'plotting: -> type: chia' on the Settings | Plotting page.  This official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  This old Chia plotter is not the default as it is slow and pointless compared to plotting with either [[Madmax]] or [[Bladebit]], both bundled within Machinaris.
