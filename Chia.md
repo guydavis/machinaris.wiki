@@ -64,6 +64,22 @@ As these blockchains evolve, you may wish to delete "old" plot files slowly to m
 
 Use cases include replacing uncompressed plots, smaller k-size plots, or even old solo (aka "OG") plots.
 
+### Directory Exclusions
+
+Generally, if you are running a Chia farm on dedicated hardware you are allocating all free disk space to plots.  However, in the case you wish to split the usage of a particular disk, to perhaps leave free space for storing Linux ISOs, then you can exclude particular plot directories on particular workers from the replotting deletion action.  For this special case, please create the following config file on the Machinaris controller system at this path in-container: `/root/.chia/machinaris/config/replotting_exceptions.json`
+
+```
+{
+  "aragorn": [
+    "/plots1", "/plots2"
+  ],
+  "merry": [
+    "/plots31"
+  ]
+}
+```
+The above JSON file tells Machinaris to ignore directories '/plots1' and '/plots2' on worker named 'aragorn' (see Workers page). Replotting will then still check the next directory in sequence (probably '/plots3') to ensure it has enough space for a new plot.  If '/plots2' is full and "old" plots meeting deletion criteria are found, then a couple of them will be deleted to free space for the plotter.
+
 ## Plotting
 
 Machinaris can use the official Chia™ binaries for plotting, by setting 'plotting: -> type: chia' on the Settings | Plotting page.  This official plotter works best when run in parallel, via the [[Plotman]] plotting manager.  This old Chia plotter is not the default as it is slow and pointless compared to plotting with either [[Madmax]] or [[Bladebit]], both bundled within Machinaris.
