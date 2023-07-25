@@ -1,5 +1,7 @@
 Machinaris bundles the latest official Chia™ binaries in the Docker image, installed on Ubuntu 22.04 Jammy, following their [install guide](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian).  So, once Machinaris is running you can farm and plot straight away! 
 
+**UPGRADE NOTICE**: With the release of Chia 2.0.0, if you upgrading from an older release of Machinaris, you may want to enable GPU-farming of compressed plots by [following their directions](https://github.com/Chia-Network/chia-blockchain/releases/tag/2.0.0-b5). In particuar, you must update your config.yaml (Settings | Farming page in the Machinaris WebUI).
+
 ## Farming
 
 ### Machinaris Page
