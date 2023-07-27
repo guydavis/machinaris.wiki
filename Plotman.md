@@ -185,6 +185,7 @@ archiving:
         target: rsyncd
         env:
                 site_root: /mnt
+                site_path_filter: plots
                 user: root
                 host: SERVERNAME
                 rsync_port: 12000
