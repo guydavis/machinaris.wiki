@@ -45,5 +45,8 @@ For those running many Machinaris containers (one per blockchain), here are your
 1. Some blockchain fullnodes are still running forks of the Chia codebase from 2021, missing out many resource efficencies added by Chia in 2022.  For those old/stale/defunct [[blockchain forks|Forks]], expect to chew 4 GB - 6 GB for a fullnode.  I recommend running only fork blockchains with active communities and recently updated codebases.  For these old forks, you can set a "restart above" memory limit to automatically restart farming as they slowly memory leak over a day or so.  Add 'RESTART_FARMER_IF_CONTAINER_MEMORY_EXCEEDS_GB = 3.0' to `/root.chia/machinaris/config/api.cfg` file, to restart above 3 GB for example.
 1. Harvesters use a small amount of memory (~hundred MB), BUT that scales with the number of plots they are harvesting.  So a very large plot count will require more (GBs) of memory.  You can [[split up your farm|Workers]] to many harvesters if you have more machines than RAM though.
 
+When a blockchain is syncing (catching up to the current time), much more CPU is used.  Once a blockchain is synced, the fullnode will use less CPU.  Blockchains require some resources all the time however, this is the nature of crypto.
+
 As Machinaris runs on Docker, one can apply the [same CPU and memory controls](https://docs.docker.com/compose/compose-file/compose-file-v3/#resources) that Docker makes available for any container.  Be mindful that limiting CPU and memory too much make break farming/harvesting/plotting/etc.
+
 
