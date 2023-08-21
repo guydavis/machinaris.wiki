@@ -229,9 +229,10 @@ After you have configured your plotting with Machinaris, you can add the AUTO_PL
         environment:
             ...
             - AUTO_PLOT=true
+            - AUTO_ARCHIVE=true
             ...
 ```
-Don't enable this unless you have fully configured and thoroughly validated a working plotting configuration above.
+Don't enable this unless you have fully configured and thoroughly validated a working plotting configuration above. Optionally, you can also enable `plotman archive` to start on container launch with `AUTO_ARCHIVE` set.
 
 # Plotting View
 
