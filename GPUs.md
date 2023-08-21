@@ -1,10 +1,10 @@
 At the beginning of 2023, the Chia blockchain took a turn that meant more hardware was needed to plot and farm efficiently.  Where before just a mid-range computer with an average CPU and an SSD could plot and farm, with the advent of [Gigahorse](https://github.com/madMAx43v3r/chia-gigahorse) and the subsequent attempts by [Bladebit](https://github.com/Chia-Network/bladebit) to keep up, a GPU became a helpful add-on for plotting and farming. 
 
-As of 2023-03-20, here is the current support:
+As of 2023-08-20, here is the current support:
 
 | Platform  | Plotting Support | Farming Supported |
 | ------------- | ------------- | ------------- |
-| Chia/Bladebit | Yes (Nvidia - alpha)  | No |
+| Chia/Bladebit | Yes (Nvidia - alpha)  | Yes (Nvidia) |
 | Chia/Gigahorse | Yes (Nvidia & AMD) | Yes (Nvidia & AMD) |
 | MMX/Madmax | Yes | Yes (Nvidia, AMD, Intel) |
 
