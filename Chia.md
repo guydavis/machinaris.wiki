@@ -221,6 +221,12 @@ grep -i "The partial is too late" debug.log
 ```
 Ideally you have no, or very few, of these late submission log entries.  If you have many, then its possible one or more of your harvester systems is simply responding too slowly to challenges.  See #1 above.
 
+### GPU Support
+
+As of mid-2023, Chia 2.0.0 brought GPU-support for harvesting of compressed plots.  However, existing users will not find it works without [performing a config.yaml reset](https://github.com/guydavis/machinaris/wiki/Troubleshooting#reset-blockchain-config) as [CNI](http://chia.net) didn't provide a clean upgrade path.  
+
+Once you have a working config.yaml, you need to start tuning many settings as GPUs greatly complicate farming Chia.  For example, the default value for Parallel Decompressor Count is 1. This means that on a harvester with more than one CPU, only one of the CPUs will be used for decompressing plots. This setting is fine for most machines, and is the recommended value for GPU harvesting. However, feel free to increase it if you want to use CPU decompression and you want to dedicate multiple CPUs to compressed harvesting.
+
 ## Database Upgrade
 
 Chia fullnodes now offer a newer blockchain database format named `v2`, which replaces the older `v1` format.  The newer format takes less space on disk, so is recommended.  To upgrade, first ensure you have at least double the current drive space available as is being used by the `~/.machinaris/` folder.  Then open a shell into the Machinaris container with `docker exec -it machinaris bash` or equivalent.  Then:
