@@ -199,8 +199,17 @@ To verify that Plotman on the plotter can see the target disks, via `rsync`, on 
 
 4. Finally, to start Plotman Archiving within Machinaris, visit the Plotting | Transfers page, select the drop-down for your Worker, and choose 'Start Archiving'.
 
-Here's an example showing the transfers of plots automatically to harvesters:
-![Plotman Archive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/archiving_transfers.png)
+At the command-line, the 'Start Archiving' web action is equivalent to:
+```
+docker exec -it machinaris bash
+plotman archive
+```
+
+Running Plotman interactively, shows the first archive target found with adequate space is used:
+![Plotman Interactive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_interactive.png)
+
+Here's an example showing the transfer of a plot automatically:
+![Plotman Archive](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/plotman_archive.png)
 
 ## More Details
 
