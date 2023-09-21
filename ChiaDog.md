@@ -205,3 +205,12 @@ If Chiadog is spamming multiple repeated alerts, it may be chewing on corrupted 
 4) Start Machinaris-Flax container up again.
 ```
 Change to the particular container name like .machinaris, .machinaris-flora, etc
+
+# Known Issues
+
+## Chia Wallet Additions Not Alerting
+
+Due to logging changes upstream by the Chia Network Inc (CNI) developers, Chiadog can no longer track wallet additions without switching to the very verbose DEBUG logging level.  [Suggestions to address this problem](https://github.com/Chia-Network/chia-blockchain/issues/11955) with Chia logging were rejected by CNI.
+
+The workaround for this unforunate situation with the defunct Chiadog project, might be worked around by switching to the DEBUG log level.  This can be done on the Settings | Farming page of Machinaris, choose your fullnode worker and the 'Chia' blockchain.  Then search for:
+`log_level: INFO` and change it to `log_level: DEBUG`, then hit the Save button.  NOTE, on save the Chia blockchain services will be restarted with this more verbose logging enabled.
