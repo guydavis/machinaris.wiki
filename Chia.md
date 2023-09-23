@@ -2,6 +2,8 @@ Machinaris bundles the latest official Chia™ binaries in the Docker image, ins
 
 **UPGRADE NOTICE**: With the release of Chia 2.0.0, if you upgrading from an older release of Machinaris, you may want to enable GPU-farming of compressed plots by [following their directions](https://github.com/Chia-Network/chia-blockchain/releases/tag/2.0.0-b5). In particuar, you must update your config.yaml (Settings | Farming page in the Machinaris WebUI).
 
+**2023-09-23**: Changing 'Settings | Pools' for the Chia blockchain does not work as the CNI development group seems to no longer be honoring their own `-y` parameter to skip prompts.  No ETA on when CNI's dev/qa will correct this regression on their part...
+
 ## Farming
 
 ### Machinaris Page
