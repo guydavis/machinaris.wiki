@@ -25,7 +25,7 @@ On the install screen, you must change the following paths to suit your system:
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-docker-settings.png)
 
-If you have an existing private key mnemonic, place in a text file here `/mnt/user/appdata/machinaris/mnemonic.txt` as a single line with spaces between the words.   If you don't have an existing private key, don't worry! You'll be able to generate a new key on first run.
+If you have an existing private key mnemonic or need to create a brand new one, please [follow the Setup steps](https://github.com/guydavis/machinaris/wiki/Keys#setup).
 
 Check out this great video from [Digital Spaceport](https://www.youtube.com/channel/UCiaQzXI5528Il6r2NNkrkJA) for installing Machinaris on Unraid:
 
