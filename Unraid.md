@@ -23,7 +23,7 @@ On the install screen, you must change the following paths to suit your system:
 * /mnt/user/data/path/to/plots: Will hold the finished plot files after plotting and when farming. Can be on a parity-less array or on an unassigned disk.
 * /mnt/path/to/temp: Should be your fast temporary plotting space, likely [SSDs](https://github.com/Chia-Network/chia-blockchain/wiki/SSD-Endurance). Can be unassigned disks or an extra Raid-0 cache pool. Don't use your Unraid array!
 
-Also, you can choose to [download a recent Chia database checkpoint](https://github.com/guydavis/machinaris/wiki/Blockchains#blockchain-download), by settings `blockchain_db_download` to `true` on this Unraid container settings screen.
+Also, you can choose to [download a recent Chia database checkpoint](https://github.com/guydavis/machinaris/wiki/Blockchains#blockchain-download), by setting `blockchain_db_download` to `true` on this Unraid container settings screen.
 
 ![Settings](https://raw.githubusercontent.com/guydavis/machinaris-unraid/master/docs/img/unraid-docker-settings.png)
 
