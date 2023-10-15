@@ -86,3 +86,10 @@ The upgrade command will run for an hour or more.  When it successfully complete
 ## Running a Timelord
 
 Some of the blockchain forks fail to attract enough interest to have multiple reliable timelords running across the network.  If you would to contribute CPU power to a particular blockchain network, you can run a timelord by simply setting the `mode` environment variable of your Machinaris FORK fullnode to `fullnode,timelord` from the default value of just `fullnode`.  This *optional* change will build timelord binaries and launch on container start, alongside the other fullnode services (farming, harvesting, wallet).  NOTE: Running [a timelord is very CPU-intensive](https://github.com/Chia-Network/chia-blockchain/wiki/Timelords)!
+
+## Removing a Fork
+
+To remove a blockchain fork you no longer wish to run:
+1. Stop the Machinaris fork container on the machine running it.  For example, `machinaris-btcgreen`
+2. Remove the local appdata with with `rm -rf ~/.machinaris/machinaris-btcgreen` (or `rm -rf /mnt/user/appdata/machinaris-btcgreen` on [[Unraid]])
+3. In the Machinaris WebUI, visit the Workers page (left-side menu).  Find the worker row for the machine/blockchain you just stopped. Select the row-by clicking the checkbox on the left of the row.  Then click the 'Remove Selected' button at the bottom of the table to expunge all records about this worker.
