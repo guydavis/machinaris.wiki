@@ -138,7 +138,7 @@ Finally, you can set `mode` to 'gpuplot` which requires a Nvidia GPU with 8 GB+ 
 
 ## GPU Plotting
 
-In early 2023, Bladebit will offer plotting using a GPU, rather then just CPU.  This GPU plotting will probably work on Linux, Windows, and Unraid.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.  Choose your plotter mode by setting `mode` to `gpuplot` and then updating your `docker-compose.yml`.
+In mid-2023, Bladebit offered plotting using a GPU, rather then just CPU.  This GPU plotting works (mostly) on Linux, Windows, and Unraid.  Please drop into the Machinaris [Discord](https://discord.gg/mX4AtMTt87) to share tips and tricks.  Choose your plotter mode by setting `mode` to `gpuplot` and then updating your `docker-compose.yml`.
 
 The basic GPU config is created for a fresh install automatically at [machinaris.app](https://www.machinaris.app) and also for workers (New Worker wizard on Workers page).  For additional configuration details, see [[GPUs]]. You should then be able to execute `nvidia-smi` and see your GPU details from inside the container.
 
