@@ -65,7 +65,7 @@ If after a restart, and waiting 20-30 minutes, the Chia/fork farmer or wallet st
 1. ~/.machinaris/mainnet/db/  (or ~/.machinaris-FORK/FORK/mainnet/db/ for a fork)
 2. ~/.machinaris/mainnet/wallet/ (or ~/.machinaris-FORK/FORK/mainnet/wallet/ for a fork)
 
-Then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.
+Then restart the Machinaris container.  In this case, Chia will begin syncing from zero again.  This can take days, but has been known to fix problems with Chia.  One workaround is to [download a Chia DB checkpoint manually](https://www.chia.net/downloads/).
 
 ## My Plots/Plotting/Key Files and Folders aren't found!
 
