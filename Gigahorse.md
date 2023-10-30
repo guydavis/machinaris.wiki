@@ -171,3 +171,15 @@ Yes, you can pass through multiple GPUs into the Docker container.  Gigahorse fa
 ## Harvester doesn't Pool
 
 It seems that the Gigahorse harvester, which connects to the Gigahorse fullnode that lacks a running wallet, may not be able to retrieve your pool information on startup, like a regular Chia harvester would do.  To work around this deficiency with Gigahorse harvesters, please manually copy the relevant `pool_list` section from the Settings | Farming page for the Gigahorse fullnode, over to the Gigahorse harvesters.  Thanks to @Gnomuz for this tip on the Discord. 
+
+## Recompute Server
+
+Gigahorse allows for [a single server to host the GPU](https://github.com/madMAx43v3r/chia-gigahorse/tree/master#remote-compute) that multiple Gigahorse systems will use to farm/harvest compressed plots.  To enable this mode within Machinaris, set an environment variable of `gigahorse_recompute_server=true` in the  `docker-compose.yml` of the Gigahorse Fullnode/Farmer system with the GPU.  In that same `docker-compose.yml` expose port 11989 to allow Gigahorse harevesters to contact this recompute server. 
+
+Then in the `docker-compose.yml` of the Gigahorse harvesters (have compressed plots, but no GPU) set this environment variable:
+```
+CHIAPOS_RECOMPUTE_HOST=1.2.3.4
+```
+Replace the placeholder IP address above with the LAN IP of your Gigahorse fullnode/farmer.  This will tell the Gigahorse harvester to connect to the Gigahorse recompute server on startup to use its GPU for farming.
+
+
