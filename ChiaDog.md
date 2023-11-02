@@ -1,5 +1,7 @@
 [ChiaDog](https://github.com/martomi/chiadog) provides farm monitoring and alerts. ChiaDog allows users to setup and configure advanced alerting on a large variety of platforms such as Discord, Telegram, Slack, and more, through the use of Webhooks and other APIs. Machinaris uses a [fork of Chiadog](https://github.com/guydavis/chiadog) with enhancements.
 
+NOTICE: As of mid-2023 with the release of Chia 2.0 requiring binary deployment for GPU-support of farming, the workaround for Chiadog alerting when your farm successfully wins a block, [no longer works](https://github.com/Chia-Network/chia-blockchain/issues/11955).  So don't expect an Alert, however the block win will appear on the main Machinaris page (look for Mario...) the following day.  
+
 ![Example](https://github.com/guydavis/machinaris-unraid/blob/master/docs/img/ChiaDog-1-Example.png?raw=true)
 
 As shown above, notifications are also shown in the Machinaris WebUI, on the Alerts page.
