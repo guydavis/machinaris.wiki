@@ -182,4 +182,7 @@ CHIAPOS_RECOMPUTE_HOST=1.2.3.4
 ```
 Replace the placeholder IP address above with the LAN IP of your Gigahorse fullnode/farmer.  This will tell the Gigahorse harvester to connect to the Gigahorse recompute server on startup to use its GPU for farming.
 
+## Running out of VRAM when Plottting
+
+By default a Gigahorse fullnode will attempt to farm any completed plots, even if you are still plotting new ones.  This can lead to a lack of VRAM in your GPU as both processes attempt to use the card.  If this happens, please set `mode=plotter` in the `docker-compose.yml` of the Machinaris-Gigahorse container.  Then you can plot exclusively.  Once you are done plotting, you can switch back to `mode=fullnode` to farm the Gigahorse plots.
 
