@@ -184,5 +184,7 @@ Replace the placeholder IP address above with the LAN IP of your Gigahorse fulln
 
 ## Running out of VRAM when Plottting
 
-By default a Gigahorse fullnode will attempt to farm any completed plots, even if you are still plotting new ones.  This can lead to a lack of VRAM in your GPU as both processes attempt to use the card.  If this happens, please set `mode=plotter` in the `docker-compose.yml` of the Machinaris-Gigahorse container.  Then you can plot exclusively.  Once you are done plotting, you can switch back to `mode=fullnode` to farm the Gigahorse plots.
+By default a Gigahorse fullnode will attempt to farm any completed plots, even if you are still plotting new ones.  This can lead to a lack of VRAM in your GPU as both processes attempt to use the card.  First, try decreasing `gpu_streams` from 4 to 2 in the Settings | Plotting config.  
+
+If this VRM memory issue still happens, please set `mode=plotter` in the `docker-compose.yml` of the Machinaris-Gigahorse container.  Then you can plot exclusively.  Once you are done plotting, you can switch back to `mode=fullnode` to farm the Gigahorse plots.
 
