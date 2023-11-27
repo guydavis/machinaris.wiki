@@ -152,8 +152,6 @@ While, Madmax designed his Gigahorse software to overlay/replace your existing C
 
 By keeping the two images separate, and requiring the running of a separate fullnode for Gigahorse, as with the other [[Forks]] one can always just stop running the Gigahorse container in the future with no impact on the main Chia container, keeping in mind the proprietary nature of Madmax's compressed plots.
 
-As well, Gigahorse lacks a running Chia wallet, which the Chia fullnode container provides.
-
 ## Can I use my CPU?
 
 Yes, as shown in Madmax's comparison, one need not use a GPU until higher levels of plot compression:
