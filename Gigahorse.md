@@ -172,7 +172,7 @@ It seems that the Gigahorse harvester, which connects to the Gigahorse fullnode 
 
 ## Recompute Server
 
-Gigahorse allows for [a single server to host the GPU](https://github.com/madMAx43v3r/chia-gigahorse/tree/master#remote-compute) that multiple Gigahorse systems will use to farm/harvest compressed plots.  To enable this mode within Machinaris, set an environment variable of `gigahorse_recompute_server=true` in the  `docker-compose.yml` of the Gigahorse Fullnode/Farmer system with the GPU.  In that same `docker-compose.yml` expose port 11989 to allow Gigahorse harevesters to contact this recompute server. 
+Gigahorse allows for [a single server to host the GPU](https://github.com/madMAx43v3r/chia-gigahorse/tree/master#remote-compute) that multiple Gigahorse systems will use to farm/harvest compressed plots.  To enable this mode within Machinaris, set an environment variable of `gigahorse_recompute_server=true` in the  `docker-compose.yml` of the Gigahorse Fullnode/Farmer system with the GPU.  In that same `docker-compose.yml` expose port 11989 to allow Gigahorse harvesters to contact this recompute server. 
 
 Then in the `docker-compose.yml` of the Gigahorse harvesters (have compressed plots, but no GPU) set this environment variable:
 ```
