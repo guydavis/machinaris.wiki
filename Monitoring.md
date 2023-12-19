@@ -2,7 +2,7 @@ Advanced dashboard monitoring of the blockchain status (farming and harvesting o
 
 # Chia-Exporter
 
-Set an environment variable in the Docker launch of Machinaris fullnode to enable [chia-exporter](https://github.com/Chia-Network/chia-exporter) and expose port 9914 if you want metrics available for reporting in Prometheus.
+Set an environment variable of `chia_exporter=true` in the Docker launch of Machinaris fullnode to enable [chia-exporter](https://github.com/Chia-Network/chia-exporter) and expose port 9914 if you want metrics available for reporting in Prometheus.
 
 # Farmr
 
