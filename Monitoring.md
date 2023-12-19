@@ -1,5 +1,9 @@
 Advanced dashboard monitoring of the blockchain status (farming and harvesting only) can be accomplished with either [Farmr](#farmr) or [Grafana](#grafana).  Both are optional add-ons which enhance and complement the basic monitoring and alerting provided for farming, harvesting, and plotting by Machinaris itself.
 
+# Chia-Exporter
+
+Set an environment variable in the Docker launch of Machinaris fullnode to enable [chia-exporter](https://github.com/Chia-Network/chia-exporter) and expose port 9914 if you want metrics available for reporting in Prometheus.
+
 # Farmr
 
 *DEPRECATED: As of 2023, it seems the author of Farmr is no longer maintaining it.  As such, I don't recommend using this old tool for monitoring.*
