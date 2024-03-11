@@ -127,6 +127,7 @@ plotting:
         madmax:
                 # Gigahorse plotter: https://github.com/guydavis/machinaris/wiki/Gigahorse
                 k: 32                 # The default size for Chia plot is k32
+                n: 1                  # The number of plots to create in a single run (process)
                 mode: gpuplot         # Either enable diskplot or gpuplot. 
                 network_port: 8444    # Use 8444 for Chia
                 compression: 7        # Compression level (default = 1, min = 1, max = 20)
