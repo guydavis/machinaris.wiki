@@ -40,7 +40,7 @@ The Chia network port is tcp/8444, but each fork has its own:
 * [[Silicoin]] - port-forward: tcp/22222 - dead fork?
 * [[Staicoin]] - port-forward: tcp/1999
 * [[Stor]] - port-forward: tcp/8668 - dead fork?
-* [[Tad]] - port-forward: tcp/4044
+* [[Tad]] - port-forward: tcp/4044 - dead fork?
 * [[Wheat]] - port-forward: tcp/21333
 
 # Farm Own Plots
